@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CommerceIQ · B2B commerce performance console</title>
+<meta name="description" content="Analytics portfolio project: B2B e-commerce performance, campaign ROI, funnel and customer intelligence on a PostgreSQL star schema. Synthetic data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/echarts/5.5.1/echarts.min.js"></script>
+</head>
+<body>
+<div class="shell">
+  <aside class="rail">
+    <div class="brand">
+      <div class="mark"><span class="dot"></span><span class="nm">CommerceIQ</span></div>
+      <div class="sb">B2B commerce performance<br>and customer intelligence</div>
+    </div>
+    <nav class="nav" id="nav">
+      <div class="grp">Performance</div>
+      <button data-v="exec"      class="on"><span class="ic">◧</span>Executive overview</button>
+      <button data-v="campaign"><span class="ic">◈</span>Campaign performance</button>
+      <button data-v="funnel"><span class="ic">▽</span>Traffic &amp; funnel</button>
+      <div class="grp">Commercial</div>
+      <button data-v="customer"><span class="ic">◉</span>Customer intelligence</button>
+      <button data-v="product"><span class="ic">▤</span>Product &amp; commercial</button>
+      <button data-v="ops"><span class="ic">◍</span>Experience &amp; operations</button>
+      <div class="grp">Governance</div>
+      <button data-v="init"><span class="ic">◆</span>Initiative tracker</button>
+      <button data-v="dq"><span class="ic">◇</span>Data quality</button>
+    </nav>
+    <div class="railfoot">
+      Portfolio project<br>
+      <a href="https://github.com/arpita-at/commerceiq">Source on GitHub</a>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="top">
+      <div>
+        <h1 id="ttl">Executive overview</h1>
+        <div class="sub" id="sub">Loading…</div>
+      </div>
+      <div class="spacer"></div>
+      <span class="chip">Rows in warehouse <b id="rowtot">–</b></span>
+      <span class="chip">Data quality <b id="dqchip">–</b></span>
+      <span class="chip">Refreshed <b id="gen">–</b></span>
+    </header>
+    <div class="body" id="body"></div>
+  </main>
+</div>
+<script src="assets/app.js"></script>
+</body>
+</html>
