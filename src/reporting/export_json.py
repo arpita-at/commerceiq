@@ -130,6 +130,14 @@ bundle["rowcounts"] = jsonable(kpi.q("""
     UNION ALL SELECT 'dim_product', COUNT(*) FROM mart.dim_product
     ORDER BY n DESC"""))
 
+sys.path.insert(0, str(ROOT / "src"))
+from generator import config as GC   # noqa: E402
+bundle["plan"] = GC.PLAN
+
+from analytics import agent as _agent   # noqa: E402
+bundle["agent"] = _agent.run()
+print(f"{'agent findings':18s} {len(bundle['agent']):>6,}")
+
 bundle["generated_at"] = dt.datetime.now().isoformat(timespec="seconds")
 
 (OUT / "commerceiq.json").write_text(json.dumps(bundle, separators=(",", ":"), default=_coerce))

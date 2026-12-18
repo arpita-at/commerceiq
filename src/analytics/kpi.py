@@ -95,7 +95,8 @@ def executive_summary(f: dict) -> dict:
            (SELECT sessions FROM s)                                   AS sessions,
            (SELECT spend FROM sp)                                     AS marketing_spend
     """
-    r = q(sql).iloc[0].to_dict()
+    r = {k: (float(v) if v is not None else 0.0)
+         for k, v in q(sql).iloc[0].to_dict().items()}   # NUMERIC -> Decimal -> float
     r["avg_order_value"] = r["net_revenue"] / r["orders"] if r["orders"] else 0
     r["gross_margin_pct"] = 100 * r["gross_profit"] / r["net_revenue"] if r["net_revenue"] else 0
     r["conversion_pct"] = 100 * r["orders"] / r["sessions"] if r["sessions"] else 0

@@ -118,3 +118,17 @@ SCENARIO = {
     # baseline session conversion before all multipliers
     "base_session_cvr": 0.052,
 }
+
+# ---- annual operating plan -------------------------------------------------
+# Documented planning assumption, not an observed figure.  The plan was set
+# before the year started, so actuals are measured against it rather than
+# against a number derived from the actuals themselves.
+PLAN = {
+    "net_revenue_inr": 1_680_000_000,
+    "orders": 11_000,
+    "active_customers": 7_200,
+    "gross_margin_pct": 9.0,
+    "marketing_spend_inr": 78_000_000,
+    "session_conversion_pct": 7.2,
+    "on_time_delivery_pct": 92.0,
+}

@@ -37,6 +37,45 @@ const axisY = (name,fmt) => ({type:'value', name:name||'', nameTextStyle:{color:
   splitLine:{lineStyle:{color:C.line}}, axisLine:{show:false}, axisTick:{show:false},
   axisLabel:{color:C.tx3,fontSize:10.5, formatter: fmt||null}});
 
+/* radial gauge: actual against the annual operating plan */
+function gauge(el, label, value, target, fmt, lowerIsBetter){
+  const pct = Math.max(0, Math.min(150, 100*value/target));
+  // For a cost measure, coming in under plan is the good outcome, so the
+  // direction of "good" flips.
+  const col = lowerIsBetter
+    ? (pct <= 100 ? C.good : pct <= 110 ? C.warn : C.bad)
+    : (pct >= 100 ? C.good : pct >= 85  ? C.warn : C.bad);
+  const c = echarts.init(el, null, {renderer:'canvas'});
+  c.setOption({
+    series:[{
+      type:'gauge', startAngle:206, endAngle:-26, min:0, max:Math.max(target*1.25, value*1.1),
+      radius:'96%', center:['50%','64%'], splitNumber:4,
+      progress:{show:true, width:13, roundCap:true, itemStyle:{color:col}},
+      axisLine:{lineStyle:{width:13, color:[[1, C.line]]}},
+      pointer:{show:false}, axisTick:{show:false}, splitLine:{show:false},
+      axisLabel:{show:false},
+      anchor:{show:false},
+      title:{show:true, offsetCenter:[0,'34%'], color:C.tx3, fontSize:10.5,
+             fontWeight:600, fontFamily:'Inter'},
+      detail:{valueAnimation:true, offsetCenter:[0,'-4%'], color:C.tx,
+              fontSize:19, fontWeight:620, fontFamily:'Inter',
+              formatter:()=>fmt(value)},
+      data:[{value:value, name:label}],
+      markPoint:{}
+    },{
+      type:'gauge', startAngle:206, endAngle:-26, min:0,
+      max:Math.max(target*1.25, value*1.1), radius:'96%', center:['50%','64%'],
+      progress:{show:false}, axisLine:{show:false}, splitLine:{show:false},
+      axisTick:{show:false}, axisLabel:{show:false}, pointer:{show:false},
+      detail:{show:false},
+      data:[{value:target}],
+      markLine:{}
+    }]
+  });
+  charts.push(c);
+  return {pct, col};
+}
+
 function mk(el, opt){
   const c = echarts.init(el, null, {renderer:'canvas'});
   c.setOption(opt); charts.push(c); return c;
@@ -53,6 +92,15 @@ const card = (title,sub,inner,cls) =>
 const insight = (head,html) => `<div class="insight"><span class="hd">${head}</span>${html}</div>`;
 const NOTICE = `<div class="notice">Synthetic data generated for this project. Independent
   portfolio work, not affiliated with or endorsed by any company, and built on no company's data.</div>`;
+
+function bar(v, max, col){
+  const w = Math.max(1, Math.min(100, 100*v/max));
+  return `<span style="display:inline-flex;align-items:center;gap:7px;width:100%">
+    <span style="flex:none;min-width:62px;text-align:right;font-variant-numeric:tabular-nums">${inr(v)}</span>
+    <span style="flex:1;height:7px;background:var(--line);border-radius:4px;overflow:hidden;min-width:44px">
+      <span style="display:block;height:100%;width:${w}%;background:${col};border-radius:4px"></span>
+    </span></span>`;
+}
 
 function table(rows, cols){
   if(!rows||!rows.length) return '<div class="ch">No rows.</div>';
@@ -74,8 +122,20 @@ V.exec = () => {
   const h = D.headline, m = D.monthly, dec = D.decomposition;
   const last = m[m.length-1], prev = m[m.length-2];
   const mom = prev ? 100*(last.net_revenue-prev.net_revenue)/prev.net_revenue : null;
+  const P = D.plan;
   const body = `
    ${NOTICE}
+   <div class="card" style="margin-bottom:12px">
+     <h3>Performance against the annual operating plan</h3>
+     <div class="ch">Plan set before the year started; see docs for the assumption</div>
+     <div class="gauges">
+       <div class="gw"><div class="gc"></div><div class="gt" id="gt0"></div></div>
+       <div class="gw"><div class="gc"></div><div class="gt" id="gt1"></div></div>
+       <div class="gw"><div class="gc"></div><div class="gt" id="gt2"></div></div>
+       <div class="gw"><div class="gc"></div><div class="gt" id="gt3"></div></div>
+       <div class="gw"><div class="gc"></div><div class="gt" id="gt4"></div></div>
+     </div>
+   </div>
    <div class="kpis">
      ${kpi('Net revenue', inr(h.net_revenue), mom!=null?`${mom>=0?'▲':'▼'} ${Math.abs(mom).toFixed(1)}% MoM`:'', mom>=0?'up':'down')}
      ${kpi('Gross profit', inr(h.gross_profit))}
@@ -107,6 +167,22 @@ V.exec = () => {
        {t:'Rev MoM',k:'revenue_mom_pct',n:1,sign:1,f:v=>v==null?'–':pct(v)}])}
    </div>`;
   render(body);
+  const gc = document.querySelectorAll('.gc');
+  const gspec = [
+    ['Net revenue', h.net_revenue, P.net_revenue_inr, inr],
+    ['Orders', h.orders, P.orders, v=>num(v)],
+    ['Active customers', h.active_customers, P.active_customers, v=>num(v)],
+    ['Marketing spend', h.marketing_spend, P.marketing_spend_inr, inr],
+    ['Conversion', h.conversion_pct, P.session_conversion_pct, v=>pct(v,2)],
+  ];
+  gspec.forEach((g,i)=>{
+    const lower = g[0]==='Marketing spend';   // under plan is good for spend
+    const r = gauge(gc[i], g[0], g[1], g[2], g[3], lower);
+    const ok = lower ? r.pct<=100 : r.pct>=100;
+    document.getElementById('gt'+i).innerHTML =
+      `<span class="gp" style="color:${ok?C.good:r.pct>=85?C.warn:C.bad}">${r.pct.toFixed(0)}% of plan</span>
+       <span class="gl">plan ${g[3](g[2])}</span>`;
+  });
   const ch = document.querySelectorAll('.chart');
   mk(ch[0], baseOpt({
     grid:{left:60,right:56,top:26,bottom:46},
@@ -205,7 +281,9 @@ V.campaign = () => {
      <div class="ch">Top 25 by ROAS</div>
      ${table(r.slice(0,25),[
        {t:'Campaign',k:'campaign_name'},{t:'Objective',k:'objective'},
-       {t:'Spend',k:'spend',n:1,f:inr},{t:'Revenue',k:'attributed_revenue',n:1,f:inr},
+       {t:'Spend',k:'spend',f:v=>bar(v, Math.max(...r.slice(0,25).map(x=>+x.spend)), C.acc)},
+       {t:'Attributed revenue',k:'attributed_revenue',
+        f:v=>bar(v, Math.max(...r.slice(0,25).map(x=>+x.attributed_revenue)), C.good)},
        {t:'ROAS',k:'roas',n:1,f:v=>v==null?'–':Number(v).toFixed(2)+'x'},
        {t:'CPA',k:'cost_per_acquisition',n:1,f:inr},
        {t:'Profit after spend',k:'contribution_after_spend',n:1,sign:1,f:inr}])}
@@ -581,6 +659,61 @@ V.dq = () => {
   render(body);
 };
 
+
+V.agent = () => {
+  const F = D.agent;
+  const n = s => F.filter(f=>f.severity===s).length;
+  const SEV = {high:['p-red','High'], medium:['p-amb','Medium'], info:['p-blu','Context'],
+               clear:['p-grn','Clear'], error:['p-red','Rule error']};
+  const body = `
+   ${NOTICE}
+   <div class="agent-hero">
+     <div class="ah-l">
+       <div class="ah-t">Analyst agent</div>
+       <div class="ah-s">${F.length} deterministic rules ran against the warehouse.
+         Each finding carries the numbers it rests on, the rule that fired and the query behind it.</div>
+       <div class="ah-contract">
+         <span>Rules decide, no model judges</span>
+         <span>No finding without evidence</span>
+         <span>Nothing acts by itself</span>
+         <span>Confidence is stated</span>
+       </div>
+     </div>
+     <div class="ah-r">
+       <div class="ah-n"><b style="color:var(--bad)">${n('high')}</b><span>high</span></div>
+       <div class="ah-n"><b style="color:var(--warn)">${n('medium')}</b><span>medium</span></div>
+       <div class="ah-n"><b style="color:var(--acc)">${n('info')}</b><span>context</span></div>
+       <div class="ah-n"><b style="color:var(--good)">${n('clear')}</b><span>clear</span></div>
+     </div>
+   </div>
+   ${F.map(f=>{
+     const sv = SEV[f.severity]||['p-amb',f.severity];
+     const clear = f.severity==='clear';
+     return `<div class="finding ${f.severity}">
+       <div class="f-hd">
+         <span class="pill ${sv[0]}">${sv[1]}</span>
+         <span class="f-id">${f.id}</span>
+         <span class="f-ti">${f.title}</span>
+         <span class="spacer"></span>
+         <span class="f-cat">${f.category}</span>
+       </div>
+       <div class="f-head">${f.headline}</div>
+       ${clear?'':`
+       ${f.evidence.length?`<div class="f-sec"><span class="f-lab">Evidence</span>
+         <ul>${f.evidence.map(e=>`<li>${e}</li>`).join('')}</ul></div>`:''}
+       <div class="f-grid">
+         <div><span class="f-lab">Rule that fired</span><code>${f.rule}</code></div>
+         <div><span class="f-lab">Confidence</span><span>${f.confidence}</span></div>
+         <div><span class="f-lab">Source</span><code>${f.source}</code></div>
+       </div>
+       ${f.impact?`<div class="f-sec"><span class="f-lab">Impact if acted on</span><div>${f.impact}</div></div>`:''}
+       <div class="f-act"><span class="f-lab">Recommended action</span><div>${f.action}</div>
+         <div class="f-ap">Proposed only. A human approves before anything changes.</div></div>`}
+     </div>`;
+   }).join('')}`;
+  render(body);
+};
+
 /* ---------- shell ---------- */
 const TITLES = {
   exec:['Executive overview','Business performance and the drivers behind the movement'],
@@ -591,6 +724,7 @@ const TITLES = {
   ops:['Customer experience and operations','Delivery reliability, returns and what they are associated with'],
   init:['Business initiative tracker','Target against actual, budget utilisation and what needs intervention'],
   dq:['Data quality and pipeline monitoring','Whether the numbers on the other seven views can be trusted'],
+  agent:['Analyst agent','Deterministic rules that read the warehouse and propose action'],
 };
 const FOOT = `<div class="ftr">
   CommerceIQ · independent analytics portfolio project · PostgreSQL star schema,
