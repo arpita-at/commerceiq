@@ -754,7 +754,14 @@ fetch('data/commerceiq.json').then(r=>r.json()).then(d=>{
   const p = d.dq.filter(t=>t.passed).length;
   document.getElementById('dqchip').textContent = `${p}/${d.dq.length} pass`;
   document.querySelectorAll('#nav button').forEach(b=>b.onclick=()=>go(b.dataset.v));
-  go((location.hash||'#exec').slice(1) in V ? (location.hash||'#exec').slice(1) : 'exec');
+  const pick = () => {
+    const v = (location.hash || '#exec').slice(1);
+    return v in V ? v : 'exec';
+  };
+  go(pick());
+  // a deep link shared with a colleague must work on back, forward and paste,
+  // not only on a cold load
+  window.addEventListener('hashchange', () => go(pick()));
 }).catch(e=>{
   document.getElementById('body').innerHTML =
     `<div class="notice">Could not load data/commerceiq.json: ${e}. Run

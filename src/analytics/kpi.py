@@ -5,13 +5,14 @@ Weighting rule: ratio KPIs are computed as sum(numerator)/sum(denominator).
 Never the mean of per-row percentages.  See docs/KPI_DEFINITIONS.md.
 """
 from __future__ import annotations
+
 import sys
 from pathlib import Path
-from functools import lru_cache
+
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from ingestion.db import engine   # noqa: E402
+from ingestion.db import engine  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 SQLDIR = ROOT / "sql"

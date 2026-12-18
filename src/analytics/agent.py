@@ -17,12 +17,13 @@ The contract, which is the same one used across the rest of my agent work:
 Severity is assigned from measured magnitude, not from tone.
 """
 from __future__ import annotations
+
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "src"))
-from analytics import kpi   # noqa: E402
+from analytics import kpi  # noqa: E402
 
 RULES: list[dict] = []
 
@@ -188,8 +189,6 @@ def r_margin(ctx):
 def r_delivery(ctx):
     dp = ctx["delivery"]
     recent = dp.sort_values("month_key").groupby("region").tail(3)
-    agg = recent.groupby("region", as_index=False).apply(
-        lambda g: g.assign(ot=100 * g["on_time"].sum() / g["deliveries"].sum())).reset_index(drop=True)
     byreg = (recent.groupby("region")
                    .apply(lambda g: 100 * g["on_time"].sum() / g["deliveries"].sum())
                    .sort_values())

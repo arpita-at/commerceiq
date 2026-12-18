@@ -1,0 +1,84 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_DB: commerceiq
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd pg_isready --health-interval 5s
+          --health-timeout 5s --health-retries 10
+
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Lint
+        run: ruff check src dashboard tests
+
+      - name: Build schema
+        env: { PGPASSWORD: postgres }
+        run: |
+          for f in database/schemas/*.sql; do
+            psql -h localhost -U postgres -d commerceiq -v ON_ERROR_STOP=1 -f "$f"
+          done
+
+      - name: Generate and load
+        env:
+          CIQ_DB_HOST: localhost
+          CIQ_DB_USER: postgres
+          CIQ_DB_PASSWORD: postgres
+          CIQ_DB_NAME: commerceiq
+        run: |
+          python src/generator/generate.py
+          python src/generator/generate_facts.py
+          python src/generator/generate_orders.py
+          python src/generator/generate_events.py
+          python src/ingestion/load.py
+
+      - name: Data quality assertions
+        env: { PGPASSWORD: postgres }
+        run: psql -h localhost -U postgres -d commerceiq -v ON_ERROR_STOP=1 -f sql/validation/01_data_quality_tests.sql
+
+      - name: Tests
+        env:
+          CIQ_DB_HOST: localhost
+          CIQ_DB_USER: postgres
+          CIQ_DB_PASSWORD: postgres
+          CIQ_DB_NAME: commerceiq
+        run: |
+          python src/reporting/export_json.py
+          python src/reporting/build_excel.py
+          python src/reporting/export_powerbi.py
+          pytest tests -q
+
+      - name: ETL is idempotent
+        env:
+          CIQ_DB_HOST: localhost
+          CIQ_DB_USER: postgres
+          CIQ_DB_PASSWORD: postgres
+          CIQ_DB_NAME: commerceiq
+        run: |
+          export PGPASSWORD=postgres
+          BEFORE=$(psql -h localhost -U postgres -d commerceiq -tAc "SELECT COUNT(*) FROM mart.fact_orders")
+          python src/ingestion/load.py >/dev/null
+          AFTER=$(psql -h localhost -U postgres -d commerceiq -tAc "SELECT COUNT(*) FROM mart.fact_orders")
+          echo "orders before=$BEFORE after=$AFTER"
+          test "$BEFORE" = "$AFTER"

@@ -5,13 +5,17 @@ keyed on the table's natural or surrogate key, and raw is truncate-and-reload.
 Every step writes a row to ops.pipeline_audit.
 """
 from __future__ import annotations
-import sys, time, json, datetime as dt
+
+import json
+import sys
+import time
 from pathlib import Path
+
 import pandas as pd
 from sqlalchemy import text
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from ingestion.db import engine   # noqa: E402
+from ingestion.db import engine  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 GEN = ROOT / "data" / "generated"

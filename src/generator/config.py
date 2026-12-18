@@ -4,7 +4,9 @@ Every number here is a simulation assumption, not an observed business fact.
 See docs/SIMULATION_ASSUMPTIONS.md for the rationale behind each one.
 """
 from __future__ import annotations
-import os, datetime as dt
+
+import datetime as dt
+import os
 
 SEED = int(os.getenv("CIQ_RANDOM_SEED", "20261218"))
 MONTHS = int(os.getenv("CIQ_MONTHS", "12"))

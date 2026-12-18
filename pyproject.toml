@@ -1,0 +1,23 @@
+[project]
+name = "commerceiq"
+version = "1.0.0"
+description = "B2B e-commerce performance and customer intelligence on a PostgreSQL star schema"
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+exclude = [".venv", "data"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+# E501 line length: the SQL and documentation strings are deliberately wide.
+# E402 module import not at top: sys.path has to be set before local imports.
+# E702 multiple statements: used only in dense spreadsheet-writing loops.
+# E741 ambiguous name: "l" is used for a link row in the reporting code.
+# E701/E702 multiple statements: used only in dense spreadsheet and chart loops.
+ignore = ["E501", "E402", "E701", "E702", "E741"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

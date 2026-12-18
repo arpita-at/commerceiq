@@ -1,0 +1,101 @@
+campaign_key,campaign_id,campaign_name,objective,channel,start_date,end_date,planned_budget_inr,target_category,target_segment,initiative_id
+1,CMP0001,Business Customer Acquisition Feb 2026 #001,Business Customer Acquisition,Email,2026-02-10,2026-03-19,232438.68,,Independent Professional,INIT-04
+2,CMP0002,Seasonal Promotion Jul 2026 #002,Seasonal Promotion,Social Media,2026-07-28,2026-09-25,941121.49,Cleaning Supplies,,INIT-03
+3,CMP0003,Free Delivery Feb 2026 #003,Free Delivery,Marketplace Promotions,2026-02-26,2026-05-22,62207.89,Electronics,,INIT-01
+4,CMP0004,Category Push Feb 2026 #004,Category Push,Social Media,2026-02-07,2026-03-09,263433.71,,,
+5,CMP0005,Free Delivery Feb 2026 #005,Free Delivery,Marketplace Promotions,2026-02-07,2026-05-02,747596.82,,,INIT-02
+6,CMP0006,Category Push Feb 2026 #006,Category Push,Paid Search,2026-02-18,2026-05-04,426688.17,,Enterprise,INIT-03
+7,CMP0007,Seasonal Promotion Sep 2026 #007,Seasonal Promotion,Email,2026-09-21,2026-11-29,2219572.97,,,
+8,CMP0008,Seasonal Promotion Dec 2025 #008,Seasonal Promotion,Paid Search,2025-12-16,2026-01-28,917918.96,,SMB,
+9,CMP0009,First Order Incentive Oct 2026 #009,First Order Incentive,Email,2026-10-16,2026-11-30,172083.99,Industrial Supplies,Independent Professional,INIT-05
+10,CMP0010,Business Customer Acquisition Aug 2026 #010,Business Customer Acquisition,Paid Search,2026-08-16,2026-10-05,102524.85,,,INIT-07
+11,CMP0011,Bulk Purchase Discount Mar 2026 #011,Bulk Purchase Discount,Social Media,2026-03-13,2026-05-01,106455.10,,,INIT-08
+12,CMP0012,Seasonal Promotion Jan 2026 #012,Seasonal Promotion,Email,2026-01-10,2026-03-27,63688.61,,,
+13,CMP0013,Category Push Dec 2025 #013,Category Push,Paid Search,2025-12-13,2026-01-25,281669.77,,,
+14,CMP0014,Enterprise Onboarding Nov 2026 #014,Enterprise Onboarding,Marketplace Promotions,2026-11-04,2026-11-28,100421.42,Furniture,Hospitality,INIT-04
+15,CMP0015,Enterprise Onboarding Aug 2026 #015,Enterprise Onboarding,Email,2026-08-14,2026-09-25,404502.47,,Education,
+16,CMP0016,Business Customer Acquisition Dec 2025 #016,Business Customer Acquisition,Paid Search,2025-12-25,2026-03-23,1086789.32,Industrial Supplies,Independent Professional,INIT-08
+17,CMP0017,Seasonal Promotion Mar 2026 #017,Seasonal Promotion,Social Media,2026-03-08,2026-04-23,195808.21,,,INIT-06
+18,CMP0018,Enterprise Onboarding Jan 2026 #018,Enterprise Onboarding,Marketplace Promotions,2026-01-27,2026-02-22,626364.50,,Independent Professional,INIT-02
+19,CMP0019,Free Delivery Apr 2026 #019,Free Delivery,Social Media,2026-04-18,2026-07-13,81497.65,,,
+20,CMP0020,Seasonal Promotion Jul 2026 #020,Seasonal Promotion,Email,2026-07-03,2026-07-21,151538.81,,,INIT-07
+21,CMP0021,Repeat Purchase May 2026 #021,Repeat Purchase,Email,2026-05-11,2026-08-04,294694.50,,,INIT-01
+22,CMP0022,Business Customer Acquisition Dec 2025 #022,Business Customer Acquisition,Paid Search,2025-12-01,2025-12-21,122090.32,Packaging Materials,,INIT-01
+23,CMP0023,Repeat Purchase Feb 2026 #023,Repeat Purchase,Paid Search,2026-02-27,2026-05-03,475107.70,,SMB,
+24,CMP0024,First Order Incentive Dec 2025 #024,First Order Incentive,Email,2025-12-05,2026-01-02,1138859.98,,,
+25,CMP0025,Seasonal Promotion Aug 2026 #025,Seasonal Promotion,Email,2026-08-21,2026-11-22,85003.67,Packaging Materials,Hospitality,INIT-05
+26,CMP0026,Category Push Aug 2026 #026,Category Push,Email,2026-08-02,2026-09-24,84579.28,,Retailer,
+27,CMP0027,Seasonal Promotion Aug 2026 #027,Seasonal Promotion,Social Media,2026-08-27,2026-10-23,1969583.53,,,INIT-02
+28,CMP0028,First Order Incentive Jun 2026 #028,First Order Incentive,Paid Search,2026-06-30,2026-10-01,298759.37,Industrial Supplies,,INIT-05
+29,CMP0029,Repeat Purchase Oct 2026 #029,Repeat Purchase,Marketplace Promotions,2026-10-10,2026-11-30,1320251.38,,SMB,INIT-08
+30,CMP0030,Business Customer Acquisition Jun 2026 #030,Business Customer Acquisition,Paid Search,2026-06-26,2026-09-12,177366.59,,,INIT-05
+31,CMP0031,Enterprise Onboarding Sep 2026 #031,Enterprise Onboarding,Paid Search,2026-09-30,2026-11-30,1262599.08,Furniture,,
+32,CMP0032,First Order Incentive Jul 2026 #032,First Order Incentive,Paid Search,2026-07-29,2026-08-27,98561.65,Industrial Supplies,Healthcare,INIT-05
+33,CMP0033,Bulk Purchase Discount Jun 2026 #033,Bulk Purchase Discount,Marketplace Promotions,2026-06-14,2026-07-31,339692.26,,,
+34,CMP0034,Bulk Purchase Discount Aug 2026 #034,Bulk Purchase Discount,Marketplace Promotions,2026-08-17,2026-10-24,128304.93,,Independent Professional,INIT-06
+35,CMP0035,Seasonal Promotion Mar 2026 #035,Seasonal Promotion,Email,2026-03-28,2026-06-10,140469.91,,,INIT-04
+36,CMP0036,Seasonal Promotion Aug 2026 #036,Seasonal Promotion,Marketplace Promotions,2026-08-09,2026-11-10,383823.57,IT Accessories,,
+37,CMP0037,Enterprise Onboarding Apr 2026 #037,Enterprise Onboarding,Social Media,2026-04-26,2026-06-06,987292.89,Office Supplies,,
+38,CMP0038,Enterprise Onboarding Aug 2026 #038,Enterprise Onboarding,Social Media,2026-08-08,2026-09-28,1308356.84,IT Accessories,SMB,
+39,CMP0039,Category Push Sep 2026 #039,Category Push,Social Media,2026-09-29,2026-11-18,1671805.34,,,INIT-01
+40,CMP0040,Business Customer Acquisition Jan 2026 #040,Business Customer Acquisition,Marketplace Promotions,2026-01-19,2026-02-18,118448.67,,,
+41,CMP0041,Business Customer Acquisition Jun 2026 #041,Business Customer Acquisition,Email,2026-06-09,2026-09-05,991291.18,,,
+42,CMP0042,Business Customer Acquisition Jan 2026 #042,Business Customer Acquisition,Email,2026-01-04,2026-01-22,127514.44,,,INIT-06
+43,CMP0043,Free Delivery Jul 2026 #043,Free Delivery,Social Media,2026-07-01,2026-08-14,559358.23,Office Supplies,SMB,INIT-08
+44,CMP0044,Enterprise Onboarding Oct 2026 #044,Enterprise Onboarding,Email,2026-10-29,2026-11-30,766661.56,IT Accessories,Education,INIT-07
+45,CMP0045,Seasonal Promotion Jul 2026 #045,Seasonal Promotion,Social Media,2026-07-19,2026-10-21,1726309.50,Electronics,Retailer,INIT-05
+46,CMP0046,Repeat Purchase Dec 2025 #046,Repeat Purchase,Marketplace Promotions,2025-12-25,2026-02-23,376760.60,,,INIT-06
+47,CMP0047,Seasonal Promotion Nov 2026 #047,Seasonal Promotion,Social Media,2026-11-08,2026-11-30,358965.95,Packaging Materials,Independent Professional,INIT-03
+48,CMP0048,Seasonal Promotion Mar 2026 #048,Seasonal Promotion,Paid Search,2026-03-22,2026-06-05,1967160.65,Electronics,Retailer,INIT-01
+49,CMP0049,Seasonal Promotion May 2026 #049,Seasonal Promotion,Social Media,2026-05-22,2026-07-29,409958.06,,,
+50,CMP0050,First Order Incentive Dec 2025 #050,First Order Incentive,Paid Search,2025-12-25,2026-03-23,212509.29,Office Supplies,Independent Professional,
+51,CMP0051,First Order Incentive May 2026 #051,First Order Incentive,Social Media,2026-05-12,2026-06-15,322694.26,IT Accessories,Independent Professional,
+52,CMP0052,Enterprise Onboarding Jan 2026 #052,Enterprise Onboarding,Paid Search,2026-01-24,2026-02-16,988943.18,,Independent Professional,
+53,CMP0053,Enterprise Onboarding Feb 2026 #053,Enterprise Onboarding,Paid Search,2026-02-14,2026-03-26,242697.58,,,INIT-02
+54,CMP0054,Seasonal Promotion Sep 2026 #054,Seasonal Promotion,Marketplace Promotions,2026-09-13,2026-10-31,1172742.60,Electronics,,
+55,CMP0055,First Order Incentive Jan 2026 #055,First Order Incentive,Paid Search,2026-01-25,2026-02-12,1970308.16,Furniture,,INIT-02
+56,CMP0056,Repeat Purchase Dec 2025 #056,Repeat Purchase,Email,2025-12-26,2026-02-22,535673.26,Furniture,SMB,
+57,CMP0057,Category Push Jun 2026 #057,Category Push,Email,2026-06-27,2026-07-17,1957339.74,IT Accessories,,INIT-04
+58,CMP0058,Category Push Mar 2026 #058,Category Push,Email,2026-03-26,2026-04-28,230920.61,Packaging Materials,,INIT-08
+59,CMP0059,Seasonal Promotion Jun 2026 #059,Seasonal Promotion,Paid Search,2026-06-27,2026-08-07,1128366.48,,,INIT-07
+60,CMP0060,Category Push Jul 2026 #060,Category Push,Paid Search,2026-07-23,2026-09-11,625227.26,Cleaning Supplies,,
+61,CMP0061,Category Push Aug 2026 #061,Category Push,Social Media,2026-08-06,2026-11-01,581365.81,Electronics,,INIT-04
+62,CMP0062,First Order Incentive Apr 2026 #062,First Order Incentive,Paid Search,2026-04-30,2026-07-23,305826.60,,,INIT-01
+63,CMP0063,Seasonal Promotion Oct 2026 #063,Seasonal Promotion,Paid Search,2026-10-08,2026-11-30,248866.74,Industrial Supplies,Retailer,INIT-08
+64,CMP0064,Business Customer Acquisition Nov 2026 #064,Business Customer Acquisition,Social Media,2026-11-05,2026-11-30,566594.09,IT Accessories,,INIT-07
+65,CMP0065,Free Delivery Jan 2026 #065,Free Delivery,Marketplace Promotions,2026-01-20,2026-04-19,107722.46,Cleaning Supplies,Independent Professional,
+66,CMP0066,Business Customer Acquisition Feb 2026 #066,Business Customer Acquisition,Email,2026-02-28,2026-04-05,96637.45,,,INIT-06
+67,CMP0067,Category Push Aug 2026 #067,Category Push,Marketplace Promotions,2026-08-23,2026-10-31,1638685.76,,,
+68,CMP0068,Enterprise Onboarding Jul 2026 #068,Enterprise Onboarding,Paid Search,2026-07-18,2026-09-04,867276.31,Packaging Materials,,INIT-05
+69,CMP0069,Seasonal Promotion Jun 2026 #069,Seasonal Promotion,Marketplace Promotions,2026-06-23,2026-08-06,400355.38,,,INIT-06
+70,CMP0070,First Order Incentive May 2026 #070,First Order Incentive,Social Media,2026-05-15,2026-08-02,94221.11,Industrial Supplies,,
+71,CMP0071,Seasonal Promotion Jul 2026 #071,Seasonal Promotion,Email,2026-07-08,2026-08-08,1463298.30,,Enterprise,
+72,CMP0072,First Order Incentive Apr 2026 #072,First Order Incentive,Social Media,2026-04-14,2026-07-04,257176.21,,,INIT-04
+73,CMP0073,Bulk Purchase Discount Apr 2026 #073,Bulk Purchase Discount,Marketplace Promotions,2026-04-17,2026-05-26,1586602.01,,SMB,INIT-07
+74,CMP0074,Seasonal Promotion May 2026 #074,Seasonal Promotion,Paid Search,2026-05-21,2026-08-06,2003322.42,Cleaning Supplies,Hospitality,INIT-06
+75,CMP0075,Repeat Purchase May 2026 #075,Repeat Purchase,Email,2026-05-20,2026-07-18,497762.70,,Independent Professional,INIT-06
+76,CMP0076,Bulk Purchase Discount Oct 2026 #076,Bulk Purchase Discount,Paid Search,2026-10-05,2026-11-30,744238.16,,,INIT-08
+77,CMP0077,Free Delivery Jun 2026 #077,Free Delivery,Marketplace Promotions,2026-06-20,2026-08-23,561481.47,Packaging Materials,,
+78,CMP0078,Business Customer Acquisition May 2026 #078,Business Customer Acquisition,Marketplace Promotions,2026-05-06,2026-06-29,1015102.00,,Enterprise,
+79,CMP0079,Business Customer Acquisition Jun 2026 #079,Business Customer Acquisition,Paid Search,2026-06-08,2026-07-23,150669.38,,,INIT-06
+80,CMP0080,Enterprise Onboarding Mar 2026 #080,Enterprise Onboarding,Email,2026-03-20,2026-06-19,788481.10,,,INIT-04
+81,CMP0081,Bulk Purchase Discount Sep 2026 #081,Bulk Purchase Discount,Paid Search,2026-09-05,2026-10-14,123669.89,,,
+82,CMP0082,First Order Incentive Mar 2026 #082,First Order Incentive,Email,2026-03-15,2026-05-28,121455.28,,,INIT-08
+83,CMP0083,Enterprise Onboarding Dec 2025 #083,Enterprise Onboarding,Email,2025-12-13,2026-01-19,212730.91,Furniture,Retailer,
+84,CMP0084,Bulk Purchase Discount Mar 2026 #084,Bulk Purchase Discount,Marketplace Promotions,2026-03-30,2026-04-29,88654.79,Cleaning Supplies,Retailer,INIT-05
+85,CMP0085,Bulk Purchase Discount Oct 2026 #085,Bulk Purchase Discount,Paid Search,2026-10-09,2026-11-22,354714.08,,,
+86,CMP0086,Enterprise Onboarding Aug 2026 #086,Enterprise Onboarding,Email,2026-08-19,2026-09-12,193359.72,Cleaning Supplies,Independent Professional,
+87,CMP0087,Category Push Aug 2026 #087,Category Push,Marketplace Promotions,2026-08-18,2026-11-04,134428.43,IT Accessories,,
+88,CMP0088,Seasonal Promotion Jul 2026 #088,Seasonal Promotion,Email,2026-07-10,2026-09-27,1736617.41,,Hospitality,
+89,CMP0089,Seasonal Promotion Aug 2026 #089,Seasonal Promotion,Email,2026-08-03,2026-09-13,167981.46,,,
+90,CMP0090,Bulk Purchase Discount Feb 2026 #090,Bulk Purchase Discount,Marketplace Promotions,2026-02-26,2026-05-24,377042.82,IT Accessories,Education,
+91,CMP0091,Repeat Purchase Jun 2026 #091,Repeat Purchase,Social Media,2026-06-04,2026-07-04,205107.57,Furniture,,INIT-06
+92,CMP0092,Seasonal Promotion Jul 2026 #092,Seasonal Promotion,Email,2026-07-22,2026-10-16,102060.67,,,
+93,CMP0093,First Order Incentive Sep 2026 #093,First Order Incentive,Paid Search,2026-09-24,2026-10-21,67245.59,,,
+94,CMP0094,Bulk Purchase Discount Feb 2026 #094,Bulk Purchase Discount,Social Media,2026-02-23,2026-04-19,69293.36,Cleaning Supplies,Healthcare,INIT-04
+95,CMP0095,Category Push Apr 2026 #095,Category Push,Paid Search,2026-04-19,2026-06-24,405167.97,,Hospitality,
+96,CMP0096,Free Delivery May 2026 #096,Free Delivery,Social Media,2026-05-28,2026-08-16,823220.85,,,INIT-06
+97,CMP0097,Free Delivery Mar 2026 #097,Free Delivery,Email,2026-03-18,2026-05-23,92930.74,,Education,INIT-01
+98,CMP0098,Free Delivery May 2026 #098,Free Delivery,Paid Search,2026-05-13,2026-05-30,1591405.76,Packaging Materials,,INIT-05
+99,CMP0099,Enterprise Onboarding Aug 2026 #099,Enterprise Onboarding,Email,2026-08-27,2026-09-16,2239513.73,,,INIT-02
+100,CMP0100,Enterprise Onboarding May 2026 #100,Enterprise Onboarding,Email,2026-05-09,2026-06-04,172285.50,,,

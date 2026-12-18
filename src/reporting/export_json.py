@@ -5,14 +5,18 @@ files, so it needs no server and a reviewer can open it from a link.
 Both read the same SQL, so the two cannot disagree.
 """
 from __future__ import annotations
-import sys, json, datetime as dt
-from pathlib import Path
-import pandas as pd
+
+import datetime as dt
+import json
+import sys
 from decimal import Decimal
+from pathlib import Path
+
+import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "src"))
-from analytics import kpi   # noqa: E402
+from analytics import kpi  # noqa: E402
 
 OUT = ROOT / "docs" / "data"
 OUT.mkdir(parents=True, exist_ok=True)
@@ -131,10 +135,12 @@ bundle["rowcounts"] = jsonable(kpi.q("""
     ORDER BY n DESC"""))
 
 sys.path.insert(0, str(ROOT / "src"))
-from generator import config as GC   # noqa: E402
+from generator import config as GC  # noqa: E402
+
 bundle["plan"] = GC.PLAN
 
-from analytics import agent as _agent   # noqa: E402
+from analytics import agent as _agent  # noqa: E402
+
 bundle["agent"] = _agent.run()
 print(f"{'agent findings':18s} {len(bundle['agent']):>6,}")
 

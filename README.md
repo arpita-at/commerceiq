@@ -58,6 +58,35 @@ is observational, not causal, and recommends a controlled test before funding a 
 keep pace, which compresses payback. The CAC series is computed against paid first
 orders only, so organic acquisition does not flatter the ratio.
 
+## The console
+
+![Executive overview](screenshots/01-executive-overview.jpg)
+*Executive overview: attainment against the annual plan, weighted KPIs, and the volume and rate bridge.*
+
+![Analyst agent](screenshots/02-analyst-agent.jpg)
+*Analyst agent: 8 deterministic rules, each finding carrying its evidence, the rule that fired, a stated confidence and the query behind it.*
+
+![Traffic and funnel](screenshots/03-traffic-funnel.jpg)
+*Funnel: identical browse behaviour across devices, divergence only at checkout completion.*
+
+---
+
+## The analyst agent
+
+A rule engine, not a model. Eight rules read the warehouse and emit ranked findings.
+The contract is the same one I use across my other agent work:
+
+1. **Rules decide.** Every finding comes from an explicit threshold you can read.
+2. **No finding without evidence.** Each carries the computed numbers and names its query.
+3. **Nothing acts by itself.** The agent proposes, a human approves. There is no write path.
+4. **Missing evidence is reported as missing**, never guessed.
+5. **Confidence is stated**, and it is lower where the relationship is observational.
+
+Writing the rules surfaced a real analytical bug. The campaign rule originally flagged 39
+of 100 campaigns, because a campaign with 20 sessions has a meaningless efficiency ratio:
+one order swings it by half. Adding a volume guard of 300 sessions and INR 5 lakh of spend
+cut it to 20 genuine cases, and the suppressed campaigns are reported rather than hidden.
+
 ---
 
 ## Architecture
@@ -137,8 +166,19 @@ The suite earned its place during the build: it caught 8 order lines where a pri
 jitter had pushed unit cost above unit price on thin-margin electronics. The generator
 was fixed and the data reloaded, rather than the rows being patched.
 
-The ETL is idempotent. Rerunning the full load inserts zero duplicate rows, which is
-verified by running it twice and comparing counts.
+The ETL is idempotent. Rerunning the full load inserts zero duplicate rows, verified in CI
+by loading twice and comparing counts.
+
+**53 pytest tests** cover KPI arithmetic, revenue reconciliation, the decomposition bridge
+closing, funnel monotonicity, generator reproducibility, agent rule evaluation, experiment
+statistics and cross-output agreement between the console, Excel and the warehouse.
+
+Two bugs the suite caught during the build, both fixed at source rather than in the data:
+
+- `fact_customer_events` had no natural key, so the second ETL run inserted all 857,808
+  rows again. Fixed with a uniqueness constraint, plus a test asserting the constraint exists.
+- 8 order lines had unit cost above unit price, because the price jitter in the generator
+  was not floored against cost and thin-margin electronics could invert.
 
 ---
 
@@ -176,11 +216,38 @@ database/schemas/   star schema DDL with documented grain
 sql/                19 analyses in 6 folders, each with question, interpretation, action
 src/generator/      seeded synthetic data simulator
 src/ingestion/      idempotent ETL with audit, quarantine and validation
-src/analytics/      KPI layer shared by every output
-src/reporting/      static JSON export for the public console
+src/analytics/      KPI layer, analyst agent, A/B test
+src/reporting/      console JSON, Excel, Power BI, case studies, data dictionary
 dashboard/          Streamlit application, 8 pages
 docs/               GitHub Pages console (HTML, CSS, ECharts)
+excel/              10-sheet management workbook
+powerbi/            source extracts, semantic model, 40+ DAX measures
+case_studies/       7 written analyses, figures computed at generation time
+documentation/      data dictionary, KPI definitions, simulation assumptions
+tests/              53 pytest tests
 ```
+
+## Reading order
+
+| If you have | Read |
+|---|---|
+| 2 minutes | the [live console](https://arpita-at.github.io/commerceiq/), executive and agent views |
+| 10 minutes | [case study 2](case_studies/02_funnel_dropoff.md) and [case study 6](case_studies/06_experience_and_operations.md) |
+| 30 minutes | [KPI definitions](documentation/KPI_DEFINITIONS.md), then `sql/` |
+| hiring | [RESUME_BULLETS.md](RESUME_BULLETS.md), [INTERVIEW_GUIDE.md](INTERVIEW_GUIDE.md), [PROJECT_STATUS.md](PROJECT_STATUS.md) |
+
+## Case studies
+
+1. [Campaign optimisation](case_studies/01_campaign_optimisation.md)
+2. [Customer funnel drop-off](case_studies/02_funnel_dropoff.md)
+3. [Revenue growth decomposition](case_studies/03_revenue_decomposition.md)
+4. [Customer retention](case_studies/04_customer_retention.md)
+5. [Rising acquisition cost](case_studies/05_acquisition_cost.md)
+6. [Customer experience and operations](case_studies/06_experience_and_operations.md)
+7. [Mobile checkout experiment](case_studies/07_mobile_checkout_experiment.md)
+
+Figures in every case study are computed from the warehouse when the file is generated,
+by `src/reporting/build_case_studies.py`, so they cannot drift from the data.
 
 ---
 

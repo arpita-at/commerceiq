@@ -5,13 +5,15 @@ docs/SIMULATION_ASSUMPTIONS.md so an analyst can verify what was seeded
 versus what the analysis discovered.
 """
 from __future__ import annotations
-import sys, datetime as dt
+
+import sys
 from pathlib import Path
+
 import numpy as np
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from generator import config as C   # noqa: E402
+from generator import config as C  # noqa: E402
 
 OUT = Path(__file__).resolve().parents[2] / "data" / "generated"
 rng = np.random.default_rng(C.SEED + 1)
@@ -47,8 +49,6 @@ def main():
     day_w /= day_w.sum()
     di = rng.choice(len(dates), size=n, p=day_w)
     s_date_key = dates.date_key.to_numpy()[di]
-    s_month_key = dates.month_key.to_numpy()[di]
-    s_is_festive = dates.is_festive_season.to_numpy()[di]
     s_full = dates.full_date.to_numpy()[di]
 
     # ---------------- channel, device, geography --------------------------
@@ -56,7 +56,6 @@ def main():
     ch_idx = rng.choice(len(ch_names), n, p=np.array([C.CHANNELS[c]["w"] for c in ch_names]))
     s_channel_key = channels.channel_key.to_numpy()[ch_idx]
     ch_conv = np.array([C.CHANNELS[c]["conv"] for c in ch_names])[ch_idx]
-    is_paid = np.array([C.CHANNELS[c]["paid"] for c in ch_names])[ch_idx]
 
     dev_names = list(C.DEVICES)
     dev_idx = rng.choice(len(dev_names), n, p=np.array(list(C.DEVICES.values())))

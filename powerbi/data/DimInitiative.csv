@@ -1,0 +1,9 @@
+initiative_key,initiative_id,initiative_name,business_objective,owner_role,start_date,end_date,target_kpi_name,target_kpi_value,budget_inr
+1,INIT-01,SMB Acquisition Push,Grow new SMB customer accounts,Head of Growth,2026-01-20,2026-10-14,new_customers,291.38,6029825.43
+2,INIT-02,Bulk Order Programme,Raise bulk order share of GMV,Category Lead,2025-12-07,2026-05-13,bulk_gmv,36159.37,2303464.09
+3,INIT-03,Mobile Checkout Fix,Lift mobile checkout conversion,Product Manager,2026-03-13,2026-08-22,mobile_cvr,8545.12,904687.78
+4,INIT-04,East Region Delivery,Improve East on-time delivery,Operations Lead,2026-02-17,2026-10-24,on_time_rate,24732.55,672522.07
+5,INIT-05,Enterprise Onboarding,Onboard enterprise accounts,Enterprise Sales Lead,2026-01-02,2026-06-10,enterprise_gmv,29472.82,3648833.07
+6,INIT-06,Repeat Purchase Programme,Raise 90-day repeat rate,CRM Manager,2026-03-16,2026-09-07,repeat_rate,93411.60,4334486.26
+7,INIT-07,Margin Recovery,Improve contribution margin,Finance Business Partner,2025-12-19,2026-08-01,contribution_margin,17706.74,2084943.44
+8,INIT-08,Category Expansion: Industrial,Grow industrial supplies GMV,Category Lead,2026-03-10,2026-08-11,industrial_gmv,46784.52,3673433.33

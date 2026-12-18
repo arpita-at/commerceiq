@@ -1,0 +1,8 @@
+channel_key,channel_name,channel_group,is_paid
+1,Organic Search,Organic,False
+2,Paid Search,Paid,True
+3,Direct,Owned,False
+4,Email,Owned,False
+5,Social Media,Paid,True
+6,Marketplace Promotions,Paid,True
+7,Referral,Referral,False

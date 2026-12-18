@@ -6,13 +6,17 @@ Writes to data/generated/ as CSV, which the ingestion step loads into raw.*.
 NOTHING here is real business data.  Every figure is simulated.
 """
 from __future__ import annotations
-import os, sys, math, hashlib, datetime as dt
+
+import datetime as dt
+import math
+import sys
 from pathlib import Path
+
 import numpy as np
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from generator import config as C   # noqa: E402
+from generator import config as C  # noqa: E402
 
 OUT = Path(__file__).resolve().parents[2] / "data" / "generated"
 OUT.mkdir(parents=True, exist_ok=True)

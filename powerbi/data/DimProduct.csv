@@ -1,0 +1,1001 @@
+product_key,product_id,product_name,category,sub_category,brand,unit_price,unit_cost,is_bulk_eligible,launch_date
+1,SKU00001,Mirabel Core Trash Liner Roll,Cleaning Supplies,Trash Liner Roll,Volux,1400.88,901.74,True,2025-10-25
+2,SKU00002,Mirabel Industrial Desk Organiser,Office Supplies,Desk Organiser,Mirabel,247.21,194.91,False,2024-04-13
+3,SKU00003,Trezo Essential Hand Sanitiser 500ml,Cleaning Supplies,Hand Sanitiser 500ml,Trezo,808.29,478.35,False,2024-08-21
+4,SKU00004,Nordway Compact Gel Pen Pack,Office Supplies,Gel Pen Pack,Trezo,130.85,105.31,True,2023-07-23
+5,SKU00005,Nordway Core HDMI Cable,IT Accessories,HDMI Cable,Volux,3749.68,3084.67,True,2024-07-15
+6,SKU00006,Onstead Core Monitor 24in,Electronics,Monitor 24in,Arvoc,75510.75,64149.66,True,2024-04-29
+7,SKU00007,Mirabel Heavy Duty Trash Liner Roll,Cleaning Supplies,Trash Liner Roll,Mirabel,608.70,429.17,False,2025-01-04
+8,SKU00008,Keltra Core Whiteboard Marker,Office Supplies,Whiteboard Marker,Mirabel,596.39,408.68,True,2024-08-29
+9,SKU00009,Sarvin Compact Mailer Bag Pack,Packaging Materials,Mailer Bag Pack,Sarvin,1727.90,1234.46,True,2024-04-11
+10,SKU00010,Keltra Premium Safety Helmet,Industrial Supplies,Safety Helmet,Nordway,559.68,416.13,True,2024-04-02
+11,SKU00011,Sarvin Industrial Stapler,Office Supplies,Stapler,Arvoc,396.99,291.91,True,2024-11-06
+12,SKU00012,Keltra Compact Filing Rack,Furniture,Filing Rack,Trezo,12467.37,7805.39,True,2023-07-08
+13,SKU00013,Keltra Essential A4 Paper Ream,Office Supplies,A4 Paper Ream,Volux,278.26,210.53,True,2025-10-24
+14,SKU00014,Mirabel Compact Network Switch,Electronics,Network Switch,Nordway,5821.64,5015.55,True,2024-12-26
+15,SKU00015,Sarvin Heavy Duty A4 Paper Ream,Office Supplies,A4 Paper Ream,Onstead,149.10,120.86,False,2024-07-03
+16,SKU00016,Nordway Heavy Duty Mop Set,Cleaning Supplies,Mop Set,Onstead,306.28,214.67,False,2023-08-26
+17,SKU00017,Nordway Essential File Folder Set,Office Supplies,File Folder Set,Arvoc,880.08,629.28,False,2024-11-30
+18,SKU00018,Volux Premium Mechanical Keyboard,IT Accessories,Mechanical Keyboard,Keltra,6704.65,5501.88,True,2023-10-15
+19,SKU00019,Onstead Premium Packing Tape Set,Packaging Materials,Packing Tape Set,Nordway,3157.49,2142.19,False,2023-08-10
+20,SKU00020,Nordway Compact Projector,Electronics,Projector,Sarvin,8444.92,7319.69,True,2024-06-19
+21,SKU00021,Trezo Pro Whiteboard Marker,Office Supplies,Whiteboard Marker,Nordway,134.68,97.05,True,2024-12-18
+22,SKU00022,Volux Prime Projector,Electronics,Projector,Volux,27397.83,24323.11,True,2023-08-07
+23,SKU00023,Trezo Compact Stapler,Office Supplies,Stapler,Sarvin,335.99,255.33,False,2024-05-30
+24,SKU00024,Sarvin Heavy Duty Tablet 10in,Electronics,Tablet 10in,Onstead,6250.38,5315.35,False,2024-06-25
+25,SKU00025,Trezo Prime Hand Sanitiser 500ml,Cleaning Supplies,Hand Sanitiser 500ml,Mirabel,641.39,458.49,False,2025-03-15
+26,SKU00026,Onstead Lite Microfibre Cloth Pack,Cleaning Supplies,Microfibre Cloth Pack,Arvoc,96.43,66.08,True,2023-11-18
+27,SKU00027,Mirabel Lite Void Fill Paper,Packaging Materials,Void Fill Paper,Arvoc,450.83,252.69,True,2025-02-06
+28,SKU00028,Nordway Lite Desk Organiser,Office Supplies,Desk Organiser,Volux,2147.54,1531.48,False,2023-09-13
+29,SKU00029,Sarvin Heavy Duty Laser Printer,Electronics,Laser Printer,Mirabel,3141.66,2625.92,True,2024-06-25
+30,SKU00030,Volux Pro Stretch Film,Packaging Materials,Stretch Film,Volux,634.04,468.09,False,2025-07-14
+31,SKU00031,Trezo Max Mechanical Keyboard,IT Accessories,Mechanical Keyboard,Arvoc,10183.95,8661.45,True,2023-12-24
+32,SKU00032,Keltra Prime Stapler,Office Supplies,Stapler,Onstead,1867.98,1364.47,False,2024-02-03
+33,SKU00033,Sarvin Premium HDMI Cable,IT Accessories,HDMI Cable,Volux,3419.00,2668.37,True,2023-11-19
+34,SKU00034,Trezo Pro Corrugated Box Pack,Packaging Materials,Corrugated Box Pack,Onstead,1019.56,701.31,True,2025-06-29
+35,SKU00035,Volux Compact Bubble Wrap Roll,Packaging Materials,Bubble Wrap Roll,Sarvin,68.79,41.55,True,2024-10-08
+36,SKU00036,Keltra Lite Mailer Bag Pack,Packaging Materials,Mailer Bag Pack,Onstead,440.24,289.81,True,2025-10-12
+37,SKU00037,Volux Essential Torque Wrench,Industrial Supplies,Torque Wrench,Onstead,521.12,362.75,True,2024-01-06
+38,SKU00038,Onstead Pro USB-C Hub,IT Accessories,USB-C Hub,Trezo,2615.86,2031.52,False,2023-09-10
+39,SKU00039,Arvoc Industrial Safety Helmet,Industrial Supplies,Safety Helmet,Arvoc,3265.65,2264.60,True,2023-10-24
+40,SKU00040,Sarvin Essential Tablet 10in,Electronics,Tablet 10in,Onstead,7466.44,6581.51,True,2025-01-07
+41,SKU00041,Onstead Core Stapler,Office Supplies,Stapler,Trezo,605.88,426.70,True,2023-10-27
+42,SKU00042,Volux Lite Torque Wrench,Industrial Supplies,Torque Wrench,Mirabel,5815.07,3792.36,False,2023-12-14
+43,SKU00043,Sarvin Heavy Duty File Folder Set,Office Supplies,File Folder Set,Volux,1888.93,1543.89,True,2025-01-20
+44,SKU00044,Keltra Compact Whiteboard Marker,Office Supplies,Whiteboard Marker,Keltra,255.81,208.16,False,2023-10-10
+45,SKU00045,Trezo Compact Webcam,IT Accessories,Webcam,Onstead,1416.07,1130.86,False,2024-11-23
+46,SKU00046,Trezo Compact Whiteboard Marker,Office Supplies,Whiteboard Marker,Sarvin,209.58,155.80,False,2023-12-16
+47,SKU00047,Trezo Max Stapler,Office Supplies,Stapler,Onstead,1650.01,1333.83,True,2023-10-18
+48,SKU00048,Trezo Core UPS 1kVA,Electronics,UPS 1kVA,Arvoc,35356.65,30995.46,False,2023-10-05
+49,SKU00049,Trezo Prime A4 Paper Ream,Office Supplies,A4 Paper Ream,Sarvin,1456.27,1001.17,True,2025-04-29
+50,SKU00050,Arvoc Compact Filing Rack,Furniture,Filing Rack,Volux,7415.89,5018.01,True,2024-02-25
+51,SKU00051,Volux Prime USB-C Hub,IT Accessories,USB-C Hub,Nordway,9972.36,8540.04,True,2025-04-28
+52,SKU00052,Mirabel Industrial Inspection Lamp,Industrial Supplies,Inspection Lamp,Mirabel,16751.03,11688.66,True,2023-12-15
+53,SKU00053,Volux Pro Desk Organiser,Office Supplies,Desk Organiser,Onstead,246.99,170.30,False,2024-02-02
+54,SKU00054,Sarvin Core Projector,Electronics,Projector,Arvoc,5749.11,5218.41,True,2024-03-13
+55,SKU00055,Trezo Pro Mechanical Keyboard,IT Accessories,Mechanical Keyboard,Arvoc,8355.82,6426.52,True,2024-02-02
+56,SKU00056,Arvoc Essential Void Fill Paper,Packaging Materials,Void Fill Paper,Sarvin,248.96,182.32,False,2023-08-18
+57,SKU00057,Arvoc Industrial Desk Organiser,Office Supplies,Desk Organiser,Trezo,212.12,160.95,False,2023-12-30
+58,SKU00058,Arvoc Industrial Laptop Stand,IT Accessories,Laptop Stand,Keltra,423.34,372.08,True,2024-12-16
+59,SKU00059,Mirabel Lite Whiteboard Marker,Office Supplies,Whiteboard Marker,Sarvin,202.52,143.75,True,2024-06-04
+60,SKU00060,Nordway Pro A4 Paper Ream,Office Supplies,A4 Paper Ream,Volux,396.79,308.16,True,2024-01-30
+61,SKU00061,Nordway Prime Tablet 10in,Electronics,Tablet 10in,Mirabel,3764.72,3158.21,True,2025-03-13
+62,SKU00062,Nordway Core Work Gloves Box,Industrial Supplies,Work Gloves Box,Mirabel,5954.45,4625.67,True,2024-05-29
+63,SKU00063,Nordway Max Microfibre Cloth Pack,Cleaning Supplies,Microfibre Cloth Pack,Sarvin,302.93,219.02,True,2025-10-01
+64,SKU00064,Mirabel Core Wireless Mouse,IT Accessories,Wireless Mouse,Onstead,743.50,563.01,True,2025-06-24
+65,SKU00065,Mirabel Core Mailer Bag Pack,Packaging Materials,Mailer Bag Pack,Onstead,254.51,175.69,True,2024-07-20
+66,SKU00066,Nordway Premium USB-C Hub,IT Accessories,USB-C Hub,Keltra,659.00,539.15,True,2025-09-07
+67,SKU00067,Arvoc Core Stapler,Office Supplies,Stapler,Onstead,2332.33,1644.21,False,2025-07-10
+68,SKU00068,Mirabel Premium Microfibre Cloth Pack,Cleaning Supplies,Microfibre Cloth Pack,Arvoc,2309.07,1493.07,False,2025-04-17
+69,SKU00069,Trezo Lite Disinfectant Spray,Cleaning Supplies,Disinfectant Spray,Onstead,2454.67,1494.66,False,2023-08-03
+70,SKU00070,Arvoc Prime Desk Organiser,Office Supplies,Desk Organiser,Volux,725.99,552.41,False,2024-02-01
+71,SKU00071,Nordway Prime Inspection Lamp,Industrial Supplies,Inspection Lamp,Trezo,460.72,316.09,True,2023-10-22
+72,SKU00072,Sarvin Prime Wireless Mouse,IT Accessories,Wireless Mouse,Keltra,2509.97,2033.93,True,2023-11-14
+73,SKU00073,Mirabel Heavy Duty Stapler,Office Supplies,Stapler,Sarvin,292.63,209.56,True,2023-07-22
+74,SKU00074,Nordway Essential Webcam,IT Accessories,Webcam,Onstead,654.59,541.32,True,2025-08-21
+75,SKU00075,Onstead Premium Torque Wrench,Industrial Supplies,Torque Wrench,Volux,11786.20,7786.71,True,2024-07-19
+76,SKU00076,Trezo Pro Bubble Wrap Roll,Packaging Materials,Bubble Wrap Roll,Arvoc,3013.20,1913.80,False,2024-10-22
+77,SKU00077,Onstead Pro A4 Paper Ream,Office Supplies,A4 Paper Ream,Sarvin,300.71,207.32,True,2023-07-07
+78,SKU00078,Onstead Max Whiteboard Marker,Office Supplies,Whiteboard Marker,Trezo,1803.72,1423.43,False,2025-06-20
+79,SKU00079,Mirabel Prime Mechanical Keyboard,IT Accessories,Mechanical Keyboard,Sarvin,11192.90,8419.65,True,2023-10-27
+80,SKU00080,Mirabel Heavy Duty Packing Tape Set,Packaging Materials,Packing Tape Set,Nordway,1049.56,680.14,False,2025-09-08
+81,SKU00081,Sarvin Max Stretch Film,Packaging Materials,Stretch Film,Arvoc,468.48,301.55,True,2023-08-10
+82,SKU00082,Volux Prime UPS 1kVA,Electronics,UPS 1kVA,Volux,27283.07,24036.80,False,2024-04-03
+83,SKU00083,Sarvin Pro Webcam,IT Accessories,Webcam,Nordway,8954.77,6890.52,False,2024-12-09
+84,SKU00084,Trezo Compact UPS 1kVA,Electronics,UPS 1kVA,Nordway,16061.36,13635.65,False,2023-07-29
+85,SKU00085,Trezo Essential Desk Organiser,Office Supplies,Desk Organiser,Onstead,397.33,305.31,True,2025-09-21
+86,SKU00086,Nordway Max Safety Helmet,Industrial Supplies,Safety Helmet,Volux,4627.37,3475.10,True,2025-07-09
+87,SKU00087,Sarvin Pro Hand Sanitiser 500ml,Cleaning Supplies,Hand Sanitiser 500ml,Mirabel,1074.07,687.00,False,2025-06-08
+88,SKU00088,Sarvin Industrial Wireless Mouse,IT Accessories,Wireless Mouse,Nordway,2216.39,1647.56,True,2025-03-27
+89,SKU00089,Arvoc Core Stapler,Office Supplies,Stapler,Arvoc,1648.30,1321.65,True,2025-08-05
+90,SKU00090,Mirabel Max File Folder Set,Office Supplies,File Folder Set,Keltra,316.86,258.08,True,2024-07-07
+91,SKU00091,Onstead Lite Whiteboard Marker,Office Supplies,Whiteboard Marker,Nordway,771.27,624.82,False,2023-07-28
+92,SKU00092,Keltra Pro Void Fill Paper,Packaging Materials,Void Fill Paper,Keltra,276.87,179.88,False,2024-10-06
+93,SKU00093,Trezo Pro Inspection Lamp,Industrial Supplies,Inspection Lamp,Trezo,6149.26,3858.23,False,2025-09-11
+94,SKU00094,Onstead Lite Whiteboard Marker,Office Supplies,Whiteboard Marker,Nordway,284.06,230.52,True,2024-08-07
+95,SKU00095,Sarvin Compact Webcam,IT Accessories,Webcam,Onstead,2161.24,1664.68,True,2024-10-20
+96,SKU00096,Arvoc Heavy Duty HDMI Cable,IT Accessories,HDMI Cable,Volux,7416.13,5600.55,False,2025-08-15
+97,SKU00097,Nordway Core Caster Wheel Set,Industrial Supplies,Caster Wheel Set,Volux,4679.88,3446.69,False,2024-11-30
+98,SKU00098,Sarvin Max Storage Cabinet,Furniture,Storage Cabinet,Arvoc,15929.02,12351.52,False,2024-06-15
+99,SKU00099,Trezo Lite File Folder Set,Office Supplies,File Folder Set,Nordway,493.56,345.56,False,2024-03-02
+100,SKU00100,Sarvin Compact Webcam,IT Accessories,Webcam,Volux,5852.35,4766.00,True,2025-07-22
+101,SKU00101,Keltra Industrial Tablet 10in,Electronics,Tablet 10in,Keltra,71958.83,63657.71,True,2023-12-05
+102,SKU00102,Sarvin Pro Whiteboard Marker,Office Supplies,Whiteboard Marker,Keltra,124.92,97.51,True,2025-10-03
+103,SKU00103,Sarvin Core HDMI Cable,IT Accessories,HDMI Cable,Arvoc,1063.40,843.05,True,2023-12-10
+104,SKU00104,Nordway Lite Whiteboard Marker,Office Supplies,Whiteboard Marker,Keltra,131.27,99.69,False,2025-05-13
+105,SKU00105,Mirabel Compact Laptop Stand,IT Accessories,Laptop Stand,Onstead,353.00,284.41,True,2025-05-22
+106,SKU00106,Keltra Pro Workstation Desk,Furniture,Workstation Desk,Nordway,4103.54,2631.76,False,2024-07-22
+107,SKU00107,Volux Core HDMI Cable,IT Accessories,HDMI Cable,Onstead,895.47,690.91,True,2024-01-24
+108,SKU00108,Volux Industrial Mechanical Keyboard,IT Accessories,Mechanical Keyboard,Trezo,370.25,299.05,False,2025-01-26
+109,SKU00109,Keltra Prime Tool Kit,Industrial Supplies,Tool Kit,Arvoc,10684.69,6790.61,False,2024-03-26
+110,SKU00110,Sarvin Lite HDMI Cable,IT Accessories,HDMI Cable,Nordway,428.38,359.17,False,2025-06-02
+111,SKU00111,Sarvin Max Caster Wheel Set,Industrial Supplies,Caster Wheel Set,Keltra,3002.06,2087.87,True,2024-03-02
+112,SKU00112,Nordway Prime Caster Wheel Set,Industrial Supplies,Caster Wheel Set,Arvoc,1521.80,1041.71,True,2024-05-22
+113,SKU00113,Sarvin Max Inspection Lamp,Industrial Supplies,Inspection Lamp,Arvoc,547.96,350.06,True,2024-02-02
+114,SKU00114,Nordway Core Mop Set,Cleaning Supplies,Mop Set,Keltra,183.81,109.50,False,2023-10-01
+115,SKU00115,Onstead Premium Mailer Bag Pack,Packaging Materials,Mailer Bag Pack,Keltra,3671.34,2251.41,False,2024-01-11
+116,SKU00116,Sarvin Compact Conference Table,Furniture,Conference Table,Arvoc,31813.63,24315.56,False,2023-11-14
+117,SKU00117,Arvoc Max Stapler,Office Supplies,Stapler,Trezo,173.63,120.50,False,2023-07-12
+118,SKU00118,Sarvin Industrial Mop Set,Cleaning Supplies,Mop Set,Trezo,1023.18,724.80,False,2024-11-14
+119,SKU00119,Trezo Heavy Duty Gel Pen Pack,Office Supplies,Gel Pen Pack,Trezo,462.40,368.22,True,2025-03-09
+120,SKU00120,Mirabel Lite File Folder Set,Office Supplies,File Folder Set,Sarvin,597.05,478.01,True,2024-09-13
+121,SKU00121,Keltra Core Mechanical Keyboard,IT Accessories,Mechanical Keyboard,Trezo,2902.91,2486.24,True,2025-07-17
+122,SKU00122,Sarvin Core Bubble Wrap Roll,Packaging Materials,Bubble Wrap Roll,Onstead,4245.09,3128.36,True,2024-01-04
+123,SKU00123,Trezo Industrial File Folder Set,Office Supplies,File Folder Set,Keltra,796.38,552.31,True,2025-01-31
+124,SKU00124,Onstead Pro Trash Liner Roll,Cleaning Supplies,Trash Liner Roll,Onstead,953.96,625.21,True,2025-01-25
+125,SKU00125,Trezo Pro Desk Organiser,Office Supplies,Desk Organiser,Trezo,1227.53,876.14,True,2025-09-10
+126,SKU00126,Volux Pro Conference Table,Furniture,Conference Table,Keltra,17174.16,12218.22,False,2024-03-19
+127,SKU00127,Nordway Core File Folder Set,Office Supplies,File Folder Set,Keltra,386.04,308.19,False,2023-06-28
+128,SKU00128,Keltra Compact HDMI Cable,IT Accessories,HDMI Cable,Trezo,1141.67,888.31,False,2023-12-10
+129,SKU00129,Onstead Compact Webcam,IT Accessories,Webcam,Volux,2225.12,1874.70,True,2024-03-30
+130,SKU00130,Nordway Industrial Workstation Desk,Furniture,Workstation Desk,Arvoc,11906.05,8044.77,True,2024-12-16
+131,SKU00131,Mirabel Essential UPS 1kVA,Electronics,UPS 1kVA,Arvoc,5348.16,4806.48,False,2023-06-19
+132,SKU00132,Nordway Premium Safety Helmet,Industrial Supplies,Safety Helmet,Onstead,2914.69,2113.50,True,2024-04-12
+133,SKU00133,Nordway Core Packing Tape Set,Packaging Materials,Packing Tape Set,Onstead,331.57,186.07,False,2025-10-06
+134,SKU00134,Volux Lite Corrugated Box Pack,Packaging Materials,Corrugated Box Pack,Onstead,161.12,97.07,False,2023-10-26
+135,SKU00135,Trezo Max File Folder Set,Office Supplies,File Folder Set,Arvoc,338.16,262.08,False,2025-03-08
+136,SKU00136,Keltra Lite Safety Helmet,Industrial Supplies,Safety Helmet,Volux,1066.75,671.99,True,2025-07-04
+137,SKU00137,Volux Lite Gel Pen Pack,Office Supplies,Gel Pen Pack,Onstead,208.09,148.30,True,2024-07-10
+138,SKU00138,Trezo Industrial Reception Sofa,Furniture,Reception Sofa,Trezo,14395.44,10463.86,True,2025-06-22
+139,SKU00139,Keltra Pro Hand Sanitiser 500ml,Cleaning Supplies,Hand Sanitiser 500ml,Arvoc,2555.26,1776.50,True,2024-09-26
+140,SKU00140,Sarvin Lite Whiteboard Marker,Office Supplies,Whiteboard Marker,Trezo,1022.80,795.30,False,2024-04-14
+141,SKU00141,Keltra Essential Whiteboard Marker,Office Supplies,Whiteboard Marker,Keltra,329.36,266.95,False,2024-11-02
+142,SKU00142,Onstead Max Whiteboard Marker,Office Supplies,Whiteboard Marker,Onstead,2465.65,1931.48,True,2025-08-21
+143,SKU00143,Trezo Prime Desk Organiser,Office Supplies,Desk Organiser,Mirabel,2313.09,1803.90,False,2024-11-22
+144,SKU00144,Keltra Lite Microfibre Cloth Pack,Cleaning Supplies,Microfibre Cloth Pack,Nordway,317.89,211.82,False,2023-08-16
+145,SKU00145,Mirabel Core Conference Table,Furniture,Conference Table,Trezo,5139.15,3785.25,True,2025-02-17
+146,SKU00146,Mirabel Max Safety Helmet,Industrial Supplies,Safety Helmet,Arvoc,6545.55,4548.25,False,2024-08-25
+147,SKU00147,Arvoc Max Laser Printer,Electronics,Laser Printer,Onstead,62523.63,56461.16,True,2025-05-27
+148,SKU00148,Onstead Lite Projector,Electronics,Projector,Sarvin,2952.16,2499.06,True,2025-03-08
+149,SKU00149,Arvoc Compact Whiteboard Marker,Office Supplies,Whiteboard Marker,Arvoc,922.90,687.05,False,2024-05-28
+150,SKU00150,Onstead Max Tablet 10in,Electronics,Tablet 10in,Keltra,43921.77,38711.05,True,2025-10-31
+151,SKU00151,Onstead Prime Trash Liner Roll,Cleaning Supplies,Trash Liner Roll,Nordway,418.92,264.03,True,2025-08-28
+152,SKU00152,Volux Prime Conference Table,Furniture,Conference Table,Sarvin,10949.00,7822.84,False,2025-08-28
+153,SKU00153,Keltra Lite Mechanical Keyboard,IT Accessories,Mechanical Keyboard,Keltra,461.54,361.86,False,2023-11-20
+154,SKU00154,Onstead Compact Stapler,Office Supplies,Stapler,Sarvin,641.34,478.56,True,2024-06-07
+155,SKU00155,Trezo Lite Caster Wheel Set,Industrial Supplies,Caster Wheel Set,Mirabel,702.78,508.82,True,2024-02-07
+156,SKU00156,Sarvin Max Torque Wrench,Industrial Supplies,Torque Wrench,Volux,3521.97,2732.43,False,2024-04-30
+157,SKU00157,Volux Heavy Duty Stretch Film,Packaging Materials,Stretch Film,Trezo,1114.35,805.27,True,2023-08-06
+158,SKU00158,Nordway Max Filing Rack,Furniture,Filing Rack,Nordway,2352.65,1477.54,False,2024-01-08
+159,SKU00159,Keltra Lite HDMI Cable,IT Accessories,HDMI Cable,Nordway,2115.46,1736.52,True,2025-02-10
+160,SKU00160,Trezo Pro Gel Pen Pack,Office Supplies,Gel Pen Pack,Arvoc,774.34,617.01,False,2024-02-06
+161,SKU00161,Onstead Heavy Duty Reception Sofa,Furniture,Reception Sofa,Onstead,3025.95,2354.69,True,2024-10-26
+162,SKU00162,Volux Essential Mop Set,Cleaning Supplies,Mop Set,Onstead,490.32,327.45,False,2024-09-15
+163,SKU00163,Mirabel Industrial Disinfectant Spray,Cleaning Supplies,Disinfectant Spray,Keltra,1282.23,916.36,False,2025-01-05
+164,SKU00164,Volux Premium Void Fill Paper,Packaging Materials,Void Fill Paper,Sarvin,231.54,137.22,True,2025-05-11
+165,SKU00165,Keltra Max Mechanical Keyboard,IT Accessories,Mechanical Keyboard,Sarvin,3489.51,2953.72,False,2024-08-14
+166,SKU00166,Nordway Core Trash Liner Roll,Cleaning Supplies,Trash Liner Roll,Nordway,134.26,83.12,False,2024-01-09
+167,SKU00167,Onstead Core Stapler,Office Supplies,Stapler,Onstead,1697.07,1382.55,True,2024-05-23
+168,SKU00168,Keltra Premium File Folder Set,Office Supplies,File Folder Set,Keltra,934.71,763.82,True,2024-06-03
+169,SKU00169,Volux Heavy Duty Inspection Lamp,Industrial Supplies,Inspection Lamp,Arvoc,8403.35,5652.08,True,2023-08-16
+170,SKU00170,Nordway Industrial Tablet 10in,Electronics,Tablet 10in,Trezo,15242.36,13262.08,True,2024-06-09
+171,SKU00171,Onstead Pro A4 Paper Ream,Office Supplies,A4 Paper Ream,Volux,212.61,156.60,False,2024-12-11
+172,SKU00172,Nordway Lite Desk Organiser,Office Supplies,Desk Organiser,Volux,209.38,169.10,False,2024-07-20
+173,SKU00173,Arvoc Essential Disinfectant Spray,Cleaning Supplies,Disinfectant Spray,Trezo,98.17,66.17,False,2024-10-10
+174,SKU00174,Mirabel Premium Work Gloves Box,Industrial Supplies,Work Gloves Box,Volux,4857.59,3681.18,True,2023-11-10
+175,SKU00175,Volux Max Torque Wrench,Industrial Supplies,Torque Wrench,Arvoc,10232.07,8042.39,False,2023-12-16
+176,SKU00176,Nordway Core HDMI Cable,IT Accessories,HDMI Cable,Onstead,6615.01,5192.26,True,2025-06-23
+177,SKU00177,Sarvin Premium File Folder Set,Office Supplies,File Folder Set,Keltra,290.82,202.42,True,2023-12-08
+178,SKU00178,Mirabel Prime Wireless Mouse,IT Accessories,Wireless Mouse,Sarvin,10297.46,7739.44,True,2023-08-18
+179,SKU00179,Onstead Core UPS 1kVA,Electronics,UPS 1kVA,Nordway,15068.81,13105.18,False,2025-07-25
+180,SKU00180,Nordway Essential UPS 1kVA,Electronics,UPS 1kVA,Arvoc,9281.81,8137.27,False,2024-02-13
+181,SKU00181,Sarvin Compact UPS 1kVA,Electronics,UPS 1kVA,Sarvin,53129.36,46883.71,False,2023-10-15
+182,SKU00182,Arvoc Pro Safety Helmet,Industrial Supplies,Safety Helmet,Sarvin,1028.97,691.59,True,2024-04-04
+183,SKU00183,Sarvin Heavy Duty Whiteboard Marker,Office Supplies,Whiteboard Marker,Mirabel,952.89,667.67,True,2023-07-24
+184,SKU00184,Trezo Lite UPS 1kVA,Electronics,UPS 1kVA,Onstead,40818.00,35829.02,False,2025-07-05
+185,SKU00185,Nordway Max Tablet 10in,Electronics,Tablet 10in,Onstead,29688.49,24780.32,False,2024-03-09
+186,SKU00186,Onstead Prime File Folder Set,Office Supplies,File Folder Set,Onstead,1418.08,971.08,False,2025-02-19
+187,SKU00187,Nordway Lite UPS 1kVA,Electronics,UPS 1kVA,Nordway,26319.64,22842.42,True,2024-09-05
+188,SKU00188,Nordway Core Mop Set,Cleaning Supplies,Mop Set,Keltra,2437.68,1618.39,True,2024-10-27
+189,SKU00189,Mirabel Core HDMI Cable,IT Accessories,HDMI Cable,Trezo,1500.06,1113.53,True,2024-02-29
+190,SKU00190,Sarvin Core Webcam,IT Accessories,Webcam,Nordway,3369.26,2871.52,True,2024-10-02
+191,SKU00191,Keltra Premium UPS 1kVA,Electronics,UPS 1kVA,Trezo,15674.61,13202.26,True,2023-10-05
+192,SKU00192,Keltra Heavy Duty Tablet 10in,Electronics,Tablet 10in,Volux,6776.56,6012.30,True,2025-03-17
+193,SKU00193,Onstead Heavy Duty Tablet 10in,Electronics,Tablet 10in,Trezo,63662.22,56516.51,True,2025-04-11
+194,SKU00194,Volux Core UPS 1kVA,Electronics,UPS 1kVA,Sarvin,23086.74,21444.16,True,2025-06-08
+195,SKU00195,Volux Heavy Duty USB-C Hub,IT Accessories,USB-C Hub,Nordway,5340.15,4255.81,True,2025-02-10
+196,SKU00196,Arvoc Max File Folder Set,Office Supplies,File Folder Set,Nordway,2098.71,1635.50,True,2025-01-16
+197,SKU00197,Nordway Core Trash Liner Roll,Cleaning Supplies,Trash Liner Roll,Onstead,419.24,311.91,True,2025-04-19
+198,SKU00198,Sarvin Essential Mechanical Keyboard,IT Accessories,Mechanical Keyboard,Sarvin,11175.95,9761.57,False,2025-05-18
+199,SKU00199,Volux Lite Storage Cabinet,Furniture,Storage Cabinet,Arvoc,2689.35,1708.70,True,2025-09-26
+200,SKU00200,Sarvin Premium Gel Pen Pack,Office Supplies,Gel Pen Pack,Mirabel,269.35,218.92,False,2025-03-28
+201,SKU00201,Sarvin Prime Stapler,Office Supplies,Stapler,Volux,2222.44,1754.70,True,2024-04-25
+202,SKU00202,Mirabel Lite Tablet 10in,Electronics,Tablet 10in,Volux,42907.16,38026.27,False,2023-12-09
+203,SKU00203,Sarvin Compact Webcam,IT Accessories,Webcam,Onstead,2340.94,1916.06,False,2024-03-15
+204,SKU00204,Onstead Compact Inspection Lamp,Industrial Supplies,Inspection Lamp,Trezo,450.00,302.90,True,2024-03-14
+205,SKU00205,Trezo Heavy Duty Filing Rack,Furniture,Filing Rack,Trezo,3835.86,2497.39,True,2025-03-13
+206,SKU00206,Arvoc Industrial Torque Wrench,Industrial Supplies,Torque Wrench,Trezo,5848.47,3954.00,False,2024-04-16
+207,SKU00207,Trezo Essential USB-C Hub,IT Accessories,USB-C Hub,Mirabel,8240.81,6237.21,False,2023-07-01
+208,SKU00208,Keltra Heavy Duty Caster Wheel Set,Industrial Supplies,Caster Wheel Set,Sarvin,7158.54,5412.67,False,2024-08-10
+209,SKU00209,Keltra Compact File Folder Set,Office Supplies,File Folder Set,Volux,207.28,163.43,True,2025-03-20
+210,SKU00210,Arvoc Heavy Duty Hand Sanitiser 500ml,Cleaning Supplies,Hand Sanitiser 500ml,Volux,2094.65,1524.05,False,2024-02-24
+211,SKU00211,Sarvin Industrial Inspection Lamp,Industrial Supplies,Inspection Lamp,Trezo,13000.58,10243.55,False,2025-07-29
+212,SKU00212,Onstead Lite Work Gloves Box,Industrial Supplies,Work Gloves Box,Keltra,1637.15,1267.90,False,2024-11-14
+213,SKU00213,Trezo Pro File Folder Set,Office Supplies,File Folder Set,Onstead,134.72,101.74,True,2023-10-13
+214,SKU00214,Keltra Core Mechanical Keyboard,IT Accessories,Mechanical Keyboard,Arvoc,7481.24,6100.69,False,2025-02-19
+215,SKU00215,Mirabel Prime Stretch Film,Packaging Materials,Stretch Film,Keltra,544.36,335.23,True,2025-03-23
+216,SKU00216,Keltra Max A4 Paper Ream,Office Supplies,A4 Paper Ream,Onstead,182.82,146.36,True,2025-08-25
+217,SKU00217,Onstead Industrial Webcam,IT Accessories,Webcam,Volux,3927.94,2923.10,False,2024-08-07
+218,SKU00218,Keltra Lite Reception Sofa,Furniture,Reception Sofa,Nordway,2200.78,1358.84,True,2024-12-16
+219,SKU00219,Nordway Core A4 Paper Ream,Office Supplies,A4 Paper Ream,Sarvin,293.14,211.72,True,2023-12-04
+220,SKU00220,Onstead Prime Trash Liner Roll,Cleaning Supplies,Trash Liner Roll,Trezo,1915.53,1334.45,True,2023-12-04
+221,SKU00221,Keltra Pro Whiteboard Marker,Office Supplies,Whiteboard Marker,Trezo,384.01,303.12,True,2024-03-04
+222,SKU00222,Keltra Pro Whiteboard Marker,Office Supplies,Whiteboard Marker,Volux,1603.56,1117.52,False,2025-10-29
+223,SKU00223,Trezo Lite Work Gloves Box,Industrial Supplies,Work Gloves Box,Keltra,510.11,407.75,True,2025-05-20
+224,SKU00224,Mirabel Industrial Whiteboard Marker,Office Supplies,Whiteboard Marker,Nordway,1196.28,845.62,False,2024-03-31
+225,SKU00225,Trezo Heavy Duty Mailer Bag Pack,Packaging Materials,Mailer Bag Pack,Arvoc,60.79,36.15,False,2024-09-27
+226,SKU00226,Arvoc Prime Work Gloves Box,Industrial Supplies,Work Gloves Box,Trezo,5415.59,3611.32,True,2023-09-18
+227,SKU00227,Volux Core Monitor 24in,Electronics,Monitor 24in,Onstead,54499.22,46987.28,True,2024-12-08
+228,SKU00228,Trezo Lite Corrugated Box Pack,Packaging Materials,Corrugated Box Pack,Volux,185.20,128.20,False,2024-04-09
+229,SKU00229,Keltra Max Gel Pen Pack,Office Supplies,Gel Pen Pack,Sarvin,1267.96,906.93,True,2025-08-10
+230,SKU00230,Sarvin Core Floor Cleaner 5L,Cleaning Supplies,Floor Cleaner 5L,Mirabel,189.89,117.79,True,2024-03-11
+231,SKU00231,Keltra Lite Webcam,IT Accessories,Webcam,Onstead,7324.31,5434.57,True,2025-03-05
+232,SKU00232,Volux Industrial Caster Wheel Set,Industrial Supplies,Caster Wheel Set,Keltra,12300.08,9530.95,False,2023-10-10
+233,SKU00233,Volux Max File Folder Set,Office Supplies,File Folder Set,Trezo,611.41,423.53,True,2024-07-19
+234,SKU00234,Mirabel Max Tool Kit,Industrial Supplies,Tool Kit,Arvoc,1778.75,1326.41,False,2025-07-18
+235,SKU00235,Onstead Lite Mop Set,Cleaning Supplies,Mop Set,Mirabel,2153.15,1391.98,True,2024-11-28
+236,SKU00236,Sarvin Max USB-C Hub,IT Accessories,USB-C Hub,Onstead,693.91,540.05,True,2023-07-01
+237,SKU00237,Volux Heavy Duty Trash Liner Roll,Cleaning Supplies,Trash Liner Roll,Keltra,260.54,189.28,True,2023-08-14
+238,SKU00238,Trezo Core Safety Helmet,Industrial Supplies,Safety Helmet,Mirabel,465.04,288.90,True,2025-08-07
+239,SKU00239,Nordway Heavy Duty Torque Wrench,Industrial Supplies,Torque Wrench,Nordway,1334.13,944.78,False,2024-08-27
+240,SKU00240,Arvoc Premium Floor Cleaner 5L,Cleaning Supplies,Floor Cleaner 5L,Arvoc,108.77,69.18,False,2024-02-25
+241,SKU00241,Onstead Compact Mechanical Keyboard,IT Accessories,Mechanical Keyboard,Mirabel,8977.53,6658.06,False,2025-01-25
+242,SKU00242,Keltra Essential UPS 1kVA,Electronics,UPS 1kVA,Arvoc,8524.21,7536.40,False,2025-07-27
+243,SKU00243,Sarvin Compact A4 Paper Ream,Office Supplies,A4 Paper Ream,Volux,221.60,176.19,True,2024-10-10
+244,SKU00244,Trezo Core A4 Paper Ream,Office Supplies,A4 Paper Ream,Trezo,923.09,637.48,False,2023-06-23
+245,SKU00245,Trezo Max HDMI Cable,IT Accessories,HDMI Cable,Onstead,5479.08,4087.88,True,2024-10-04
+246,SKU00246,Nordway Max Tablet 10in,Electronics,Tablet 10in,Trezo,3295.35,2970.68,False,2025-08-31
+247,SKU00247,Sarvin Heavy Duty Laser Printer,Electronics,Laser Printer,Mirabel,24162.64,21628.67,False,2025-02-07
+248,SKU00248,Mirabel Pro File Folder Set,Office Supplies,File Folder Set,Nordway,814.99,630.46,False,2023-10-22
+249,SKU00249,Nordway Essential Webcam,IT Accessories,Webcam,Trezo,481.46,392.96,True,2024-06-02
+250,SKU00250,Mirabel Prime Network Switch,Electronics,Network Switch,Arvoc,55553.64,46890.19,False,2025-06-29
+251,SKU00251,Onstead Prime Projector,Electronics,Projector,Mirabel,20204.51,18322.63,False,2024-05-18
+252,SKU00252,Trezo Core Whiteboard Marker,Office Supplies,Whiteboard Marker,Trezo,1194.25,911.57,True,2025-08-27
+253,SKU00253,Mirabel Pro Wireless Mouse,IT Accessories,Wireless Mouse,Arvoc,1298.01,996.31,True,2024-06-19
+254,SKU00254,Onstead Pro Laser Printer,Electronics,Laser Printer,Onstead,53394.43,48241.19,False,2024-06-24
+255,SKU00255,Sarvin Compact Whiteboard Marker,Office Supplies,Whiteboard Marker,Trezo,1693.34,1255.41,True,2025-07-26
+256,SKU00256,Keltra Prime Desk Organiser,Office Supplies,Desk Organiser,Keltra,993.31,700.98,True,2024-04-23
+257,SKU00257,Arvoc Industrial Tool Kit,Industrial Supplies,Tool Kit,Sarvin,5384.18,3718.22,True,2025-08-02
+258,SKU00258,Onstead Core UPS 1kVA,Electronics,UPS 1kVA,Volux,62326.49,53960.91,False,2023-07-27
+259,SKU00259,Keltra Essential Corrugated Box Pack,Packaging Materials,Corrugated Box Pack,Arvoc,1043.68,669.25,False,2025-04-22
+260,SKU00260,Keltra Pro Desk Organiser,Office Supplies,Desk Organiser,Arvoc,387.60,285.44,True,2024-02-09
+261,SKU00261,Nordway Industrial Torque Wrench,Industrial Supplies,Torque Wrench,Onstead,15525.39,10327.57,True,2023-09-14
+262,SKU00262,Keltra Essential USB-C Hub,IT Accessories,USB-C Hub,Volux,10041.99,7897.39,False,2024-05-19
+263,SKU00263,Nordway Max Projector,Electronics,Projector,Arvoc,47049.78,42448.53,False,2024-02-25
+264,SKU00264,Mirabel Prime Monitor 24in,Electronics,Monitor 24in,Volux,32861.25,28324.12,True,2025-09-28
+265,SKU00265,Nordway Pro Inspection Lamp,Industrial Supplies,Inspection Lamp,Sarvin,4618.26,3484.70,False,2025-03-04
+266,SKU00266,Mirabel Premium Network Switch,Electronics,Network Switch,Arvoc,24843.58,20798.67,True,2025-02-21
+267,SKU00267,Volux Prime Whiteboard Marker,Office Supplies,Whiteboard Marker,Mirabel,1049.24,796.38,False,2024-06-22
+268,SKU00268,Arvoc Essential Whiteboard Marker,Office Supplies,Whiteboard Marker,Arvoc,220.82,164.36,True,2024-11-06
+269,SKU00269,Nordway Essential Inspection Lamp,Industrial Supplies,Inspection Lamp,Arvoc,751.68,467.96,True,2024-01-25
+270,SKU00270,Sarvin Heavy Duty Mop Set,Cleaning Supplies,Mop Set,Arvoc,366.79,239.67,True,2025-04-03
+271,SKU00271,Onstead Core Work Gloves Box,Industrial Supplies,Work Gloves Box,Trezo,814.99,540.47,False,2024-03-09
+272,SKU00272,Trezo Heavy Duty Desk Organiser,Office Supplies,Desk Organiser,Nordway,752.05,592.71,False,2024-09-24
+273,SKU00273,Mirabel Lite HDMI Cable,IT Accessories,HDMI Cable,Sarvin,1520.76,1310.85,True,2024-02-07
+274,SKU00274,Sarvin Essential Wireless Mouse,IT Accessories,Wireless Mouse,Nordway,973.47,779.44,False,2023-11-07
+275,SKU00275,Mirabel Pro Torque Wrench,Industrial Supplies,Torque Wrench,Onstead,13244.20,8765.85,True,2025-04-14
+276,SKU00276,Arvoc Industrial Torque Wrench,Industrial Supplies,Torque Wrench,Keltra,2663.63,1788.19,True,2024-04-21
+277,SKU00277,Volux Industrial Caster Wheel Set,Industrial Supplies,Caster Wheel Set,Onstead,25192.55,17853.49,False,2023-09-06
+278,SKU00278,Nordway Max Stapler,Office Supplies,Stapler,Sarvin,604.30,490.72,False,2025-07-15
+279,SKU00279,Sarvin Lite Disinfectant Spray,Cleaning Supplies,Disinfectant Spray,Sarvin,1407.20,891.13,True,2023-09-15
+280,SKU00280,Volux Max Webcam,IT Accessories,Webcam,Onstead,6275.75,4701.04,False,2024-08-14
+281,SKU00281,Arvoc Heavy Duty Monitor 24in,Electronics,Monitor 24in,Mirabel,2645.85,2243.94,True,2025-03-29
+282,SKU00282,Volux Lite File Folder Set,Office Supplies,File Folder Set,Keltra,1343.75,961.79,True,2025-04-15
+283,SKU00283,Sarvin Heavy Duty Mechanical Keyboard,IT Accessories,Mechanical Keyboard,Sarvin,10422.19,8824.84,False,2023-12-26
+284,SKU00284,Sarvin Lite Stapler,Office Supplies,Stapler,Sarvin,189.12,146.28,False,2024-03-28
+285,SKU00285,Arvoc Heavy Duty Projector,Electronics,Projector,Keltra,7289.27,6098.24,False,2023-09-14
+286,SKU00286,Nordway Pro Microfibre Cloth Pack,Cleaning Supplies,Microfibre Cloth Pack,Onstead,132.30,78.93,False,2024-04-17
+287,SKU00287,Mirabel Pro Mop Set,Cleaning Supplies,Mop Set,Volux,215.11,128.21,False,2023-08-20
+288,SKU00288,Nordway Max Stapler,Office Supplies,Stapler,Arvoc,223.31,156.28,False,2024-01-29
+289,SKU00289,Volux Prime USB-C Hub,IT Accessories,USB-C Hub,Sarvin,2157.78,1601.10,False,2023-09-27
+290,SKU00290,Volux Heavy Duty Stapler,Office Supplies,Stapler,Volux,1784.06,1435.16,False,2025-08-20
+291,SKU00291,Sarvin Core Stretch Film,Packaging Materials,Stretch Film,Arvoc,107.61,65.16,True,2023-10-01
+292,SKU00292,Mirabel Pro Stapler,Office Supplies,Stapler,Onstead,323.46,235.00,True,2024-07-09
+293,SKU00293,Sarvin Compact Workstation Desk,Furniture,Workstation Desk,Keltra,1853.46,1205.00,False,2023-10-25
+294,SKU00294,Sarvin Max Laptop Stand,IT Accessories,Laptop Stand,Keltra,3031.28,2480.12,True,2024-05-21
+295,SKU00295,Trezo Pro Mop Set,Cleaning Supplies,Mop Set,Onstead,683.13,433.58,True,2023-09-19
+296,SKU00296,Onstead Max Gel Pen Pack,Office Supplies,Gel Pen Pack,Keltra,1947.03,1552.48,False,2024-09-08
+297,SKU00297,Nordway Essential Webcam,IT Accessories,Webcam,Volux,3995.75,3082.43,True,2025-10-23
+298,SKU00298,Nordway Pro Network Switch,Electronics,Network Switch,Arvoc,8983.00,7860.13,True,2025-02-26
+299,SKU00299,Onstead Max UPS 1kVA,Electronics,UPS 1kVA,Onstead,79392.60,69717.75,False,2023-11-01
+300,SKU00300,Nordway Pro Caster Wheel Set,Industrial Supplies,Caster Wheel Set,Onstead,666.10,476.41,True,2025-07-19
+301,SKU00301,Keltra Premium Packing Tape Set,Packaging Materials,Packing Tape Set,Arvoc,3559.38,2101.06,True,2025-03-11
+302,SKU00302,Sarvin Compact A4 Paper Ream,Office Supplies,A4 Paper Ream,Arvoc,307.87,232.96,False,2025-02-02
+303,SKU00303,Arvoc Heavy Duty Desk Organiser,Office Supplies,Desk Organiser,Volux,1179.18,916.51,False,2025-08-14
+304,SKU00304,Sarvin Core Disinfectant Spray,Cleaning Supplies,Disinfectant Spray,Arvoc,210.31,153.00,False,2025-06-28
+305,SKU00305,Mirabel Premium Reception Sofa,Furniture,Reception Sofa,Arvoc,28481.07,20272.38,True,2024-04-11
+306,SKU00306,Onstead Core Whiteboard Marker,Office Supplies,Whiteboard Marker,Keltra,420.88,344.94,True,2023-11-19
+307,SKU00307,Onstead Pro Work Gloves Box,Industrial Supplies,Work Gloves Box,Volux,889.46,637.45,True,2025-03-05
+308,SKU00308,Mirabel Essential Storage Cabinet,Furniture,Storage Cabinet,Trezo,3003.75,1919.41,False,2023-10-15
+309,SKU00309,Trezo Heavy Duty Inspection Lamp,Industrial Supplies,Inspection Lamp,Volux,889.50,603.10,True,2025-07-15
+310,SKU00310,Volux Premium HDMI Cable,IT Accessories,HDMI Cable,Nordway,8070.43,6657.04,True,2024-04-06
+311,SKU00311,Trezo Pro Webcam,IT Accessories,Webcam,Trezo,7260.37,6054.75,False,2024-09-20
+312,SKU00312,Nordway Compact Safety Helmet,Industrial Supplies,Safety Helmet,Mirabel,1124.51,725.14,True,2024-01-24
+313,SKU00313,Mirabel Essential Whiteboard Marker,Office Supplies,Whiteboard Marker,Mirabel,221.03,163.22,True,2023-10-20
+314,SKU00314,Sarvin Pro Laptop Stand,IT Accessories,Laptop Stand,Sarvin,359.36,274.06,False,2025-07-04
+315,SKU00315,Keltra Premium HDMI Cable,IT Accessories,HDMI Cable,Trezo,4132.37,3476.41,False,2024-10-07
+316,SKU00316,Nordway Pro Disinfectant Spray,Cleaning Supplies,Disinfectant Spray,Arvoc,451.56,330.00,True,2023-11-09
+317,SKU00317,Arvoc Industrial Torque Wrench,Industrial Supplies,Torque Wrench,Arvoc,1059.44,825.33,False,2024-04-24
+318,SKU00318,Sarvin Core Reception Sofa,Furniture,Reception Sofa,Arvoc,6203.19,4183.47,True,2024-08-16
+319,SKU00319,Sarvin Core A4 Paper Ream,Office Supplies,A4 Paper Ream,Nordway,264.89,199.13,True,2023-07-06
+320,SKU00320,Nordway Pro HDMI Cable,IT Accessories,HDMI Cable,Trezo,9014.91,6987.36,True,2023-08-24
+321,SKU00321,Trezo Heavy Duty A4 Paper Ream,Office Supplies,A4 Paper Ream,Volux,358.45,265.44,True,2025-03-09
+322,SKU00322,Nordway Max Void Fill Paper,Packaging Materials,Void Fill Paper,Keltra,634.37,412.34,True,2025-05-11
+323,SKU00323,Trezo Core UPS 1kVA,Electronics,UPS 1kVA,Onstead,37003.52,34362.05,True,2024-10-10
+324,SKU00324,Mirabel Prime Safety Helmet,Industrial Supplies,Safety Helmet,Sarvin,3003.83,1917.28,True,2023-07-15
+325,SKU00325,Keltra Compact Wireless Mouse,IT Accessories,Wireless Mouse,Onstead,8719.05,7230.31,True,2024-12-09
+326,SKU00326,Nordway Industrial Gel Pen Pack,Office Supplies,Gel Pen Pack,Onstead,380.85,291.96,False,2024-09-05
+327,SKU00327,Onstead Max Disinfectant Spray,Cleaning Supplies,Disinfectant Spray,Sarvin,1573.65,1046.48,False,2024-03-23
+328,SKU00328,Keltra Premium Tablet 10in,Electronics,Tablet 10in,Onstead,2570.58,2204.65,True,2025-04-26
+329,SKU00329,Keltra Heavy Duty Desk Organiser,Office Supplies,Desk Organiser,Nordway,122.10,98.66,True,2024-02-05
+330,SKU00330,Trezo Heavy Duty Conference Table,Furniture,Conference Table,Onstead,17108.29,12032.29,False,2024-02-24
+331,SKU00331,Sarvin Compact Tool Kit,Industrial Supplies,Tool Kit,Arvoc,7811.01,5727.56,False,2025-08-17
+332,SKU00332,Nordway Lite Tool Kit,Industrial Supplies,Tool Kit,Arvoc,4717.17,3726.09,True,2024-07-12
+333,SKU00333,Arvoc Premium Stapler,Office Supplies,Stapler,Nordway,485.05,392.70,False,2025-01-12
+334,SKU00334,Sarvin Heavy Duty Gel Pen Pack,Office Supplies,Gel Pen Pack,Onstead,422.39,300.15,True,2024-11-21
+335,SKU00335,Keltra Essential Torque Wrench,Industrial Supplies,Torque Wrench,Keltra,10133.81,7959.49,False,2023-10-27
+336,SKU00336,Volux Lite Work Gloves Box,Industrial Supplies,Work Gloves Box,Volux,626.85,410.90,False,2025-07-15
+337,SKU00337,Mirabel Core Bubble Wrap Roll,Packaging Materials,Bubble Wrap Roll,Onstead,119.22,67.08,False,2023-11-17
+338,SKU00338,Onstead Lite Hand Sanitiser 500ml,Cleaning Supplies,Hand Sanitiser 500ml,Nordway,587.55,360.92,False,2025-05-14
+339,SKU00339,Sarvin Compact Projector,Electronics,Projector,Trezo,72232.47,62016.97,True,2024-06-12
+340,SKU00340,Onstead Max Webcam,IT Accessories,Webcam,Nordway,11671.27,9489.35,True,2023-07-25
+341,SKU00341,Trezo Heavy Duty Gel Pen Pack,Office Supplies,Gel Pen Pack,Nordway,1037.11,721.27,False,2024-04-21
+342,SKU00342,Trezo Industrial Monitor 24in,Electronics,Monitor 24in,Trezo,20397.48,17114.04,True,2023-11-26
+343,SKU00343,Onstead Core File Folder Set,Office Supplies,File Folder Set,Arvoc,945.56,658.24,False,2024-03-29
+344,SKU00344,Arvoc Max A4 Paper Ream,Office Supplies,A4 Paper Ream,Nordway,285.62,204.50,False,2023-11-20
+345,SKU00345,Volux Prime Wireless Mouse,IT Accessories,Wireless Mouse,Mirabel,7009.37,5220.99,False,2023-10-25
+346,SKU00346,Mirabel Compact Mechanical Keyboard,IT Accessories,Mechanical Keyboard,Volux,7690.88,5732.10,True,2024-08-13
+347,SKU00347,Volux Industrial Webcam,IT Accessories,Webcam,Trezo,2113.98,1778.26,True,2024-11-29
+348,SKU00348,Volux Heavy Duty Monitor 24in,Electronics,Monitor 24in,Sarvin,6663.01,5869.28,True,2024-10-10
+349,SKU00349,Arvoc Prime Mechanical Keyboard,IT Accessories,Mechanical Keyboard,Volux,6843.77,5590.72,True,2024-10-06
+350,SKU00350,Nordway Premium Laser Printer,Electronics,Laser Printer,Arvoc,36687.91,33670.70,False,2025-07-06
+351,SKU00351,Nordway Pro Safety Helmet,Industrial Supplies,Safety Helmet,Volux,2464.50,1954.29,False,2023-11-09
+352,SKU00352,Sarvin Heavy Duty Corrugated Box Pack,Packaging Materials,Corrugated Box Pack,Trezo,548.96,364.52,False,2023-11-19
+353,SKU00353,Volux Pro Floor Cleaner 5L,Cleaning Supplies,Floor Cleaner 5L,Mirabel,1675.19,1204.88,False,2024-10-07
+354,SKU00354,Volux Premium Laser Printer,Electronics,Laser Printer,Volux,65443.07,60683.79,True,2025-02-06
+355,SKU00355,Arvoc Pro Mechanical Keyboard,IT Accessories,Mechanical Keyboard,Trezo,4368.23,3688.98,False,2025-07-11
+356,SKU00356,Trezo Industrial A4 Paper Ream,Office Supplies,A4 Paper Ream,Sarvin,639.22,452.07,True,2023-08-01
+357,SKU00357,Nordway Max USB-C Hub,IT Accessories,USB-C Hub,Onstead,858.31,636.35,True,2024-03-15
+358,SKU00358,Keltra Prime Laser Printer,Electronics,Laser Printer,Nordway,15752.94,14585.68,True,2024-11-19
+359,SKU00359,Volux Pro Stretch Film,Packaging Materials,Stretch Film,Mirabel,1512.58,891.91,False,2023-12-17
+360,SKU00360,Mirabel Premium Projector,Electronics,Projector,Nordway,57878.83,53238.97,False,2024-05-20
+361,SKU00361,Volux Essential Webcam,IT Accessories,Webcam,Mirabel,1180.05,991.57,False,2023-07-17
+362,SKU00362,Mirabel Premium Laptop Stand,IT Accessories,Laptop Stand,Keltra,443.25,381.32,True,2024-09-07
+363,SKU00363,Sarvin Lite Packing Tape Set,Packaging Materials,Packing Tape Set,Trezo,296.28,179.52,False,2025-03-06
+364,SKU00364,Trezo Compact Wireless Mouse,IT Accessories,Wireless Mouse,Volux,1707.15,1350.92,False,2025-09-29
+365,SKU00365,Sarvin Premium Desk Organiser,Office Supplies,Desk Organiser,Nordway,457.85,374.41,False,2025-02-19
+366,SKU00366,Arvoc Lite Reception Sofa,Furniture,Reception Sofa,Volux,9108.98,6380.35,False,2025-05-28
+367,SKU00367,Arvoc Prime Laptop Stand,IT Accessories,Laptop Stand,Keltra,389.29,309.72,False,2025-04-17
+368,SKU00368,Onstead Heavy Duty Tool Kit,Industrial Supplies,Tool Kit,Keltra,1448.70,1049.07,True,2024-05-14
+369,SKU00369,Keltra Max Webcam,IT Accessories,Webcam,Trezo,6216.56,4624.82,True,2025-05-15
+370,SKU00370,Sarvin Essential Trash Liner Roll,Cleaning Supplies,Trash Liner Roll,Keltra,2183.18,1608.69,False,2024-08-10
+371,SKU00371,Mirabel Heavy Duty Whiteboard Marker,Office Supplies,Whiteboard Marker,Trezo,1021.30,707.39,False,2024-02-18
+372,SKU00372,Trezo Max Packing Tape Set,Packaging Materials,Packing Tape Set,Volux,581.27,415.38,True,2023-08-17
+373,SKU00373,Nordway Prime Tablet 10in,Electronics,Tablet 10in,Trezo,34236.05,31015.41,True,2024-04-24
+374,SKU00374,Sarvin Core Filing Rack,Furniture,Filing Rack,Trezo,20818.20,15439.25,True,2025-10-12
+375,SKU00375,Nordway Premium Whiteboard Marker,Office Supplies,Whiteboard Marker,Mirabel,260.25,182.00,True,2023-11-27
+376,SKU00376,Keltra Core Desk Organiser,Office Supplies,Desk Organiser,Mirabel,1037.76,830.22,True,2023-09-08
+377,SKU00377,Arvoc Prime Wireless Mouse,IT Accessories,Wireless Mouse,Onstead,2774.45,2105.80,False,2024-07-04
+378,SKU00378,Nordway Pro A4 Paper Ream,Office Supplies,A4 Paper Ream,Arvoc,428.31,307.38,False,2023-08-25
+379,SKU00379,Onstead Industrial A4 Paper Ream,Office Supplies,A4 Paper Ream,Trezo,167.75,124.87,False,2025-06-12
+380,SKU00380,Mirabel Heavy Duty Wireless Mouse,IT Accessories,Wireless Mouse,Mirabel,6913.53,5999.16,False,2025-02-20
+381,SKU00381,Mirabel Core Trash Liner Roll,Cleaning Supplies,Trash Liner Roll,Volux,2480.28,1665.36,True,2024-09-05
+382,SKU00382,Trezo Essential UPS 1kVA,Electronics,UPS 1kVA,Arvoc,7530.52,6870.06,True,2023-11-02
+383,SKU00383,Volux Core File Folder Set,Office Supplies,File Folder Set,Volux,1088.61,868.31,True,2025-09-26
+384,SKU00384,Mirabel Lite Safety Helmet,Industrial Supplies,Safety Helmet,Volux,23684.85,16908.36,False,2024-05-20
+385,SKU00385,Trezo Max A4 Paper Ream,Office Supplies,A4 Paper Ream,Nordway,481.21,346.33,False,2024-06-21
+386,SKU00386,Onstead Pro Bubble Wrap Roll,Packaging Materials,Bubble Wrap Roll,Trezo,1586.92,1058.16,False,2025-06-11
+387,SKU00387,Sarvin Lite Laptop Stand,IT Accessories,Laptop Stand,Volux,9615.26,7455.58,False,2023-07-08
+388,SKU00388,Mirabel Core A4 Paper Ream,Office Supplies,A4 Paper Ream,Sarvin,849.69,661.11,True,2024-05-02
+389,SKU00389,Trezo Premium Stapler,Office Supplies,Stapler,Volux,423.17,337.39,True,2025-07-03
+390,SKU00390,Keltra Premium Whiteboard Marker,Office Supplies,Whiteboard Marker,Onstead,288.49,221.59,False,2024-09-07
+391,SKU00391,Volux Essential Tablet 10in,Electronics,Tablet 10in,Keltra,60721.95,52071.38,True,2024-03-03
+392,SKU00392,Sarvin Lite Microfibre Cloth Pack,Cleaning Supplies,Microfibre Cloth Pack,Keltra,1191.51,868.83,True,2025-05-17
+393,SKU00393,Nordway Industrial Laser Printer,Electronics,Laser Printer,Keltra,15692.56,13247.08,True,2024-02-04
+394,SKU00394,Trezo Heavy Duty Gel Pen Pack,Office Supplies,Gel Pen Pack,Trezo,129.37,99.69,True,2023-09-30
+395,SKU00395,Sarvin Heavy Duty Desk Organiser,Office Supplies,Desk Organiser,Sarvin,265.08,214.41,True,2025-01-18
+396,SKU00396,Onstead Prime Torque Wrench,Industrial Supplies,Torque Wrench,Onstead,3458.80,2339.36,True,2025-08-06
+397,SKU00397,Arvoc Premium Microfibre Cloth Pack,Cleaning Supplies,Microfibre Cloth Pack,Sarvin,293.56,185.24,False,2025-10-24
+398,SKU00398,Arvoc Heavy Duty Wireless Mouse,IT Accessories,Wireless Mouse,Nordway,8096.25,5997.04,True,2024-11-22
+399,SKU00399,Nordway Lite Caster Wheel Set,Industrial Supplies,Caster Wheel Set,Sarvin,549.30,391.55,True,2025-07-27
+400,SKU00400,Arvoc Core Laser Printer,Electronics,Laser Printer,Volux,31879.77,26554.52,False,2023-09-17
+401,SKU00401,Volux Industrial Stapler,Office Supplies,Stapler,Arvoc,653.69,485.09,False,2023-09-29
+402,SKU00402,Mirabel Heavy Duty Microfibre Cloth Pack,Cleaning Supplies,Microfibre Cloth Pack,Mirabel,699.60,418.65,False,2024-08-02
+403,SKU00403,Mirabel Core Trash Liner Roll,Cleaning Supplies,Trash Liner Roll,Sarvin,409.95,283.20,True,2024-12-16
+404,SKU00404,Arvoc Prime Void Fill Paper,Packaging Materials,Void Fill Paper,Trezo,180.80,111.37,False,2025-02-11
+405,SKU00405,Nordway Heavy Duty File Folder Set,Office Supplies,File Folder Set,Trezo,533.40,386.41,True,2025-01-23
+406,SKU00406,Volux Lite Stapler,Office Supplies,Stapler,Nordway,1026.62,809.82,True,2024-09-20
+407,SKU00407,Mirabel Core Inspection Lamp,Industrial Supplies,Inspection Lamp,Nordway,1569.67,1181.16,True,2024-12-09
+408,SKU00408,Trezo Industrial Tablet 10in,Electronics,Tablet 10in,Keltra,27768.27,23435.07,False,2025-08-15
+409,SKU00409,Sarvin Premium Monitor 24in,Electronics,Monitor 24in,Nordway,24066.68,22297.76,True,2024-11-28
+410,SKU00410,Volux Lite Workstation Desk,Furniture,Workstation Desk,Nordway,34299.01,25344.82,True,2025-04-28
+411,SKU00411,Volux Pro Tool Kit,Industrial Supplies,Tool Kit,Sarvin,938.18,685.58,True,2024-03-21
+412,SKU00412,Nordway Max Ergonomic Chair,Furniture,Ergonomic Chair,Arvoc,6239.94,4540.92,True,2024-10-12
+413,SKU00413,Arvoc Premium Gel Pen Pack,Office Supplies,Gel Pen Pack,Sarvin,1168.24,908.05,False,2024-07-14
+414,SKU00414,Sarvin Premium Monitor 24in,Electronics,Monitor 24in,Nordway,10286.31,9513.78,False,2025-06-16
+415,SKU00415,Trezo Lite Gel Pen Pack,Office Supplies,Gel Pen Pack,Trezo,944.78,768.33,True,2024-05-18
+416,SKU00416,Sarvin Core USB-C Hub,IT Accessories,USB-C Hub,Nordway,541.54,420.44,False,2024-01-11
+417,SKU00417,Arvoc Premium Stapler,Office Supplies,Stapler,Keltra,1532.09,1195.77,False,2023-10-14
+418,SKU00418,Nordway Essential Laptop Stand,IT Accessories,Laptop Stand,Sarvin,5395.23,4737.04,True,2023-12-02
+419,SKU00419,Sarvin Premium USB-C Hub,IT Accessories,USB-C Hub,Onstead,495.09,387.24,True,2025-07-11
+420,SKU00420,Mirabel Compact Void Fill Paper,Packaging Materials,Void Fill Paper,Mirabel,690.43,455.57,True,2023-08-11
+421,SKU00421,Mirabel Essential Caster Wheel Set,Industrial Supplies,Caster Wheel Set,Mirabel,9493.08,6159.10,False,2025-04-05
+422,SKU00422,Sarvin Essential Inspection Lamp,Industrial Supplies,Inspection Lamp,Trezo,15854.51,11925.60,False,2024-06-14
+423,SKU00423,Trezo Premium Whiteboard Marker,Office Supplies,Whiteboard Marker,Nordway,2173.25,1729.09,False,2025-03-22
+424,SKU00424,Mirabel Pro Desk Organiser,Office Supplies,Desk Organiser,Arvoc,163.49,119.08,True,2025-05-27
+425,SKU00425,Keltra Max Disinfectant Spray,Cleaning Supplies,Disinfectant Spray,Keltra,2011.42,1418.42,False,2024-04-07
+426,SKU00426,Keltra Compact Workstation Desk,Furniture,Workstation Desk,Nordway,19673.35,14706.63,True,2024-01-04
+427,SKU00427,Onstead Pro USB-C Hub,IT Accessories,USB-C Hub,Arvoc,8729.51,6758.95,False,2025-09-04
+428,SKU00428,Nordway Industrial USB-C Hub,IT Accessories,USB-C Hub,Arvoc,8372.90,6971.36,True,2024-11-21
+429,SKU00429,Onstead Premium Safety Helmet,Industrial Supplies,Safety Helmet,Nordway,16543.44,12927.06,False,2025-06-02
+430,SKU00430,Keltra Lite Projector,Electronics,Projector,Arvoc,15431.06,14182.63,False,2025-02-20
+431,SKU00431,Onstead Max Laser Printer,Electronics,Laser Printer,Volux,4946.18,4296.61,False,2025-01-03
+432,SKU00432,Volux Lite Conference Table,Furniture,Conference Table,Volux,11666.21,7669.76,True,2025-05-27
+433,SKU00433,Nordway Compact Storage Cabinet,Furniture,Storage Cabinet,Nordway,2521.65,1652.90,False,2023-09-13
+434,SKU00434,Nordway Essential Webcam,IT Accessories,Webcam,Trezo,1195.44,1048.19,False,2023-12-25
+435,SKU00435,Trezo Premium Tablet 10in,Electronics,Tablet 10in,Nordway,2908.37,2482.27,True,2024-07-14
+436,SKU00436,Sarvin Heavy Duty Laptop Stand,IT Accessories,Laptop Stand,Sarvin,874.66,701.56,False,2024-04-07
+437,SKU00437,Nordway Premium Trash Liner Roll,Cleaning Supplies,Trash Liner Roll,Trezo,171.08,122.71,False,2025-09-16
+438,SKU00438,Arvoc Prime Tool Kit,Industrial Supplies,Tool Kit,Sarvin,25961.27,17672.22,True,2023-11-10
+439,SKU00439,Nordway Max Desk Organiser,Office Supplies,Desk Organiser,Volux,164.91,134.54,True,2024-03-30
+440,SKU00440,Volux Industrial Disinfectant Spray,Cleaning Supplies,Disinfectant Spray,Onstead,105.56,75.96,False,2023-07-30
+441,SKU00441,Volux Pro Floor Cleaner 5L,Cleaning Supplies,Floor Cleaner 5L,Nordway,335.53,208.25,True,2023-12-18
+442,SKU00442,Arvoc Heavy Duty Laser Printer,Electronics,Laser Printer,Volux,12867.78,11008.09,False,2025-06-19
+443,SKU00443,Nordway Compact Desk Organiser,Office Supplies,Desk Organiser,Volux,162.73,110.73,False,2024-02-13
+444,SKU00444,Keltra Pro A4 Paper Ream,Office Supplies,A4 Paper Ream,Onstead,475.14,331.19,False,2023-08-26
+445,SKU00445,Onstead Premium Packing Tape Set,Packaging Materials,Packing Tape Set,Nordway,1251.49,783.03,True,2023-07-28
+446,SKU00446,Sarvin Max File Folder Set,Office Supplies,File Folder Set,Onstead,1658.18,1167.19,False,2024-06-24
+447,SKU00447,Onstead Heavy Duty File Folder Set,Office Supplies,File Folder Set,Trezo,1789.69,1268.05,True,2025-06-16
+448,SKU00448,Sarvin Core Trash Liner Roll,Cleaning Supplies,Trash Liner Roll,Keltra,726.80,431.89,False,2025-05-01
+449,SKU00449,Nordway Pro A4 Paper Ream,Office Supplies,A4 Paper Ream,Arvoc,1679.51,1168.29,True,2024-09-27
+450,SKU00450,Volux Heavy Duty Void Fill Paper,Packaging Materials,Void Fill Paper,Trezo,764.29,540.85,True,2024-12-04
+451,SKU00451,Arvoc Industrial Work Gloves Box,Industrial Supplies,Work Gloves Box,Sarvin,978.23,637.56,True,2024-05-25
+452,SKU00452,Mirabel Heavy Duty Bubble Wrap Roll,Packaging Materials,Bubble Wrap Roll,Sarvin,2194.93,1523.89,False,2025-09-20
+453,SKU00453,Onstead Max Desk Organiser,Office Supplies,Desk Organiser,Onstead,458.92,346.10,False,2024-03-16
+454,SKU00454,Nordway Pro USB-C Hub,IT Accessories,USB-C Hub,Keltra,3769.44,3197.95,True,2024-09-17
+455,SKU00455,Nordway Lite Bubble Wrap Roll,Packaging Materials,Bubble Wrap Roll,Trezo,4416.91,2970.15,False,2024-09-09
+456,SKU00456,Volux Pro Webcam,IT Accessories,Webcam,Onstead,622.41,481.85,False,2024-10-07
+457,SKU00457,Onstead Compact Webcam,IT Accessories,Webcam,Trezo,2954.64,2544.51,False,2024-07-20
+458,SKU00458,Keltra Industrial A4 Paper Ream,Office Supplies,A4 Paper Ream,Keltra,1379.77,953.91,True,2024-01-24
+459,SKU00459,Sarvin Essential Webcam,IT Accessories,Webcam,Onstead,2885.92,2312.65,True,2025-04-04
+460,SKU00460,Keltra Prime Disinfectant Spray,Cleaning Supplies,Disinfectant Spray,Trezo,152.94,96.98,True,2025-08-07
+461,SKU00461,Onstead Heavy Duty Stapler,Office Supplies,Stapler,Arvoc,1959.28,1593.80,False,2023-11-03
+462,SKU00462,Trezo Heavy Duty Gel Pen Pack,Office Supplies,Gel Pen Pack,Sarvin,649.40,508.78,False,2024-08-23
+463,SKU00463,Arvoc Compact Desk Organiser,Office Supplies,Desk Organiser,Keltra,149.40,115.09,True,2025-09-14
+464,SKU00464,Mirabel Premium Void Fill Paper,Packaging Materials,Void Fill Paper,Sarvin,112.36,82.49,True,2024-11-30
+465,SKU00465,Keltra Lite Safety Helmet,Industrial Supplies,Safety Helmet,Mirabel,2429.87,1574.44,False,2025-06-15
+466,SKU00466,Keltra Essential Work Gloves Box,Industrial Supplies,Work Gloves Box,Mirabel,8806.03,5519.00,False,2025-04-24
+467,SKU00467,Volux Heavy Duty Whiteboard Marker,Office Supplies,Whiteboard Marker,Keltra,2467.30,1748.63,False,2025-08-07
+468,SKU00468,Arvoc Prime Desk Organiser,Office Supplies,Desk Organiser,Onstead,319.78,236.38,False,2024-07-23
+469,SKU00469,Keltra Prime Reception Sofa,Furniture,Reception Sofa,Volux,3517.79,2180.91,False,2025-04-25
+470,SKU00470,Onstead Lite Trash Liner Roll,Cleaning Supplies,Trash Liner Roll,Onstead,172.64,112.09,False,2024-10-14
+471,SKU00471,Nordway Heavy Duty Microfibre Cloth Pack,Cleaning Supplies,Microfibre Cloth Pack,Volux,598.64,377.55,False,2024-07-15
+472,SKU00472,Sarvin Max Tool Kit,Industrial Supplies,Tool Kit,Arvoc,8875.73,6012.49,True,2025-10-10
+473,SKU00473,Sarvin Compact Filing Rack,Furniture,Filing Rack,Mirabel,10104.99,7220.88,True,2023-12-28
+474,SKU00474,Volux Max Hand Sanitiser 500ml,Cleaning Supplies,Hand Sanitiser 500ml,Onstead,279.22,210.93,True,2024-12-11
+475,SKU00475,Volux Essential A4 Paper Ream,Office Supplies,A4 Paper Ream,Trezo,1130.22,835.52,False,2025-01-02
+476,SKU00476,Sarvin Premium Mechanical Keyboard,IT Accessories,Mechanical Keyboard,Mirabel,391.61,341.54,False,2024-11-15
+477,SKU00477,Nordway Max UPS 1kVA,Electronics,UPS 1kVA,Volux,13512.72,12143.77,True,2025-04-14
+478,SKU00478,Onstead Max Webcam,IT Accessories,Webcam,Sarvin,430.60,360.11,False,2024-11-08
+479,SKU00479,Trezo Industrial Whiteboard Marker,Office Supplies,Whiteboard Marker,Arvoc,582.69,414.79,True,2024-01-03
+480,SKU00480,Onstead Pro Void Fill Paper,Packaging Materials,Void Fill Paper,Mirabel,93.44,63.63,False,2024-09-26
+481,SKU00481,Arvoc Core Monitor 24in,Electronics,Monitor 24in,Keltra,30798.99,26062.28,False,2025-07-01
+482,SKU00482,Onstead Max Mailer Bag Pack,Packaging Materials,Mailer Bag Pack,Arvoc,203.49,142.31,False,2024-02-04
+483,SKU00483,Nordway Industrial Workstation Desk,Furniture,Workstation Desk,Nordway,2209.94,1638.56,True,2025-06-03
+484,SKU00484,Onstead Max A4 Paper Ream,Office Supplies,A4 Paper Ream,Mirabel,1831.42,1260.31,True,2024-07-18
+485,SKU00485,Sarvin Core Network Switch,Electronics,Network Switch,Keltra,3326.36,2986.69,False,2024-12-15
+486,SKU00486,Sarvin Premium Tablet 10in,Electronics,Tablet 10in,Mirabel,3108.15,2886.59,False,2025-06-14
+487,SKU00487,Mirabel Industrial Floor Cleaner 5L,Cleaning Supplies,Floor Cleaner 5L,Sarvin,664.58,466.15,True,2023-08-05
+488,SKU00488,Arvoc Pro Laser Printer,Electronics,Laser Printer,Onstead,24623.57,22869.63,True,2025-10-03
+489,SKU00489,Mirabel Heavy Duty Void Fill Paper,Packaging Materials,Void Fill Paper,Nordway,111.07,81.38,False,2023-08-13
+490,SKU00490,Mirabel Compact Tablet 10in,Electronics,Tablet 10in,Onstead,13399.48,11755.04,False,2023-09-29
+491,SKU00491,Mirabel Lite Stapler,Office Supplies,Stapler,Keltra,183.47,135.71,True,2023-09-17
+492,SKU00492,Keltra Heavy Duty Void Fill Paper,Packaging Materials,Void Fill Paper,Nordway,4498.41,2901.08,False,2024-09-27
+493,SKU00493,Nordway Industrial Hand Sanitiser 500ml,Cleaning Supplies,Hand Sanitiser 500ml,Mirabel,189.34,114.38,True,2025-06-27
+494,SKU00494,Trezo Prime Network Switch,Electronics,Network Switch,Keltra,48044.13,41698.73,True,2025-03-28
+495,SKU00495,Onstead Compact A4 Paper Ream,Office Supplies,A4 Paper Ream,Volux,731.04,521.70,True,2023-07-13
+496,SKU00496,Mirabel Pro Network Switch,Electronics,Network Switch,Onstead,15285.37,13259.25,False,2024-07-27
+497,SKU00497,Trezo Lite Reception Sofa,Furniture,Reception Sofa,Onstead,2868.86,2163.48,False,2023-11-23
+498,SKU00498,Keltra Core Workstation Desk,Furniture,Workstation Desk,Trezo,8776.23,6243.15,True,2023-10-17
+499,SKU00499,Mirabel Prime File Folder Set,Office Supplies,File Folder Set,Onstead,2256.23,1686.87,False,2025-02-08
+500,SKU00500,Mirabel Heavy Duty Safety Helmet,Industrial Supplies,Safety Helmet,Trezo,633.76,416.99,True,2024-09-11
+501,SKU00501,Keltra Premium USB-C Hub,IT Accessories,USB-C Hub,Keltra,938.89,771.05,True,2025-10-12
+502,SKU00502,Trezo Max Laptop Stand,IT Accessories,Laptop Stand,Keltra,7374.10,5804.05,False,2023-09-10
+503,SKU00503,Volux Compact Disinfectant Spray,Cleaning Supplies,Disinfectant Spray,Mirabel,1593.62,1121.69,True,2023-08-28
+504,SKU00504,Keltra Industrial Monitor 24in,Electronics,Monitor 24in,Keltra,3611.90,3275.98,True,2023-07-19
+505,SKU00505,Sarvin Compact Desk Organiser,Office Supplies,Desk Organiser,Sarvin,781.46,538.14,False,2024-02-26
+506,SKU00506,Mirabel Prime Gel Pen Pack,Office Supplies,Gel Pen Pack,Trezo,752.28,559.87,True,2025-07-03
+507,SKU00507,Arvoc Essential Safety Helmet,Industrial Supplies,Safety Helmet,Keltra,1358.84,1068.98,True,2025-01-23
+508,SKU00508,Keltra Compact Gel Pen Pack,Office Supplies,Gel Pen Pack,Sarvin,139.31,109.52,False,2023-12-11
+509,SKU00509,Onstead Compact HDMI Cable,IT Accessories,HDMI Cable,Trezo,351.28,283.13,True,2024-07-14
+510,SKU00510,Arvoc Prime Laser Printer,Electronics,Laser Printer,Mirabel,16918.91,14177.56,False,2025-09-01
+511,SKU00511,Nordway Prime Mailer Bag Pack,Packaging Materials,Mailer Bag Pack,Volux,98.97,69.52,False,2025-04-11
+512,SKU00512,Arvoc Prime Laser Printer,Electronics,Laser Printer,Onstead,46167.87,38897.26,True,2023-07-25
+513,SKU00513,Volux Lite Reception Sofa,Furniture,Reception Sofa,Volux,6037.04,4452.76,True,2024-02-23
+514,SKU00514,Nordway Lite Whiteboard Marker,Office Supplies,Whiteboard Marker,Mirabel,1911.09,1346.65,True,2025-09-29
+515,SKU00515,Nordway Lite Trash Liner Roll,Cleaning Supplies,Trash Liner Roll,Onstead,572.56,402.30,False,2024-06-04
+516,SKU00516,Onstead Pro Stretch Film,Packaging Materials,Stretch Film,Keltra,80.34,49.22,False,2024-03-03
+517,SKU00517,Sarvin Prime Projector,Electronics,Projector,Keltra,59134.87,50367.90,True,2025-01-02
+518,SKU00518,Sarvin Compact Floor Cleaner 5L,Cleaning Supplies,Floor Cleaner 5L,Trezo,3079.71,1898.60,True,2024-08-24
+519,SKU00519,Arvoc Compact Wireless Mouse,IT Accessories,Wireless Mouse,Nordway,953.24,795.61,False,2023-10-10
+520,SKU00520,Onstead Max UPS 1kVA,Electronics,UPS 1kVA,Volux,75129.25,63743.20,False,2024-08-13
+521,SKU00521,Nordway Pro Network Switch,Electronics,Network Switch,Keltra,13786.86,12114.69,True,2024-06-12
+522,SKU00522,Onstead Core Desk Organiser,Office Supplies,Desk Organiser,Trezo,1112.46,902.69,True,2025-07-12
+523,SKU00523,Volux Max Work Gloves Box,Industrial Supplies,Work Gloves Box,Keltra,967.32,769.00,True,2024-11-03
+524,SKU00524,Onstead Prime Filing Rack,Furniture,Filing Rack,Sarvin,2364.65,1663.42,True,2025-09-18
+525,SKU00525,Mirabel Compact Mechanical Keyboard,IT Accessories,Mechanical Keyboard,Arvoc,403.97,327.07,True,2025-06-08
+526,SKU00526,Mirabel Industrial Hand Sanitiser 500ml,Cleaning Supplies,Hand Sanitiser 500ml,Keltra,601.08,449.88,False,2024-10-09
+527,SKU00527,Keltra Compact Ergonomic Chair,Furniture,Ergonomic Chair,Arvoc,4546.13,3143.71,False,2025-10-21
+528,SKU00528,Trezo Prime Floor Cleaner 5L,Cleaning Supplies,Floor Cleaner 5L,Trezo,2598.65,1856.23,False,2025-01-08
+529,SKU00529,Onstead Compact Gel Pen Pack,Office Supplies,Gel Pen Pack,Sarvin,484.97,353.25,True,2023-12-24
+530,SKU00530,Arvoc Core Mechanical Keyboard,IT Accessories,Mechanical Keyboard,Volux,3774.83,2876.33,True,2025-09-10
+531,SKU00531,Onstead Lite HDMI Cable,IT Accessories,HDMI Cable,Onstead,943.93,746.84,True,2024-06-25
+532,SKU00532,Onstead Max USB-C Hub,IT Accessories,USB-C Hub,Mirabel,4183.95,3511.51,False,2024-09-12
+533,SKU00533,Trezo Industrial Inspection Lamp,Industrial Supplies,Inspection Lamp,Keltra,2188.10,1585.70,True,2023-09-03
+534,SKU00534,Keltra Prime Caster Wheel Set,Industrial Supplies,Caster Wheel Set,Mirabel,1002.52,777.26,True,2024-07-12
+535,SKU00535,Trezo Heavy Duty Gel Pen Pack,Office Supplies,Gel Pen Pack,Nordway,2130.71,1581.16,True,2025-08-15
+536,SKU00536,Nordway Prime Gel Pen Pack,Office Supplies,Gel Pen Pack,Nordway,612.57,499.02,True,2023-12-25
+537,SKU00537,Keltra Industrial Filing Rack,Furniture,Filing Rack,Nordway,8649.93,5483.08,True,2024-10-28
+538,SKU00538,Keltra Premium Void Fill Paper,Packaging Materials,Void Fill Paper,Trezo,357.08,249.84,True,2023-06-24
+539,SKU00539,Onstead Compact Laser Printer,Electronics,Laser Printer,Mirabel,61808.04,56245.69,True,2024-11-15
+540,SKU00540,Nordway Essential Wireless Mouse,IT Accessories,Wireless Mouse,Mirabel,677.74,584.70,True,2023-10-23
+541,SKU00541,Mirabel Lite Ergonomic Chair,Furniture,Ergonomic Chair,Sarvin,10714.94,7073.86,False,2024-05-27
+542,SKU00542,Trezo Prime Work Gloves Box,Industrial Supplies,Work Gloves Box,Volux,4232.50,3269.79,True,2023-12-08
+543,SKU00543,Trezo Compact A4 Paper Ream,Office Supplies,A4 Paper Ream,Nordway,496.50,389.75,False,2025-07-10
+544,SKU00544,Keltra Premium Work Gloves Box,Industrial Supplies,Work Gloves Box,Onstead,711.08,495.32,False,2025-08-05
+545,SKU00545,Mirabel Pro Desk Organiser,Office Supplies,Desk Organiser,Trezo,152.79,114.40,True,2024-08-01
+546,SKU00546,Keltra Compact Trash Liner Roll,Cleaning Supplies,Trash Liner Roll,Volux,100.72,64.66,False,2025-03-15
+547,SKU00547,Volux Premium Trash Liner Roll,Cleaning Supplies,Trash Liner Roll,Volux,106.50,78.30,True,2024-03-13
+548,SKU00548,Sarvin Premium Whiteboard Marker,Office Supplies,Whiteboard Marker,Nordway,615.58,424.91,False,2024-10-13
+549,SKU00549,Onstead Essential Trash Liner Roll,Cleaning Supplies,Trash Liner Roll,Nordway,1156.60,756.44,False,2025-05-07
+550,SKU00550,Nordway Premium Void Fill Paper,Packaging Materials,Void Fill Paper,Trezo,716.59,477.22,True,2025-06-05
+551,SKU00551,Arvoc Premium UPS 1kVA,Electronics,UPS 1kVA,Arvoc,2709.85,2284.75,True,2024-03-06
+552,SKU00552,Volux Prime Corrugated Box Pack,Packaging Materials,Corrugated Box Pack,Trezo,157.44,101.95,True,2025-03-03
+553,SKU00553,Mirabel Heavy Duty Webcam,IT Accessories,Webcam,Volux,3802.98,2946.54,False,2025-04-07
+554,SKU00554,Sarvin Max Desk Organiser,Office Supplies,Desk Organiser,Arvoc,540.61,438.82,True,2023-10-25
+555,SKU00555,Volux Heavy Duty Desk Organiser,Office Supplies,Desk Organiser,Nordway,1506.07,1077.33,False,2025-03-06
+556,SKU00556,Sarvin Compact Laser Printer,Electronics,Laser Printer,Sarvin,30690.55,25495.88,False,2023-11-05
+557,SKU00557,Nordway Max Webcam,IT Accessories,Webcam,Keltra,6076.00,5219.76,False,2024-02-25
+558,SKU00558,Nordway Lite USB-C Hub,IT Accessories,USB-C Hub,Volux,2265.38,1763.41,True,2024-08-07
+559,SKU00559,Volux Max Desk Organiser,Office Supplies,Desk Organiser,Arvoc,139.06,97.84,False,2024-06-23
+560,SKU00560,Nordway Lite Whiteboard Marker,Office Supplies,Whiteboard Marker,Volux,1242.72,852.56,True,2025-04-21
+561,SKU00561,Volux Essential Projector,Electronics,Projector,Arvoc,5010.18,4320.85,False,2024-01-24
+562,SKU00562,Volux Pro Mechanical Keyboard,IT Accessories,Mechanical Keyboard,Arvoc,691.91,517.90,True,2024-02-19
+563,SKU00563,Trezo Industrial UPS 1kVA,Electronics,UPS 1kVA,Nordway,3689.03,3395.87,False,2024-03-24
+564,SKU00564,Nordway Prime Workstation Desk,Furniture,Workstation Desk,Trezo,4641.65,3160.10,False,2024-06-21
+565,SKU00565,Arvoc Industrial Monitor 24in,Electronics,Monitor 24in,Mirabel,39913.48,36970.88,True,2023-12-17
+566,SKU00566,Volux Core Wireless Mouse,IT Accessories,Wireless Mouse,Onstead,5089.24,4264.52,True,2023-11-19
+567,SKU00567,Keltra Industrial Disinfectant Spray,Cleaning Supplies,Disinfectant Spray,Mirabel,1691.14,1117.08,False,2025-07-15
+568,SKU00568,Arvoc Essential USB-C Hub,IT Accessories,USB-C Hub,Mirabel,7357.26,6100.78,True,2024-08-02
+569,SKU00569,Nordway Max Trash Liner Roll,Cleaning Supplies,Trash Liner Roll,Volux,316.51,205.53,True,2023-08-11
+570,SKU00570,Sarvin Lite Gel Pen Pack,Office Supplies,Gel Pen Pack,Volux,364.73,286.67,False,2023-09-07
+571,SKU00571,Onstead Core Work Gloves Box,Industrial Supplies,Work Gloves Box,Nordway,8815.63,5792.71,True,2024-04-02
+572,SKU00572,Sarvin Core Microfibre Cloth Pack,Cleaning Supplies,Microfibre Cloth Pack,Volux,274.76,166.03,True,2025-07-13
+573,SKU00573,Sarvin Premium Hand Sanitiser 500ml,Cleaning Supplies,Hand Sanitiser 500ml,Volux,185.13,119.85,False,2024-08-03
+574,SKU00574,Sarvin Max Disinfectant Spray,Cleaning Supplies,Disinfectant Spray,Arvoc,107.59,78.42,True,2024-07-26
+575,SKU00575,Sarvin Essential Wireless Mouse,IT Accessories,Wireless Mouse,Keltra,1673.49,1369.35,True,2024-08-06
+576,SKU00576,Mirabel Prime Wireless Mouse,IT Accessories,Wireless Mouse,Trezo,516.47,446.69,True,2023-07-21
+577,SKU00577,Arvoc Prime Trash Liner Roll,Cleaning Supplies,Trash Liner Roll,Nordway,118.86,88.65,True,2025-06-04
+578,SKU00578,Nordway Compact Webcam,IT Accessories,Webcam,Arvoc,11344.34,8967.52,False,2024-09-15
+579,SKU00579,Trezo Pro Microfibre Cloth Pack,Cleaning Supplies,Microfibre Cloth Pack,Arvoc,501.46,332.82,True,2024-11-13
+580,SKU00580,Volux Max Tablet 10in,Electronics,Tablet 10in,Mirabel,22071.31,20161.72,True,2023-08-30
+581,SKU00581,Keltra Essential Torque Wrench,Industrial Supplies,Torque Wrench,Nordway,8304.33,6197.36,False,2023-11-19
+582,SKU00582,Sarvin Core Laptop Stand,IT Accessories,Laptop Stand,Volux,2634.58,2096.94,False,2024-12-07
+583,SKU00583,Mirabel Essential File Folder Set,Office Supplies,File Folder Set,Keltra,738.99,601.70,True,2025-04-01
+584,SKU00584,Mirabel Compact Microfibre Cloth Pack,Cleaning Supplies,Microfibre Cloth Pack,Arvoc,831.36,577.76,True,2025-03-23
+585,SKU00585,Sarvin Pro Packing Tape Set,Packaging Materials,Packing Tape Set,Sarvin,79.56,54.79,False,2024-11-10
+586,SKU00586,Volux Lite UPS 1kVA,Electronics,UPS 1kVA,Trezo,3959.29,3664.41,False,2024-09-12
+587,SKU00587,Trezo Core Stapler,Office Supplies,Stapler,Trezo,458.50,369.70,True,2024-04-13
+588,SKU00588,Nordway Lite Stapler,Office Supplies,Stapler,Sarvin,749.27,548.87,True,2024-02-09
+589,SKU00589,Volux Core Network Switch,Electronics,Network Switch,Trezo,13726.70,12256.56,False,2024-01-06
+590,SKU00590,Mirabel Lite A4 Paper Ream,Office Supplies,A4 Paper Ream,Mirabel,2132.30,1647.71,False,2024-09-17
+591,SKU00591,Onstead Lite Tool Kit,Industrial Supplies,Tool Kit,Arvoc,2305.75,1674.44,True,2023-07-11
+592,SKU00592,Sarvin Prime Mechanical Keyboard,IT Accessories,Mechanical Keyboard,Sarvin,1360.22,1147.81,False,2025-07-31
+593,SKU00593,Keltra Prime Disinfectant Spray,Cleaning Supplies,Disinfectant Spray,Nordway,1275.29,945.73,True,2024-01-24
+594,SKU00594,Nordway Heavy Duty Stretch Film,Packaging Materials,Stretch Film,Nordway,1754.82,1256.43,True,2024-11-16
+595,SKU00595,Trezo Prime Mechanical Keyboard,IT Accessories,Mechanical Keyboard,Arvoc,670.07,539.14,False,2024-04-18
+596,SKU00596,Mirabel Compact Webcam,IT Accessories,Webcam,Trezo,2802.17,2370.98,True,2025-01-15
+597,SKU00597,Onstead Industrial Inspection Lamp,Industrial Supplies,Inspection Lamp,Volux,16855.34,12294.10,True,2025-03-22
+598,SKU00598,Volux Industrial USB-C Hub,IT Accessories,USB-C Hub,Sarvin,1420.49,1186.60,False,2024-07-15
+599,SKU00599,Sarvin Lite Webcam,IT Accessories,Webcam,Nordway,1223.36,984.00,True,2024-04-10
+600,SKU00600,Mirabel Essential Mop Set,Cleaning Supplies,Mop Set,Volux,479.98,291.67,True,2025-08-23
+601,SKU00601,Volux Heavy Duty Webcam,IT Accessories,Webcam,Arvoc,3403.89,2527.00,False,2023-12-21
+602,SKU00602,Nordway Essential Mop Set,Cleaning Supplies,Mop Set,Nordway,2535.83,1690.70,True,2024-07-08
+603,SKU00603,Onstead Lite Network Switch,Electronics,Network Switch,Arvoc,24013.71,21142.83,False,2023-12-08
+604,SKU00604,Volux Industrial A4 Paper Ream,Office Supplies,A4 Paper Ream,Arvoc,441.30,326.87,False,2024-12-29
+605,SKU00605,Mirabel Prime Microfibre Cloth Pack,Cleaning Supplies,Microfibre Cloth Pack,Nordway,871.36,623.01,False,2025-03-31
+606,SKU00606,Arvoc Core Laptop Stand,IT Accessories,Laptop Stand,Mirabel,3094.83,2707.94,True,2024-07-13
+607,SKU00607,Onstead Premium Stapler,Office Supplies,Stapler,Volux,1916.25,1415.47,True,2024-08-10
+608,SKU00608,Nordway Core Gel Pen Pack,Office Supplies,Gel Pen Pack,Volux,1914.87,1542.01,True,2025-01-09
+609,SKU00609,Trezo Heavy Duty Desk Organiser,Office Supplies,Desk Organiser,Arvoc,2213.35,1772.95,True,2023-09-07
+610,SKU00610,Nordway Pro Network Switch,Electronics,Network Switch,Keltra,39625.29,35729.62,True,2023-06-19
+611,SKU00611,Onstead Core A4 Paper Ream,Office Supplies,A4 Paper Ream,Mirabel,580.13,400.42,False,2025-02-10
+612,SKU00612,Mirabel Pro Disinfectant Spray,Cleaning Supplies,Disinfectant Spray,Sarvin,380.56,278.34,False,2024-03-05
+613,SKU00613,Onstead Essential HDMI Cable,IT Accessories,HDMI Cable,Arvoc,3021.11,2284.23,True,2024-12-20
+614,SKU00614,Mirabel Heavy Duty Microfibre Cloth Pack,Cleaning Supplies,Microfibre Cloth Pack,Sarvin,670.93,431.65,True,2024-10-08
+615,SKU00615,Mirabel Lite Stretch Film,Packaging Materials,Stretch Film,Nordway,114.00,76.16,False,2025-09-21
+616,SKU00616,Mirabel Lite Whiteboard Marker,Office Supplies,Whiteboard Marker,Arvoc,939.61,645.05,False,2024-07-16
+617,SKU00617,Onstead Lite HDMI Cable,IT Accessories,HDMI Cable,Sarvin,4078.44,3484.49,True,2024-11-03
+618,SKU00618,Mirabel Prime Desk Organiser,Office Supplies,Desk Organiser,Arvoc,269.70,212.64,False,2023-09-29
+619,SKU00619,Sarvin Premium Microfibre Cloth Pack,Cleaning Supplies,Microfibre Cloth Pack,Trezo,794.69,510.19,True,2024-12-24
+620,SKU00620,Volux Premium Conference Table,Furniture,Conference Table,Keltra,4820.40,3463.55,True,2023-07-30
+621,SKU00621,Volux Essential Projector,Electronics,Projector,Onstead,11138.33,9667.33,False,2024-10-04
+622,SKU00622,Mirabel Premium Mechanical Keyboard,IT Accessories,Mechanical Keyboard,Trezo,11766.26,9807.46,True,2024-03-18
+623,SKU00623,Onstead Max Stretch Film,Packaging Materials,Stretch Film,Sarvin,982.67,580.70,True,2023-07-09
+624,SKU00624,Onstead Core Network Switch,Electronics,Network Switch,Nordway,21238.35,17734.50,True,2024-06-08
+625,SKU00625,Mirabel Heavy Duty Network Switch,Electronics,Network Switch,Onstead,3485.44,3106.24,False,2025-06-19
+626,SKU00626,Onstead Premium Mailer Bag Pack,Packaging Materials,Mailer Bag Pack,Volux,517.57,347.64,False,2023-10-08
+627,SKU00627,Onstead Essential Desk Organiser,Office Supplies,Desk Organiser,Mirabel,310.86,247.79,False,2024-04-08
+628,SKU00628,Keltra Industrial File Folder Set,Office Supplies,File Folder Set,Keltra,290.08,199.23,False,2024-06-04
+629,SKU00629,Arvoc Industrial Desk Organiser,Office Supplies,Desk Organiser,Keltra,522.44,424.90,False,2024-06-08
+630,SKU00630,Volux Prime Caster Wheel Set,Industrial Supplies,Caster Wheel Set,Nordway,5083.79,3788.53,True,2025-05-02
+631,SKU00631,Trezo Industrial Ergonomic Chair,Furniture,Ergonomic Chair,Arvoc,2690.45,1723.94,True,2024-04-03
+632,SKU00632,Sarvin Max Corrugated Box Pack,Packaging Materials,Corrugated Box Pack,Volux,275.60,185.07,False,2023-07-31
+633,SKU00633,Keltra Lite Corrugated Box Pack,Packaging Materials,Corrugated Box Pack,Mirabel,70.92,44.50,True,2024-06-20
+634,SKU00634,Trezo Essential HDMI Cable,IT Accessories,HDMI Cable,Nordway,3661.06,2789.98,True,2023-07-12
+635,SKU00635,Volux Lite Laser Printer,Electronics,Laser Printer,Arvoc,15087.78,13480.60,True,2025-01-22
+636,SKU00636,Volux Premium USB-C Hub,IT Accessories,USB-C Hub,Mirabel,5589.34,4905.02,True,2025-01-08
+637,SKU00637,Sarvin Lite Workstation Desk,Furniture,Workstation Desk,Volux,2433.56,1507.14,True,2024-02-15
+638,SKU00638,Volux Lite Trash Liner Roll,Cleaning Supplies,Trash Liner Roll,Arvoc,145.23,104.84,False,2024-05-24
+639,SKU00639,Nordway Essential Corrugated Box Pack,Packaging Materials,Corrugated Box Pack,Arvoc,62.34,45.08,True,2024-06-25
+640,SKU00640,Sarvin Max Laptop Stand,IT Accessories,Laptop Stand,Trezo,6392.56,5244.90,True,2023-10-08
+641,SKU00641,Keltra Lite Storage Cabinet,Furniture,Storage Cabinet,Onstead,32822.81,22266.50,True,2023-10-27
+642,SKU00642,Trezo Prime Mechanical Keyboard,IT Accessories,Mechanical Keyboard,Keltra,3644.73,3084.20,False,2023-10-09
+643,SKU00643,Trezo Heavy Duty Stretch Film,Packaging Materials,Stretch Film,Nordway,1333.21,755.31,True,2025-02-15
+644,SKU00644,Keltra Core Disinfectant Spray,Cleaning Supplies,Disinfectant Spray,Onstead,111.70,83.69,False,2023-12-15
+645,SKU00645,Arvoc Premium Mop Set,Cleaning Supplies,Mop Set,Mirabel,1074.32,737.00,True,2024-07-10
+646,SKU00646,Volux Heavy Duty Mechanical Keyboard,IT Accessories,Mechanical Keyboard,Keltra,6013.81,5073.23,True,2025-09-01
+647,SKU00647,Arvoc Lite A4 Paper Ream,Office Supplies,A4 Paper Ream,Arvoc,152.76,123.65,True,2024-08-01
+648,SKU00648,Onstead Premium Trash Liner Roll,Cleaning Supplies,Trash Liner Roll,Trezo,414.34,276.34,True,2025-04-30
+649,SKU00649,Sarvin Heavy Duty Laser Printer,Electronics,Laser Printer,Volux,62047.17,56254.02,False,2023-08-01
+650,SKU00650,Mirabel Prime Reception Sofa,Furniture,Reception Sofa,Mirabel,17159.07,11435.68,False,2024-10-30
+651,SKU00651,Keltra Max Tablet 10in,Electronics,Tablet 10in,Onstead,5680.67,5271.00,True,2024-02-27
+652,SKU00652,Sarvin Lite Laptop Stand,IT Accessories,Laptop Stand,Arvoc,2137.73,1771.15,True,2024-12-18
+653,SKU00653,Volux Essential UPS 1kVA,Electronics,UPS 1kVA,Mirabel,7763.10,7189.77,True,2023-12-02
+654,SKU00654,Mirabel Essential Storage Cabinet,Furniture,Storage Cabinet,Keltra,20259.22,14837.62,False,2023-10-29
+655,SKU00655,Volux Max Whiteboard Marker,Office Supplies,Whiteboard Marker,Trezo,530.27,417.30,True,2024-02-08
+656,SKU00656,Keltra Heavy Duty Caster Wheel Set,Industrial Supplies,Caster Wheel Set,Trezo,3240.12,2010.63,True,2024-04-20
+657,SKU00657,Nordway Premium File Folder Set,Office Supplies,File Folder Set,Volux,172.15,124.50,True,2024-08-11
+658,SKU00658,Trezo Industrial Conference Table,Furniture,Conference Table,Mirabel,7937.34,5495.32,True,2025-10-07
+659,SKU00659,Keltra Prime Mechanical Keyboard,IT Accessories,Mechanical Keyboard,Mirabel,5936.59,4863.44,True,2025-06-17
+660,SKU00660,Sarvin Lite A4 Paper Ream,Office Supplies,A4 Paper Ream,Sarvin,246.24,172.70,True,2023-09-27
+661,SKU00661,Keltra Pro Caster Wheel Set,Industrial Supplies,Caster Wheel Set,Mirabel,23421.92,18378.31,True,2025-04-02
+662,SKU00662,Arvoc Heavy Duty Gel Pen Pack,Office Supplies,Gel Pen Pack,Trezo,1211.69,971.07,False,2024-09-28
+663,SKU00663,Keltra Max USB-C Hub,IT Accessories,USB-C Hub,Nordway,10516.25,8348.88,True,2023-09-10
+664,SKU00664,Volux Essential Torque Wrench,Industrial Supplies,Torque Wrench,Volux,3210.10,2166.87,False,2023-08-12
+665,SKU00665,Keltra Industrial HDMI Cable,IT Accessories,HDMI Cable,Onstead,6212.69,5003.62,False,2024-09-04
+666,SKU00666,Volux Heavy Duty Floor Cleaner 5L,Cleaning Supplies,Floor Cleaner 5L,Onstead,1483.00,1042.64,False,2024-08-29
+667,SKU00667,Volux Lite Tool Kit,Industrial Supplies,Tool Kit,Nordway,1662.85,1168.69,True,2023-08-15
+668,SKU00668,Volux Essential Microfibre Cloth Pack,Cleaning Supplies,Microfibre Cloth Pack,Sarvin,385.37,289.98,True,2024-12-02
+669,SKU00669,Arvoc Industrial Floor Cleaner 5L,Cleaning Supplies,Floor Cleaner 5L,Trezo,225.18,164.69,True,2023-11-20
+670,SKU00670,Trezo Max Bubble Wrap Roll,Packaging Materials,Bubble Wrap Roll,Sarvin,805.19,506.71,False,2023-08-26
+671,SKU00671,Onstead Lite Tool Kit,Industrial Supplies,Tool Kit,Trezo,9054.60,6200.35,True,2024-05-08
+672,SKU00672,Volux Lite Inspection Lamp,Industrial Supplies,Inspection Lamp,Onstead,7715.20,5139.02,False,2025-04-29
+673,SKU00673,Nordway Prime Workstation Desk,Furniture,Workstation Desk,Onstead,42166.39,29188.74,True,2025-01-06
+674,SKU00674,Nordway Max Webcam,IT Accessories,Webcam,Trezo,584.69,484.79,True,2024-10-24
+675,SKU00675,Arvoc Heavy Duty File Folder Set,Office Supplies,File Folder Set,Trezo,640.71,490.94,True,2025-05-30
+676,SKU00676,Onstead Compact Stretch Film,Packaging Materials,Stretch Film,Nordway,601.02,373.22,True,2023-12-15
+677,SKU00677,Keltra Max HDMI Cable,IT Accessories,HDMI Cable,Arvoc,520.29,414.34,True,2025-03-16
+678,SKU00678,Sarvin Lite Laptop Stand,IT Accessories,Laptop Stand,Volux,1430.81,1162.06,False,2025-06-17
+679,SKU00679,Keltra Heavy Duty Floor Cleaner 5L,Cleaning Supplies,Floor Cleaner 5L,Volux,607.49,364.61,False,2025-10-28
+680,SKU00680,Nordway Prime Gel Pen Pack,Office Supplies,Gel Pen Pack,Nordway,1992.59,1463.28,True,2025-07-11
+681,SKU00681,Keltra Pro USB-C Hub,IT Accessories,USB-C Hub,Onstead,594.87,509.48,False,2025-02-03
+682,SKU00682,Mirabel Premium Mechanical Keyboard,IT Accessories,Mechanical Keyboard,Volux,7157.43,5840.84,False,2024-01-16
+683,SKU00683,Nordway Lite Reception Sofa,Furniture,Reception Sofa,Trezo,11785.80,7531.23,False,2025-05-15
+684,SKU00684,Nordway Heavy Duty Webcam,IT Accessories,Webcam,Sarvin,6379.58,5244.60,True,2025-02-16
+685,SKU00685,Mirabel Lite A4 Paper Ream,Office Supplies,A4 Paper Ream,Sarvin,2346.77,1600.58,True,2023-12-22
+686,SKU00686,Keltra Premium Floor Cleaner 5L,Cleaning Supplies,Floor Cleaner 5L,Onstead,2198.47,1636.76,False,2025-04-27
+687,SKU00687,Arvoc Prime Filing Rack,Furniture,Filing Rack,Onstead,7004.42,4760.41,False,2023-09-30
+688,SKU00688,Volux Essential Disinfectant Spray,Cleaning Supplies,Disinfectant Spray,Sarvin,266.52,159.13,True,2024-04-09
+689,SKU00689,Sarvin Premium Stretch Film,Packaging Materials,Stretch Film,Volux,831.99,504.08,True,2024-12-24
+690,SKU00690,Sarvin Prime USB-C Hub,IT Accessories,USB-C Hub,Arvoc,1660.11,1396.90,True,2023-10-15
+691,SKU00691,Keltra Essential Tool Kit,Industrial Supplies,Tool Kit,Keltra,28191.17,18761.98,False,2024-12-30
+692,SKU00692,Nordway Industrial Stretch Film,Packaging Materials,Stretch Film,Volux,583.44,376.50,False,2023-10-16
+693,SKU00693,Arvoc Pro Safety Helmet,Industrial Supplies,Safety Helmet,Mirabel,23387.92,17143.40,True,2024-07-17
+694,SKU00694,Nordway Pro Wireless Mouse,IT Accessories,Wireless Mouse,Trezo,8699.19,6768.47,True,2025-05-02
+695,SKU00695,Keltra Core Corrugated Box Pack,Packaging Materials,Corrugated Box Pack,Sarvin,1875.54,1344.31,True,2023-08-17
+696,SKU00696,Trezo Prime Wireless Mouse,IT Accessories,Wireless Mouse,Onstead,2828.29,2426.30,False,2024-11-10
+697,SKU00697,Keltra Heavy Duty Gel Pen Pack,Office Supplies,Gel Pen Pack,Sarvin,229.53,180.53,True,2023-12-01
+698,SKU00698,Mirabel Industrial Wireless Mouse,IT Accessories,Wireless Mouse,Trezo,1159.87,875.81,True,2024-12-09
+699,SKU00699,Mirabel Max Storage Cabinet,Furniture,Storage Cabinet,Onstead,15311.33,9240.80,False,2025-10-24
+700,SKU00700,Mirabel Max Void Fill Paper,Packaging Materials,Void Fill Paper,Arvoc,373.78,221.51,True,2024-02-22
+701,SKU00701,Nordway Heavy Duty Reception Sofa,Furniture,Reception Sofa,Mirabel,13541.43,10039.85,True,2023-11-17
+702,SKU00702,Volux Compact Ergonomic Chair,Furniture,Ergonomic Chair,Keltra,34115.56,22235.30,False,2023-12-26
+703,SKU00703,Nordway Premium Stretch Film,Packaging Materials,Stretch Film,Trezo,3809.43,2688.55,False,2024-05-11
+704,SKU00704,Nordway Essential Wireless Mouse,IT Accessories,Wireless Mouse,Volux,4192.39,3250.97,True,2024-04-01
+705,SKU00705,Sarvin Prime A4 Paper Ream,Office Supplies,A4 Paper Ream,Sarvin,228.51,179.66,True,2024-02-10
+706,SKU00706,Onstead Pro Stapler,Office Supplies,Stapler,Nordway,132.00,95.00,False,2024-12-01
+707,SKU00707,Mirabel Compact Gel Pen Pack,Office Supplies,Gel Pen Pack,Sarvin,784.24,536.37,False,2025-04-06
+708,SKU00708,Onstead Heavy Duty Conference Table,Furniture,Conference Table,Mirabel,2921.96,1988.25,False,2024-11-01
+709,SKU00709,Mirabel Compact Inspection Lamp,Industrial Supplies,Inspection Lamp,Mirabel,869.85,617.60,True,2024-03-12
+710,SKU00710,Mirabel Essential Tablet 10in,Electronics,Tablet 10in,Mirabel,13931.01,11669.34,False,2024-09-15
+711,SKU00711,Arvoc Pro Wireless Mouse,IT Accessories,Wireless Mouse,Arvoc,3480.97,2840.52,False,2023-06-20
+712,SKU00712,Mirabel Lite Desk Organiser,Office Supplies,Desk Organiser,Arvoc,828.26,592.26,True,2025-10-24
+713,SKU00713,Trezo Core UPS 1kVA,Electronics,UPS 1kVA,Onstead,71110.11,60543.75,False,2025-01-08
+714,SKU00714,Arvoc Prime Work Gloves Box,Industrial Supplies,Work Gloves Box,Keltra,514.43,390.75,False,2025-09-19
+715,SKU00715,Arvoc Heavy Duty Tool Kit,Industrial Supplies,Tool Kit,Keltra,4531.13,3114.60,True,2023-08-10
+716,SKU00716,Volux Core Network Switch,Electronics,Network Switch,Onstead,12470.61,11113.99,False,2024-07-17
+717,SKU00717,Arvoc Compact Ergonomic Chair,Furniture,Ergonomic Chair,Sarvin,6624.52,4573.84,False,2023-07-25
+718,SKU00718,Sarvin Pro File Folder Set,Office Supplies,File Folder Set,Trezo,729.20,591.03,False,2024-02-05
+719,SKU00719,Onstead Heavy Duty Tool Kit,Industrial Supplies,Tool Kit,Nordway,8319.24,5334.69,False,2025-07-22
+720,SKU00720,Onstead Heavy Duty Caster Wheel Set,Industrial Supplies,Caster Wheel Set,Volux,20868.96,13291.84,True,2025-09-08
+721,SKU00721,Mirabel Core Stapler,Office Supplies,Stapler,Trezo,242.96,167.37,True,2023-08-17
+722,SKU00722,Keltra Prime Microfibre Cloth Pack,Cleaning Supplies,Microfibre Cloth Pack,Keltra,1021.33,726.26,False,2023-08-21
+723,SKU00723,Nordway Industrial Filing Rack,Furniture,Filing Rack,Trezo,7906.35,5802.01,True,2025-05-08
+724,SKU00724,Mirabel Prime Whiteboard Marker,Office Supplies,Whiteboard Marker,Volux,951.88,698.11,False,2023-12-01
+725,SKU00725,Nordway Industrial Inspection Lamp,Industrial Supplies,Inspection Lamp,Mirabel,19144.26,13476.46,True,2023-10-10
+726,SKU00726,Trezo Essential Inspection Lamp,Industrial Supplies,Inspection Lamp,Sarvin,21851.22,16876.82,False,2024-12-31
+727,SKU00727,Onstead Compact Stapler,Office Supplies,Stapler,Onstead,214.71,159.15,True,2025-06-08
+728,SKU00728,Mirabel Premium Stapler,Office Supplies,Stapler,Mirabel,2208.37,1568.87,True,2024-04-04
+729,SKU00729,Sarvin Heavy Duty USB-C Hub,IT Accessories,USB-C Hub,Volux,3056.97,2534.71,True,2024-01-18
+730,SKU00730,Mirabel Prime Gel Pen Pack,Office Supplies,Gel Pen Pack,Trezo,1896.76,1416.38,True,2024-03-23
+731,SKU00731,Onstead Heavy Duty Reception Sofa,Furniture,Reception Sofa,Trezo,2143.60,1289.34,True,2024-05-13
+732,SKU00732,Trezo Heavy Duty Network Switch,Electronics,Network Switch,Onstead,5804.01,5190.65,True,2024-07-12
+733,SKU00733,Sarvin Pro Tablet 10in,Electronics,Tablet 10in,Sarvin,3616.23,3220.33,True,2023-09-19
+734,SKU00734,Arvoc Core Caster Wheel Set,Industrial Supplies,Caster Wheel Set,Sarvin,661.80,421.28,False,2025-08-12
+735,SKU00735,Volux Core Hand Sanitiser 500ml,Cleaning Supplies,Hand Sanitiser 500ml,Arvoc,106.27,66.59,True,2023-06-28
+736,SKU00736,Mirabel Core Microfibre Cloth Pack,Cleaning Supplies,Microfibre Cloth Pack,Volux,287.77,217.56,False,2024-12-19
+737,SKU00737,Keltra Lite Projector,Electronics,Projector,Nordway,43476.01,38317.50,True,2025-09-24
+738,SKU00738,Trezo Prime Stapler,Office Supplies,Stapler,Arvoc,381.08,281.51,True,2025-06-05
+739,SKU00739,Sarvin Compact Trash Liner Roll,Cleaning Supplies,Trash Liner Roll,Onstead,1008.25,678.52,True,2024-11-20
+740,SKU00740,Nordway Heavy Duty Gel Pen Pack,Office Supplies,Gel Pen Pack,Sarvin,1066.38,800.21,True,2024-08-18
+741,SKU00741,Nordway Compact Monitor 24in,Electronics,Monitor 24in,Arvoc,4382.57,3667.17,True,2023-08-22
+742,SKU00742,Onstead Prime Caster Wheel Set,Industrial Supplies,Caster Wheel Set,Mirabel,648.39,427.59,False,2024-08-03
+743,SKU00743,Onstead Essential Network Switch,Electronics,Network Switch,Mirabel,58433.02,51568.87,True,2024-11-27
+744,SKU00744,Keltra Heavy Duty Network Switch,Electronics,Network Switch,Sarvin,6266.56,5291.27,True,2025-09-29
+745,SKU00745,Sarvin Max Caster Wheel Set,Industrial Supplies,Caster Wheel Set,Sarvin,16342.08,12937.35,True,2025-04-30
+746,SKU00746,Trezo Prime A4 Paper Ream,Office Supplies,A4 Paper Ream,Keltra,220.78,172.33,False,2025-06-11
+747,SKU00747,Arvoc Lite Projector,Electronics,Projector,Trezo,77769.87,67780.59,True,2024-02-01
+748,SKU00748,Nordway Pro Work Gloves Box,Industrial Supplies,Work Gloves Box,Sarvin,8925.94,6980.28,True,2024-03-15
+749,SKU00749,Arvoc Industrial Tablet 10in,Electronics,Tablet 10in,Volux,4429.19,4019.58,True,2025-08-05
+750,SKU00750,Volux Max Gel Pen Pack,Office Supplies,Gel Pen Pack,Arvoc,736.75,530.56,True,2024-05-29
+751,SKU00751,Keltra Essential Tablet 10in,Electronics,Tablet 10in,Onstead,59588.49,51907.78,False,2023-10-29
+752,SKU00752,Keltra Lite Void Fill Paper,Packaging Materials,Void Fill Paper,Sarvin,970.50,558.40,True,2025-03-10
+753,SKU00753,Mirabel Essential Laser Printer,Electronics,Laser Printer,Sarvin,44364.86,38133.21,True,2025-03-27
+754,SKU00754,Volux Compact Caster Wheel Set,Industrial Supplies,Caster Wheel Set,Nordway,546.33,358.74,True,2023-10-01
+755,SKU00755,Sarvin Compact Tablet 10in,Electronics,Tablet 10in,Nordway,17403.16,15843.69,False,2024-12-25
+756,SKU00756,Onstead Compact Trash Liner Roll,Cleaning Supplies,Trash Liner Roll,Mirabel,744.89,510.57,False,2024-11-14
+757,SKU00757,Arvoc Lite Whiteboard Marker,Office Supplies,Whiteboard Marker,Mirabel,174.50,135.33,True,2024-02-15
+758,SKU00758,Onstead Pro Disinfectant Spray,Cleaning Supplies,Disinfectant Spray,Trezo,383.27,261.14,False,2024-02-09
+759,SKU00759,Arvoc Industrial Mop Set,Cleaning Supplies,Mop Set,Volux,1313.38,815.81,False,2025-03-27
+760,SKU00760,Trezo Compact Network Switch,Electronics,Network Switch,Mirabel,64111.30,58273.26,False,2024-07-12
+761,SKU00761,Volux Industrial Bubble Wrap Roll,Packaging Materials,Bubble Wrap Roll,Onstead,152.04,110.83,True,2025-08-26
+762,SKU00762,Arvoc Lite Gel Pen Pack,Office Supplies,Gel Pen Pack,Volux,1210.04,864.44,True,2024-11-15
+763,SKU00763,Arvoc Compact Tool Kit,Industrial Supplies,Tool Kit,Trezo,10274.90,7636.27,True,2024-12-17
+764,SKU00764,Sarvin Compact Mailer Bag Pack,Packaging Materials,Mailer Bag Pack,Onstead,98.94,69.35,False,2025-04-26
+765,SKU00882,Trezo Lite Projector,Electronics,Projector,Mirabel,31755.54,27322.52,True,2024-05-17
+766,SKU00765,Volux Industrial Floor Cleaner 5L,Cleaning Supplies,Floor Cleaner 5L,Keltra,651.33,400.27,False,2023-09-02
+767,SKU00766,Volux Heavy Duty UPS 1kVA,Electronics,UPS 1kVA,Mirabel,4890.12,4454.98,False,2024-01-16
+768,SKU00767,Volux Essential Tool Kit,Industrial Supplies,Tool Kit,Onstead,5730.05,4508.16,True,2025-01-09
+769,SKU00768,Volux Industrial Packing Tape Set,Packaging Materials,Packing Tape Set,Arvoc,1445.91,970.75,False,2025-04-15
+770,SKU00769,Arvoc Core Whiteboard Marker,Office Supplies,Whiteboard Marker,Trezo,326.57,248.19,True,2025-01-12
+771,SKU00770,Keltra Compact Laptop Stand,IT Accessories,Laptop Stand,Trezo,813.04,654.05,False,2025-09-19
+772,SKU00771,Volux Industrial UPS 1kVA,Electronics,UPS 1kVA,Onstead,55243.60,46370.41,False,2024-05-29
+773,SKU00772,Trezo Industrial Storage Cabinet,Furniture,Storage Cabinet,Sarvin,15244.09,10987.35,True,2023-11-24
+774,SKU00773,Sarvin Industrial File Folder Set,Office Supplies,File Folder Set,Arvoc,1849.66,1280.70,False,2025-07-22
+775,SKU00774,Sarvin Compact Ergonomic Chair,Furniture,Ergonomic Chair,Nordway,1925.85,1409.56,False,2024-09-01
+776,SKU00775,Volux Pro Trash Liner Roll,Cleaning Supplies,Trash Liner Roll,Arvoc,1373.86,929.68,False,2023-08-08
+777,SKU00776,Onstead Core Gel Pen Pack,Office Supplies,Gel Pen Pack,Nordway,1167.64,891.68,False,2024-01-04
+778,SKU00777,Mirabel Compact File Folder Set,Office Supplies,File Folder Set,Sarvin,1934.90,1317.45,True,2024-01-12
+779,SKU00778,Mirabel Essential Webcam,IT Accessories,Webcam,Onstead,9343.86,7677.90,True,2023-08-12
+780,SKU00779,Mirabel Premium File Folder Set,Office Supplies,File Folder Set,Mirabel,1395.65,973.72,False,2023-11-05
+781,SKU00780,Volux Heavy Duty Caster Wheel Set,Industrial Supplies,Caster Wheel Set,Trezo,3398.92,2286.16,True,2025-02-13
+782,SKU00781,Nordway Lite Ergonomic Chair,Furniture,Ergonomic Chair,Sarvin,8104.32,6274.75,False,2025-07-22
+783,SKU00782,Keltra Lite Inspection Lamp,Industrial Supplies,Inspection Lamp,Keltra,787.05,596.21,False,2024-09-05
+784,SKU00783,Arvoc Lite Desk Organiser,Office Supplies,Desk Organiser,Volux,238.08,190.67,True,2025-05-09
+785,SKU00784,Trezo Pro Inspection Lamp,Industrial Supplies,Inspection Lamp,Volux,1682.74,1151.00,True,2024-09-25
+786,SKU00785,Nordway Premium Caster Wheel Set,Industrial Supplies,Caster Wheel Set,Sarvin,3134.41,2256.70,False,2025-04-28
+787,SKU00786,Onstead Premium Torque Wrench,Industrial Supplies,Torque Wrench,Nordway,16149.75,11043.96,False,2024-11-26
+788,SKU00787,Sarvin Max Wireless Mouse,IT Accessories,Wireless Mouse,Sarvin,868.02,684.81,False,2025-07-25
+789,SKU00788,Sarvin Premium HDMI Cable,IT Accessories,HDMI Cable,Arvoc,11626.86,9196.59,False,2024-12-07
+790,SKU00789,Sarvin Pro Desk Organiser,Office Supplies,Desk Organiser,Trezo,1963.08,1539.00,False,2024-11-20
+791,SKU00790,Arvoc Lite USB-C Hub,IT Accessories,USB-C Hub,Arvoc,4367.81,3295.45,True,2025-06-14
+792,SKU00791,Keltra Pro Webcam,IT Accessories,Webcam,Nordway,8725.50,6770.29,False,2023-12-15
+793,SKU00792,Arvoc Premium Bubble Wrap Roll,Packaging Materials,Bubble Wrap Roll,Arvoc,407.01,299.23,True,2025-05-12
+794,SKU00793,Mirabel Premium Laser Printer,Electronics,Laser Printer,Trezo,19693.50,17023.03,True,2024-07-15
+795,SKU00794,Nordway Max Reception Sofa,Furniture,Reception Sofa,Arvoc,2449.15,1833.07,False,2024-08-30
+796,SKU00795,Onstead Compact Disinfectant Spray,Cleaning Supplies,Disinfectant Spray,Nordway,2621.50,1755.98,True,2024-01-27
+797,SKU00796,Onstead Max Work Gloves Box,Industrial Supplies,Work Gloves Box,Nordway,3185.34,2489.56,True,2024-05-09
+798,SKU00797,Volux Lite Wireless Mouse,IT Accessories,Wireless Mouse,Trezo,1372.58,1185.38,True,2025-05-23
+799,SKU00798,Arvoc Heavy Duty HDMI Cable,IT Accessories,HDMI Cable,Onstead,7988.07,6890.31,False,2023-09-22
+800,SKU00799,Onstead Compact Work Gloves Box,Industrial Supplies,Work Gloves Box,Mirabel,6943.11,4958.50,False,2024-02-03
+801,SKU00800,Keltra Premium Work Gloves Box,Industrial Supplies,Work Gloves Box,Nordway,13799.89,10780.43,False,2024-06-30
+802,SKU00801,Arvoc Compact Workstation Desk,Furniture,Workstation Desk,Sarvin,3764.12,2260.08,False,2025-01-27
+803,SKU00802,Mirabel Industrial A4 Paper Ream,Office Supplies,A4 Paper Ream,Nordway,321.70,243.70,True,2023-10-29
+804,SKU00803,Sarvin Pro HDMI Cable,IT Accessories,HDMI Cable,Keltra,1743.80,1296.52,True,2024-11-02
+805,SKU00804,Volux Premium Webcam,IT Accessories,Webcam,Volux,582.23,445.06,True,2023-06-19
+806,SKU00805,Nordway Pro Safety Helmet,Industrial Supplies,Safety Helmet,Mirabel,502.57,342.14,False,2024-03-05
+807,SKU00806,Sarvin Essential Microfibre Cloth Pack,Cleaning Supplies,Microfibre Cloth Pack,Keltra,299.73,227.37,False,2024-10-03
+808,SKU00807,Mirabel Pro Gel Pen Pack,Office Supplies,Gel Pen Pack,Keltra,965.07,666.37,False,2024-10-31
+809,SKU00808,Keltra Heavy Duty Gel Pen Pack,Office Supplies,Gel Pen Pack,Onstead,1553.83,1163.57,False,2024-08-21
+810,SKU00809,Trezo Compact Disinfectant Spray,Cleaning Supplies,Disinfectant Spray,Mirabel,569.84,370.75,True,2024-06-19
+811,SKU00810,Nordway Compact Gel Pen Pack,Office Supplies,Gel Pen Pack,Volux,269.59,184.01,False,2025-07-18
+812,SKU00811,Volux Heavy Duty HDMI Cable,IT Accessories,HDMI Cable,Trezo,547.36,456.94,False,2024-08-21
+813,SKU00812,Arvoc Pro Laser Printer,Electronics,Laser Printer,Mirabel,29098.99,25689.57,True,2024-03-28
+814,SKU00813,Mirabel Prime Projector,Electronics,Projector,Sarvin,13539.64,12449.84,False,2024-07-29
+815,SKU00814,Volux Industrial Stapler,Office Supplies,Stapler,Keltra,152.02,112.40,True,2024-07-02
+816,SKU00815,Nordway Heavy Duty Monitor 24in,Electronics,Monitor 24in,Sarvin,5368.54,4725.68,False,2024-06-14
+817,SKU00816,Trezo Premium Workstation Desk,Furniture,Workstation Desk,Arvoc,17727.86,12090.28,True,2024-01-04
+818,SKU00817,Volux Prime UPS 1kVA,Electronics,UPS 1kVA,Onstead,62756.51,52207.35,True,2025-05-02
+819,SKU00818,Mirabel Core HDMI Cable,IT Accessories,HDMI Cable,Nordway,3286.47,2799.06,True,2023-09-12
+820,SKU00819,Mirabel Prime Mop Set,Cleaning Supplies,Mop Set,Trezo,2490.72,1771.77,True,2023-07-18
+821,SKU00820,Keltra Essential Mop Set,Cleaning Supplies,Mop Set,Arvoc,243.29,158.76,False,2024-10-27
+822,SKU00821,Trezo Pro Whiteboard Marker,Office Supplies,Whiteboard Marker,Keltra,544.55,438.60,False,2025-08-07
+823,SKU00822,Arvoc Compact Filing Rack,Furniture,Filing Rack,Nordway,4241.48,3224.49,True,2024-11-16
+824,SKU00823,Nordway Industrial Stapler,Office Supplies,Stapler,Onstead,969.24,665.75,True,2024-06-27
+825,SKU00824,Arvoc Lite Caster Wheel Set,Industrial Supplies,Caster Wheel Set,Trezo,25931.39,19491.87,True,2024-09-15
+826,SKU00825,Arvoc Industrial Desk Organiser,Office Supplies,Desk Organiser,Keltra,193.60,133.80,False,2024-07-04
+827,SKU00826,Arvoc Premium Wireless Mouse,IT Accessories,Wireless Mouse,Arvoc,460.55,348.48,True,2025-06-14
+828,SKU00827,Nordway Core Mop Set,Cleaning Supplies,Mop Set,Mirabel,117.18,70.04,True,2025-10-01
+829,SKU00828,Mirabel Prime Hand Sanitiser 500ml,Cleaning Supplies,Hand Sanitiser 500ml,Trezo,106.92,68.21,True,2025-07-01
+830,SKU00829,Onstead Max Mailer Bag Pack,Packaging Materials,Mailer Bag Pack,Keltra,252.44,176.66,False,2023-12-03
+831,SKU00830,Onstead Pro Whiteboard Marker,Office Supplies,Whiteboard Marker,Onstead,485.74,349.53,False,2025-03-12
+832,SKU00831,Keltra Lite Corrugated Box Pack,Packaging Materials,Corrugated Box Pack,Sarvin,1743.29,1096.58,False,2025-01-14
+833,SKU00832,Nordway Industrial Workstation Desk,Furniture,Workstation Desk,Sarvin,38746.52,25412.24,False,2024-06-28
+834,SKU00833,Volux Lite Gel Pen Pack,Office Supplies,Gel Pen Pack,Onstead,868.76,668.21,True,2025-03-01
+835,SKU00834,Nordway Compact UPS 1kVA,Electronics,UPS 1kVA,Nordway,19165.69,16505.66,True,2023-10-11
+836,SKU00835,Trezo Max USB-C Hub,IT Accessories,USB-C Hub,Trezo,8219.31,6492.88,True,2024-07-19
+837,SKU00836,Keltra Prime USB-C Hub,IT Accessories,USB-C Hub,Sarvin,421.44,320.47,False,2025-01-12
+838,SKU00837,Volux Lite USB-C Hub,IT Accessories,USB-C Hub,Arvoc,761.64,662.11,False,2025-07-03
+839,SKU00838,Volux Lite Desk Organiser,Office Supplies,Desk Organiser,Sarvin,343.26,251.71,False,2024-06-16
+840,SKU00839,Volux Industrial Whiteboard Marker,Office Supplies,Whiteboard Marker,Trezo,830.24,597.07,False,2024-03-25
+841,SKU00840,Mirabel Compact Gel Pen Pack,Office Supplies,Gel Pen Pack,Nordway,224.84,153.95,False,2024-09-23
+842,SKU00841,Trezo Premium Wireless Mouse,IT Accessories,Wireless Mouse,Mirabel,9879.06,8438.09,False,2024-10-10
+843,SKU00842,Arvoc Core Ergonomic Chair,Furniture,Ergonomic Chair,Sarvin,4627.68,3485.07,False,2025-07-11
+844,SKU00843,Nordway Essential Stapler,Office Supplies,Stapler,Arvoc,124.51,96.97,True,2024-03-16
+845,SKU00844,Trezo Core Corrugated Box Pack,Packaging Materials,Corrugated Box Pack,Arvoc,118.39,85.44,False,2024-04-23
+846,SKU00845,Arvoc Industrial Network Switch,Electronics,Network Switch,Trezo,9130.92,8222.82,True,2025-07-26
+847,SKU00846,Keltra Core Projector,Electronics,Projector,Keltra,7147.84,6033.56,True,2023-10-18
+848,SKU00847,Keltra Compact Inspection Lamp,Industrial Supplies,Inspection Lamp,Mirabel,1248.81,876.68,False,2025-09-24
+849,SKU00848,Mirabel Compact Desk Organiser,Office Supplies,Desk Organiser,Keltra,1089.39,804.92,True,2024-06-29
+850,SKU00849,Mirabel Core Torque Wrench,Industrial Supplies,Torque Wrench,Mirabel,27440.39,18663.56,False,2025-07-12
+851,SKU00850,Trezo Core Floor Cleaner 5L,Cleaning Supplies,Floor Cleaner 5L,Nordway,409.75,264.86,True,2025-06-15
+852,SKU00851,Onstead Heavy Duty Packing Tape Set,Packaging Materials,Packing Tape Set,Onstead,132.93,76.43,True,2025-03-23
+853,SKU00852,Onstead Compact Caster Wheel Set,Industrial Supplies,Caster Wheel Set,Volux,960.18,663.70,True,2024-04-01
+854,SKU00853,Nordway Essential Tablet 10in,Electronics,Tablet 10in,Nordway,20929.23,18068.76,False,2025-03-02
+855,SKU00854,Sarvin Prime USB-C Hub,IT Accessories,USB-C Hub,Nordway,2309.62,1851.49,True,2024-04-15
+856,SKU00855,Sarvin Heavy Duty Stapler,Office Supplies,Stapler,Volux,801.90,645.09,False,2024-06-07
+857,SKU00856,Mirabel Prime Projector,Electronics,Projector,Nordway,3104.26,2732.54,False,2025-07-22
+858,SKU00857,Trezo Compact Network Switch,Electronics,Network Switch,Onstead,67071.84,58534.85,True,2024-07-27
+859,SKU00858,Onstead Essential Safety Helmet,Industrial Supplies,Safety Helmet,Mirabel,3008.68,2066.57,False,2024-11-01
+860,SKU00859,Mirabel Pro Caster Wheel Set,Industrial Supplies,Caster Wheel Set,Sarvin,459.24,293.76,False,2023-12-06
+861,SKU00860,Onstead Industrial Gel Pen Pack,Office Supplies,Gel Pen Pack,Arvoc,186.16,144.87,True,2023-07-13
+862,SKU00861,Sarvin Core Desk Organiser,Office Supplies,Desk Organiser,Volux,148.27,113.08,True,2025-06-11
+863,SKU00862,Trezo Core Gel Pen Pack,Office Supplies,Gel Pen Pack,Arvoc,285.96,231.55,False,2023-06-23
+864,SKU00863,Volux Essential Stapler,Office Supplies,Stapler,Mirabel,215.37,158.09,False,2025-04-22
+865,SKU00864,Mirabel Compact Inspection Lamp,Industrial Supplies,Inspection Lamp,Keltra,25323.04,16322.82,False,2025-06-15
+866,SKU00865,Arvoc Industrial Work Gloves Box,Industrial Supplies,Work Gloves Box,Trezo,660.68,493.46,False,2023-08-31
+867,SKU00866,Volux Core USB-C Hub,IT Accessories,USB-C Hub,Keltra,2452.60,1907.37,False,2025-07-16
+868,SKU00867,Mirabel Lite Laptop Stand,IT Accessories,Laptop Stand,Mirabel,603.84,458.01,True,2025-04-14
+869,SKU00868,Arvoc Essential Torque Wrench,Industrial Supplies,Torque Wrench,Onstead,5282.91,4034.68,True,2025-04-26
+870,SKU00869,Mirabel Max Inspection Lamp,Industrial Supplies,Inspection Lamp,Sarvin,5063.40,3841.40,False,2023-08-08
+871,SKU00870,Mirabel Lite Wireless Mouse,IT Accessories,Wireless Mouse,Keltra,1276.56,986.63,True,2025-08-14
+872,SKU00871,Nordway Essential Inspection Lamp,Industrial Supplies,Inspection Lamp,Sarvin,4950.68,3709.10,False,2025-10-12
+873,SKU00872,Onstead Prime Safety Helmet,Industrial Supplies,Safety Helmet,Arvoc,1106.17,880.51,True,2025-10-03
+874,SKU00873,Sarvin Heavy Duty Hand Sanitiser 500ml,Cleaning Supplies,Hand Sanitiser 500ml,Nordway,153.73,98.58,False,2024-10-01
+875,SKU00874,Trezo Essential Disinfectant Spray,Cleaning Supplies,Disinfectant Spray,Volux,462.43,274.96,True,2025-06-01
+876,SKU00875,Onstead Essential Storage Cabinet,Furniture,Storage Cabinet,Volux,32310.90,21613.99,False,2024-01-26
+877,SKU00876,Arvoc Pro Torque Wrench,Industrial Supplies,Torque Wrench,Nordway,18068.50,14158.93,False,2025-09-08
+878,SKU00877,Volux Max Desk Organiser,Office Supplies,Desk Organiser,Mirabel,282.33,208.96,True,2023-06-23
+879,SKU00878,Keltra Prime Webcam,IT Accessories,Webcam,Trezo,11736.01,10080.01,True,2023-09-21
+880,SKU00879,Keltra Essential Stapler,Office Supplies,Stapler,Keltra,751.17,572.26,True,2025-07-19
+881,SKU00880,Mirabel Premium Gel Pen Pack,Office Supplies,Gel Pen Pack,Arvoc,1622.19,1111.70,True,2024-06-09
+882,SKU00881,Volux Essential Ergonomic Chair,Furniture,Ergonomic Chair,Keltra,37903.54,26328.23,True,2024-06-26
+883,SKU00883,Arvoc Lite File Folder Set,Office Supplies,File Folder Set,Volux,167.19,132.94,True,2025-07-17
+884,SKU00884,Onstead Lite A4 Paper Ream,Office Supplies,A4 Paper Ream,Keltra,477.02,365.17,False,2023-09-29
+885,SKU00885,Onstead Compact A4 Paper Ream,Office Supplies,A4 Paper Ream,Nordway,1186.24,945.88,False,2024-04-09
+886,SKU00886,Mirabel Premium UPS 1kVA,Electronics,UPS 1kVA,Nordway,33448.80,29694.62,False,2025-08-14
+887,SKU00887,Arvoc Compact Whiteboard Marker,Office Supplies,Whiteboard Marker,Trezo,1478.80,1209.39,False,2025-03-22
+888,SKU00888,Arvoc Pro Mop Set,Cleaning Supplies,Mop Set,Onstead,2915.51,2022.19,True,2025-10-04
+889,SKU00889,Mirabel Prime Work Gloves Box,Industrial Supplies,Work Gloves Box,Onstead,1117.71,788.65,True,2024-12-19
+890,SKU00890,Trezo Pro UPS 1kVA,Electronics,UPS 1kVA,Sarvin,39903.25,34556.41,False,2025-02-15
+891,SKU00891,Onstead Compact Desk Organiser,Office Supplies,Desk Organiser,Volux,1168.75,839.08,True,2024-09-27
+892,SKU00892,Keltra Heavy Duty Webcam,IT Accessories,Webcam,Volux,499.68,397.28,True,2024-01-11
+893,SKU00893,Keltra Compact Laptop Stand,IT Accessories,Laptop Stand,Nordway,7493.47,5828.51,True,2025-09-11
+894,SKU00894,Volux Core Laptop Stand,IT Accessories,Laptop Stand,Onstead,574.81,482.21,False,2025-06-28
+895,SKU00895,Volux Industrial Projector,Electronics,Projector,Nordway,5950.90,5530.35,True,2025-04-24
+896,SKU00896,Volux Premium Hand Sanitiser 500ml,Cleaning Supplies,Hand Sanitiser 500ml,Arvoc,1363.37,1028.56,True,2024-03-22
+897,SKU00897,Keltra Lite Network Switch,Electronics,Network Switch,Trezo,45888.88,42332.13,False,2024-07-04
+898,SKU00898,Sarvin Compact Trash Liner Roll,Cleaning Supplies,Trash Liner Roll,Trezo,128.42,81.03,False,2024-07-31
+899,SKU00899,Arvoc Premium File Folder Set,Office Supplies,File Folder Set,Nordway,1962.00,1500.75,False,2024-01-15
+900,SKU00900,Onstead Industrial A4 Paper Ream,Office Supplies,A4 Paper Ream,Trezo,204.13,166.64,True,2025-06-09
+901,SKU00901,Onstead Lite Torque Wrench,Industrial Supplies,Torque Wrench,Onstead,974.02,710.60,True,2023-08-23
+902,SKU00902,Keltra Lite Safety Helmet,Industrial Supplies,Safety Helmet,Nordway,1110.67,792.75,False,2025-04-08
+903,SKU00903,Onstead Lite Caster Wheel Set,Industrial Supplies,Caster Wheel Set,Arvoc,665.98,412.95,False,2025-01-31
+904,SKU00904,Keltra Pro UPS 1kVA,Electronics,UPS 1kVA,Nordway,2969.82,2627.13,False,2023-07-22
+905,SKU00905,Volux Premium UPS 1kVA,Electronics,UPS 1kVA,Sarvin,5185.97,4520.71,True,2025-04-11
+906,SKU00906,Arvoc Pro A4 Paper Ream,Office Supplies,A4 Paper Ream,Mirabel,177.27,135.10,True,2024-04-27
+907,SKU00907,Sarvin Premium UPS 1kVA,Electronics,UPS 1kVA,Mirabel,3810.66,3517.22,False,2025-10-20
+908,SKU00908,Trezo Pro Stapler,Office Supplies,Stapler,Onstead,1663.40,1210.62,True,2024-02-22
+909,SKU00909,Volux Core Monitor 24in,Electronics,Monitor 24in,Volux,59757.18,55186.46,False,2024-11-11
+910,SKU00910,Onstead Max Projector,Electronics,Projector,Volux,19862.99,17838.68,False,2023-12-27
+911,SKU00911,Keltra Max Stapler,Office Supplies,Stapler,Mirabel,1494.41,1049.32,False,2023-07-05
+912,SKU00912,Volux Lite Reception Sofa,Furniture,Reception Sofa,Keltra,15643.60,11940.62,True,2023-09-22
+913,SKU00913,Onstead Essential Whiteboard Marker,Office Supplies,Whiteboard Marker,Sarvin,1248.20,924.13,True,2023-07-09
+914,SKU00914,Sarvin Heavy Duty USB-C Hub,IT Accessories,USB-C Hub,Arvoc,1106.83,917.57,False,2024-10-18
+915,SKU00915,Sarvin Lite A4 Paper Ream,Office Supplies,A4 Paper Ream,Onstead,212.08,151.64,True,2025-08-04
+916,SKU00916,Onstead Core Projector,Electronics,Projector,Keltra,3736.97,3410.13,True,2025-09-14
+917,SKU00917,Volux Heavy Duty USB-C Hub,IT Accessories,USB-C Hub,Trezo,1350.61,1022.36,False,2025-07-14
+918,SKU00918,Nordway Heavy Duty Microfibre Cloth Pack,Cleaning Supplies,Microfibre Cloth Pack,Volux,266.34,200.79,True,2023-11-27
+919,SKU00919,Arvoc Prime USB-C Hub,IT Accessories,USB-C Hub,Keltra,2150.09,1616.42,True,2025-08-19
+920,SKU00920,Sarvin Industrial Whiteboard Marker,Office Supplies,Whiteboard Marker,Sarvin,842.51,656.11,True,2023-11-30
+921,SKU00921,Trezo Essential Network Switch,Electronics,Network Switch,Volux,83175.89,76170.24,True,2024-09-05
+922,SKU00922,Nordway Core HDMI Cable,IT Accessories,HDMI Cable,Onstead,6681.33,5860.84,True,2023-08-05
+923,SKU00923,Arvoc Essential Wireless Mouse,IT Accessories,Wireless Mouse,Trezo,611.70,467.39,True,2024-05-12
+924,SKU00924,Sarvin Essential Webcam,IT Accessories,Webcam,Sarvin,481.44,386.27,True,2024-07-18
+925,SKU00925,Nordway Essential Projector,Electronics,Projector,Mirabel,78869.88,66062.48,False,2023-11-22
+926,SKU00926,Volux Pro Webcam,IT Accessories,Webcam,Sarvin,1533.29,1254.10,False,2024-11-05
+927,SKU00927,Arvoc Core Monitor 24in,Electronics,Monitor 24in,Trezo,5137.37,4304.12,True,2025-03-20
+928,SKU00928,Arvoc Max Void Fill Paper,Packaging Materials,Void Fill Paper,Onstead,105.78,77.62,False,2024-11-01
+929,SKU00929,Arvoc Max HDMI Cable,IT Accessories,HDMI Cable,Trezo,841.59,728.70,False,2024-01-27
+930,SKU00930,Volux Core Void Fill Paper,Packaging Materials,Void Fill Paper,Sarvin,1641.07,1106.69,True,2025-02-09
+931,SKU00931,Trezo Lite Stapler,Office Supplies,Stapler,Mirabel,204.35,166.23,False,2023-08-12
+932,SKU00932,Nordway Heavy Duty Gel Pen Pack,Office Supplies,Gel Pen Pack,Volux,835.96,655.84,False,2023-08-26
+933,SKU00933,Volux Compact Mechanical Keyboard,IT Accessories,Mechanical Keyboard,Onstead,1177.33,884.71,False,2025-08-25
+934,SKU00934,Trezo Prime Desk Organiser,Office Supplies,Desk Organiser,Keltra,1790.44,1422.25,True,2024-09-10
+935,SKU00935,Nordway Compact Wireless Mouse,IT Accessories,Wireless Mouse,Mirabel,6547.02,5328.02,True,2023-12-18
+936,SKU00936,Trezo Compact Filing Rack,Furniture,Filing Rack,Nordway,4719.58,3088.72,True,2023-11-10
+937,SKU00937,Nordway Essential Floor Cleaner 5L,Cleaning Supplies,Floor Cleaner 5L,Onstead,1048.11,647.25,True,2024-03-04
+938,SKU00938,Sarvin Core Mailer Bag Pack,Packaging Materials,Mailer Bag Pack,Volux,630.13,464.56,True,2024-10-23
+939,SKU00939,Onstead Max Webcam,IT Accessories,Webcam,Mirabel,3522.29,2946.58,True,2025-07-24
+940,SKU00940,Volux Core Floor Cleaner 5L,Cleaning Supplies,Floor Cleaner 5L,Sarvin,302.10,195.47,False,2024-07-22
+941,SKU00941,Arvoc Industrial Corrugated Box Pack,Packaging Materials,Corrugated Box Pack,Arvoc,1187.32,827.59,True,2024-02-03
+942,SKU00942,Onstead Lite File Folder Set,Office Supplies,File Folder Set,Mirabel,262.04,208.97,False,2023-06-16
+943,SKU00943,Arvoc Max Disinfectant Spray,Cleaning Supplies,Disinfectant Spray,Arvoc,206.60,150.74,True,2024-10-18
+944,SKU00944,Keltra Premium Monitor 24in,Electronics,Monitor 24in,Trezo,7982.50,6776.66,True,2025-09-24
+945,SKU00945,Trezo Prime Mop Set,Cleaning Supplies,Mop Set,Volux,1298.70,947.66,False,2025-05-06
+946,SKU00946,Keltra Pro Laptop Stand,IT Accessories,Laptop Stand,Keltra,842.51,687.76,True,2024-01-01
+947,SKU00947,Nordway Heavy Duty Safety Helmet,Industrial Supplies,Safety Helmet,Onstead,498.09,329.10,False,2023-12-18
+948,SKU00948,Onstead Heavy Duty Caster Wheel Set,Industrial Supplies,Caster Wheel Set,Keltra,1767.59,1250.05,True,2023-08-19
+949,SKU00949,Onstead Heavy Duty Laptop Stand,IT Accessories,Laptop Stand,Onstead,1795.68,1361.43,True,2024-05-28
+950,SKU00950,Sarvin Heavy Duty Laptop Stand,IT Accessories,Laptop Stand,Trezo,877.32,749.22,True,2024-10-14
+951,SKU00951,Volux Pro Whiteboard Marker,Office Supplies,Whiteboard Marker,Volux,519.35,369.55,True,2024-01-14
+952,SKU00952,Mirabel Pro Network Switch,Electronics,Network Switch,Volux,13284.33,11484.09,True,2025-09-01
+953,SKU00953,Keltra Premium Network Switch,Electronics,Network Switch,Sarvin,25322.42,21489.54,True,2024-02-25
+954,SKU00954,Onstead Pro Whiteboard Marker,Office Supplies,Whiteboard Marker,Trezo,557.88,430.37,True,2025-08-13
+955,SKU00955,Volux Heavy Duty HDMI Cable,IT Accessories,HDMI Cable,Nordway,6302.60,4771.15,False,2024-01-29
+956,SKU00956,Arvoc Lite Mechanical Keyboard,IT Accessories,Mechanical Keyboard,Arvoc,682.52,588.31,False,2023-08-11
+957,SKU00957,Nordway Max Filing Rack,Furniture,Filing Rack,Onstead,2461.03,1671.81,False,2024-06-28
+958,SKU00958,Nordway Premium UPS 1kVA,Electronics,UPS 1kVA,Sarvin,3454.49,3007.99,False,2024-07-20
+959,SKU00959,Arvoc Pro Stapler,Office Supplies,Stapler,Volux,1671.84,1203.70,False,2025-06-04
+960,SKU00960,Nordway Pro Projector,Electronics,Projector,Volux,81800.42,74659.21,True,2025-09-13
+961,SKU00961,Volux Heavy Duty A4 Paper Ream,Office Supplies,A4 Paper Ream,Keltra,831.48,662.72,False,2024-07-09
+962,SKU00962,Arvoc Heavy Duty Mechanical Keyboard,IT Accessories,Mechanical Keyboard,Sarvin,3380.57,2866.13,True,2024-11-28
+963,SKU00963,Nordway Max Laptop Stand,IT Accessories,Laptop Stand,Mirabel,3208.00,2532.95,False,2023-06-24
+964,SKU00964,Onstead Lite Caster Wheel Set,Industrial Supplies,Caster Wheel Set,Volux,7307.82,4647.36,True,2025-01-24
+965,SKU00965,Sarvin Premium HDMI Cable,IT Accessories,HDMI Cable,Arvoc,5246.47,4564.33,True,2025-09-06
+966,SKU00966,Arvoc Heavy Duty Wireless Mouse,IT Accessories,Wireless Mouse,Nordway,10160.45,8601.17,True,2024-12-10
+967,SKU00967,Volux Heavy Duty Caster Wheel Set,Industrial Supplies,Caster Wheel Set,Trezo,1088.29,775.15,False,2023-12-05
+968,SKU00968,Sarvin Lite File Folder Set,Office Supplies,File Folder Set,Trezo,228.23,162.82,False,2023-10-05
+969,SKU00969,Onstead Heavy Duty Whiteboard Marker,Office Supplies,Whiteboard Marker,Trezo,142.51,115.76,True,2024-03-06
+970,SKU00970,Volux Heavy Duty Inspection Lamp,Industrial Supplies,Inspection Lamp,Sarvin,3126.52,1997.05,False,2024-11-09
+971,SKU00971,Trezo Prime Microfibre Cloth Pack,Cleaning Supplies,Microfibre Cloth Pack,Trezo,210.54,125.93,True,2024-12-18
+972,SKU00972,Nordway Industrial USB-C Hub,IT Accessories,USB-C Hub,Volux,4722.74,3739.33,False,2025-09-29
+973,SKU00973,Nordway Lite Trash Liner Roll,Cleaning Supplies,Trash Liner Roll,Onstead,1260.95,750.17,False,2024-10-26
+974,SKU00974,Arvoc Lite Whiteboard Marker,Office Supplies,Whiteboard Marker,Onstead,729.11,495.94,False,2023-09-13
+975,SKU00975,Nordway Industrial Mop Set,Cleaning Supplies,Mop Set,Trezo,189.40,122.08,False,2024-03-08
+976,SKU00976,Onstead Prime Microfibre Cloth Pack,Cleaning Supplies,Microfibre Cloth Pack,Keltra,1594.77,1188.74,False,2024-12-13
+977,SKU00977,Volux Max Wireless Mouse,IT Accessories,Wireless Mouse,Trezo,505.26,427.81,True,2025-02-06
+978,SKU00978,Arvoc Heavy Duty Safety Helmet,Industrial Supplies,Safety Helmet,Onstead,13043.16,9796.70,False,2023-09-07
+979,SKU00979,Mirabel Premium Void Fill Paper,Packaging Materials,Void Fill Paper,Trezo,3563.01,2573.13,True,2024-12-01
+980,SKU00980,Volux Lite Bubble Wrap Roll,Packaging Materials,Bubble Wrap Roll,Arvoc,797.41,472.00,True,2023-08-19
+981,SKU00981,Arvoc Industrial Laptop Stand,IT Accessories,Laptop Stand,Trezo,3729.57,3009.57,True,2024-10-13
+982,SKU00982,Volux Industrial Void Fill Paper,Packaging Materials,Void Fill Paper,Onstead,148.48,92.27,True,2023-08-07
+983,SKU00983,Onstead Premium Work Gloves Box,Industrial Supplies,Work Gloves Box,Mirabel,1439.31,965.40,True,2023-07-27
+984,SKU00984,Keltra Premium Projector,Electronics,Projector,Keltra,2736.43,2443.08,False,2025-10-05
+985,SKU00985,Trezo Core Network Switch,Electronics,Network Switch,Trezo,57035.97,50079.63,True,2025-04-05
+986,SKU00986,Nordway Max Mechanical Keyboard,IT Accessories,Mechanical Keyboard,Volux,2728.84,2103.60,False,2025-10-24
+987,SKU00987,Arvoc Industrial File Folder Set,Office Supplies,File Folder Set,Mirabel,1153.47,851.53,True,2025-03-13
+988,SKU00988,Volux Essential Desk Organiser,Office Supplies,Desk Organiser,Keltra,499.80,371.58,True,2025-03-28
+989,SKU00989,Arvoc Compact Caster Wheel Set,Industrial Supplies,Caster Wheel Set,Keltra,1514.77,1101.88,False,2025-08-22
+990,SKU00990,Sarvin Industrial Disinfectant Spray,Cleaning Supplies,Disinfectant Spray,Mirabel,110.71,81.19,True,2024-11-05
+991,SKU00991,Nordway Heavy Duty Whiteboard Marker,Office Supplies,Whiteboard Marker,Onstead,1723.71,1218.54,False,2025-04-24
+992,SKU00992,Trezo Compact Mechanical Keyboard,IT Accessories,Mechanical Keyboard,Trezo,635.15,554.10,False,2023-12-17
+993,SKU00993,Sarvin Industrial Inspection Lamp,Industrial Supplies,Inspection Lamp,Onstead,1138.63,706.69,True,2024-11-02
+994,SKU00994,Keltra Heavy Duty Desk Organiser,Office Supplies,Desk Organiser,Mirabel,486.91,384.40,False,2024-10-25
+995,SKU00995,Mirabel Essential Desk Organiser,Office Supplies,Desk Organiser,Volux,636.21,472.40,False,2025-05-31
+996,SKU00996,Nordway Lite HDMI Cable,IT Accessories,HDMI Cable,Onstead,510.41,385.34,False,2024-04-23
+997,SKU00997,Nordway Compact File Folder Set,Office Supplies,File Folder Set,Mirabel,1697.03,1157.94,True,2024-12-02
+998,SKU00998,Arvoc Prime Laser Printer,Electronics,Laser Printer,Mirabel,24681.85,22043.09,False,2025-09-24
+999,SKU00999,Mirabel Lite Monitor 24in,Electronics,Monitor 24in,Mirabel,56070.14,47113.50,False,2023-08-16
+1000,SKU01000,Mirabel Industrial UPS 1kVA,Electronics,UPS 1kVA,Mirabel,19940.86,17571.47,False,2023-10-02

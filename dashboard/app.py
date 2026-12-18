@@ -3,19 +3,22 @@
 Run:  streamlit run dashboard/app.py
 """
 from __future__ import annotations
+
 import sys
 from pathlib import Path
+
 import pandas as pd
-import streamlit as st
 import plotly.express as px
 import plotly.graph_objects as go
+import streamlit as st
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT / "dashboard"))
 
-import theme as T                      # noqa: E402
-from analytics import kpi              # noqa: E402
+import theme as T  # noqa: E402
+
+from analytics import kpi  # noqa: E402
 
 st.set_page_config(page_title="CommerceIQ", layout="wide",
                    initial_sidebar_state="expanded")

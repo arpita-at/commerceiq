@@ -1,0 +1,23 @@
+# Postgres for CommerceIQ.  The project was developed against a local Homebrew
+# Postgres 16; this compose file is the portable equivalent.
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: commerceiq-db
+    environment:
+      POSTGRES_DB: commerceiq
+      POSTGRES_USER: commerceiq
+      POSTGRES_PASSWORD: commerceiq
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./database/schemas:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U commerceiq -d commerceiq"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  pgdata:

@@ -1,13 +1,15 @@
 """Customer interaction events, derived from the session funnel so the two
 always reconcile, plus monthly initiative performance."""
 from __future__ import annotations
+
 import sys
 from pathlib import Path
+
 import numpy as np
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from generator import config as C   # noqa: E402
+from generator import config as C  # noqa: E402
 
 OUT = Path(__file__).resolve().parents[2] / "data" / "generated"
 rng = np.random.default_rng(C.SEED + 3)
